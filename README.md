@@ -1,24 +1,21 @@
-# Last Logon
+# Last Logon — BBS Door Game Edition
 
-> **This fork adds a BBS door game edition.** The [`door/`](door/) folder holds a native
-> **DOOR32 door game** written in C with [OpenDoors](https://github.com/apamment/OpenDoors), so
-> Last Logon can be played as a door on a real dial-up/telnet BBS (Mystic, Synchronet,
-> PCBoard-style drop files and more) instead of only as a stand-alone SSH BBS.
-> It runs on Windows (32-bit, `lastlogon.exe`) and Linux, supports 40-, 80- and 132-column
-> callers (with 40-column art for phone terminals such as BBSTerm), the five mini door games,
-> puzzles, chapters and the AI sysop AXIOM (Google Gemini, or scripted replies without a key).
-> See [`door/README.TXT`](door/README.TXT) for setup and [`door/build.sh`](door/build.sh) to build.
-> The original TypeScript SSH BBS below is unchanged.
+An AI-driven horror/mystery **door game for dial-up and telnet BBSes**. The caller enters
+*The Neon Underground*, a 90s bulletin board, and slowly finds out that its sysop is a
+serial killer. The whole board is the game: messages, mail, one-liners, bulletins, a
+hidden terminal and the door games inside it all carry clues.
 
-A retro BBS (Bulletin Board System) over SSH with an AI-driven horror/mystery game embedded into it. The sysadmin is a serial killer — and the entire BBS is the game world.
-
-Built with TypeScript, Prisma/SQLite, and the Vercel AI SDK (Anthropic Claude).
+This fork turns Daniel Kreuzhofer's original [Last Logon](https://github.com/kreuzhofer/last-logon)
+(a stand-alone SSH BBS written in TypeScript) into a native **DOOR32 door** written in C with
+[OpenDoors](https://github.com/RealDeuce/OpenDoors), so any BBS can run it from a door menu.
+The story, art and game data are the original's. The door is in [`door/`](door/); the original
+SSH BBS is still in the rest of the repository, documented in [README-SSH.md](README-SSH.md).
 
 ```
 ╔══════════════════════════════════════════════════════════════╗
-║  "Where the 90s never ended"                                ║
+║  "Where the 90s never ended"                                 ║
 ║                                                              ║
-║  The Neon Underground BBS — ssh localhost -p 2222            ║
+║  The Neon Underground — now a door on your BBS               ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
 
@@ -26,519 +23,212 @@ Built with TypeScript, Prisma/SQLite, and the Vercel AI SDK (Anthropic Claude).
 
 - [Overview](#overview)
 - [Quick Start](#quick-start)
-- [Prerequisites](#prerequisites)
+- [Requirements](#requirements)
 - [Installation](#installation)
-- [Environment Variables](#environment-variables)
-- [Configuration](#configuration)
-- [Running the BBS](#running-the-bbs)
-- [Connecting](#connecting)
-- [The Game: Last Logon](#the-game-last-logon)
-- [Testing](#testing)
-- [Project Structure](#project-structure)
-- [Database](#database)
-- [Scripts Reference](#scripts-reference)
-- [Architecture](#architecture)
-- [Access Levels](#access-levels)
+- [Setting Up the Door on Your BBS](#setting-up-the-door-on-your-bbs)
+- [Configuration (AI)](#configuration-ai)
+- [Screen Sizes](#screen-sizes)
+- [The Game](#the-game)
+- [Files](#files)
+- [Building from Source](#building-from-source)
+- [License](#license)
 
 ---
 
 ## Overview
 
-This is a fully functional BBS that recreates the 90s terminal experience — ANSI art, colorful menus, message boards, one-liners, user profiles, and door games. Under the surface, an AI-powered horror game called **Last Logon** runs: the BBS sysadmin is secretly a serial killer, and each player's experience adapts based on their actions.
-
-Key features:
-
-- SSH server (classic terminal feel)
-- Message boards with conferences and areas
-- One-liner wall, bulletins, polls, who's online
-- AI-driven killer persona (Claude) that adapts to each player
-- 5-chapter story with puzzles, NPCs, clue discovery
-- Pseudo-filesystem "hacking" terminal
-- Bilingual support (English / German)
-- Asynchronous gameplay (killer messages arrive over hours/days)
+- **Native door**: one `lastlogon.exe` that runs on 32-bit and 64-bit Windows. No Node, no database,
+  no server to keep running. Also builds on Linux.
+- **Drop files**: DOOR32.SYS, DOOR.SYS (GAP/PCBoard, DoorWay, Wildcat), DORINFOx.DEF,
+  CHAIN.TXT, EXITINFO.BBS, CALLINFO.BBS, SFDOORS.DAT, TRIBBS.SYS, BBSDEV.DRP, DOORDROP.INI
+  and PCBOARD.SYS. Works with Mystic, Synchronet, and other BBSes that write one of these.
+- **Any screen**: 40, 80 and 132 columns, 24 rows or more. 40-column screens (phones,
+  such as the [BBSTerm](https://github.com/rmiles7721/BBSTerm) Android app) get their own
+  layout and art.
+- **The whole Neon Underground**: message areas, mail, bulletins, voting booth, one-liners,
+  who's online, last callers, profiles and stats — each caller has their own copy of the board.
+- **The story**: chapters, story beats, NPCs who write back between calls, a hidden terminal,
+  9 puzzles, a journal, and a branching ending.
+- **Five door games inside the game**: Matrix Rain, Number Station, Memory Sequence,
+  Hack the Firewall and Worm.
+- **AI sysop "AXIOM"** answers mail and chat through Google Gemini. Without a key it uses
+  scripted replies, so the game is fully playable offline.
+- **English and German**, chosen by the caller.
+- **Per-caller saves**, a log of starts, AI calls and puzzles (never the API key or what callers type).
 
 ## Quick Start
 
-```bash
-# Install dependencies
-npm install
+1. Download `lastlogon-door-<version>.zip` from [Releases](../../releases) and unzip it to
+   your doors folder, e.g. `c:\mystic\doors\lastlogon\`.
+2. Add a DOOR32 menu command that runs `lastlogon.bat` with the node's drop-file folder
+   (Mystic: `D3  c:\mystic\doors\lastlogon\lastlogon.bat %P`).
+3. Optional: put a Google Gemini API key in `lastlogon.cfg` for the AI sysop.
+4. Try it locally first: `lastlogon.exe -L`.
 
-# Generate SSH host keys (required, one-time)
-npm run generate-keys
+## Requirements
 
-# Push database schema to SQLite
-npm run db:push
-
-# Start the BBS
-npm run dev
-```
-
-Then connect:
-
-```bash
-ssh -p 2222 -o StrictHostKeyChecking=no anyuser@localhost
-```
-
-## Prerequisites
-
-- **Node.js** >= 18
-- **npm** >= 9
-- **ssh-keygen** (comes with OpenSSH, needed for key generation)
-- An **Anthropic API key** (for the AI game features)
+- A BBS that writes one of the drop files above. DOOR32.SYS (socket handle) is the best choice
+  for telnet; FOSSIL/serial setups use the other formats as with any OpenDoors door.
+- Windows, 32 or 64-bit (the release is a 32-bit EXE; it runs on the author's Windows 10 32-bit BBS), or Linux if you build it yourself.
+- An ANSI terminal with the CP437 character set (SyncTERM, NetRunner, mTelnet, BBSTerm…).
+- Optional: a Google Gemini API key (free tier is enough) for the AI sysop.
 
 ## Installation
 
-1. Clone the repository:
+1. Unzip the release into its own folder. The folder must contain `lastlogon.exe`,
+   `lastlogon.bat`, `lastlogon.cfg`, `data\` and `art\`.
+2. The door writes `players\` (one save file per caller) and `lastlogon.log` in that folder,
+   so the BBS user account needs write access to it.
+3. Run `lastlogon.exe -L` to play locally and check that everything loads.
 
-```bash
-git clone https://github.com/kreuzhofer/last-logon.git
-cd last-logon
+## Setting Up the Door on Your BBS
+
+The door must start **in its own folder** (it reads `data\`, `art\` and `lastlogon.cfg` from
+the current folder). `LASTLOGON.BAT` does the `cd` for you:
+
+```bat
+cd /d %~dp0
+lastlogon.exe -D %1door32.sys %LLCOLS%
 ```
 
-2. Install dependencies:
-
-```bash
-npm install
-```
-
-3. Generate SSH host keys:
-
-```bash
-npm run generate-keys
-```
-
-This creates `config/ssh_host_key` (ed25519). The server will not start without it.
-
-4. Create the `.env` file (see next section).
-
-5. Push the database schema:
-
-```bash
-npm run db:push
-```
-
-6. (Optional) Seed demo data:
-
-```bash
-npm run seed
-```
-
-7. (Optional) Create a sysop account:
-
-```bash
-npm run create-sysop
-```
-
-## Environment Variables
-
-Create a `.env` file in the project root:
-
-```env
-# Required — SQLite database path (relative to prisma/ directory)
-DATABASE_URL="file:../data/bbs.sqlite3"
-
-# Required for AI game features — Anthropic API key
-ANTHROPIC_API_KEY="sk-ant-api03-your-key-here"
-```
-
-| Variable | Required | Description |
-|---|---|---|
-| `DATABASE_URL` | Yes | SQLite database connection string. The path is relative to the `prisma/` directory. Default: `file:../data/bbs.sqlite3` |
-| `ANTHROPIC_API_KEY` | For game | Anthropic API key for Claude. Required for AI-driven game features (killer conversations, AI puzzle hints, async messages). The BBS itself works without it — only the game's AI features need it. Get one at [console.anthropic.com](https://console.anthropic.com/). |
-
-### How the API key is used
-
-The Vercel AI SDK (`ai` + `@ai-sdk/anthropic`) reads `ANTHROPIC_API_KEY` from the environment automatically. It is used for:
-
-- Killer persona chat responses (structured tool_use with forced `respond_to_player`)
-- AI-generated puzzle hints (when pre-defined hints are exhausted)
-- Free-form answer evaluation (for AI-validated puzzles)
-- Conversation summarization (cost-saving context compression)
-- Async killer messages (background scheduler generates messages for inactive players)
-
-The first scripted beats (prologue) do **not** require API calls — they are pre-written in the base script. API calls only begin once the player progresses past the intro.
-
-## Configuration
-
-All configuration lives in `config/default.hjson` (HJSON format — JSON with comments).
-
-### General
-
-```hjson
-general: {
-  bbsName: "The Neon Underground"
-  sysopName: "The SysOp"
-  sysopEmail: "sysop@example.com"
-  tagline: "Where the 90s never ended"
-  maxNodes: 10                    // Max concurrent SSH connections
-  defaultTimeLimitMin: 60         // Session time limit in minutes
-  newUserAccessLevel: 20          // Access level for new registrations
-}
-```
-
-### Servers
-
-```hjson
-servers: {
-  ssh: {
-    enabled: true
-    port: 2222                    // SSH listen port
-    address: "0.0.0.0"           // Bind address
-    hostKeyPath: "config/ssh_host_key"
-  }
-  websocket: {
-    enabled: false                // Future feature
-    port: 8080
-    address: "0.0.0.0"
-  }
-}
-```
-
-### Terminal
-
-```hjson
-terminal: {
-  defaultWidth: 80               // Classic 80-column terminal
-  defaultHeight: 25              // Classic 25-row terminal
-  defaultBaudRate: 19200         // Simulated modem speed for effects
-  idleTimeoutSec: 300            // Disconnect after 5 min idle
-}
-```
-
-### Authentication
-
-```hjson
-auth: {
-  minPasswordLength: 6
-  maxLoginAttempts: 3
-  requireEmail: false
-  allow2FA: true                 // TOTP two-factor auth
-  allowSshKeys: true             // SSH public key authentication
-}
-```
-
-### Paths
-
-```hjson
-paths: {
-  art: "art"                     // ANSI art files
-  data: "data"                   // Data directory
-  files: "data/files"            // File area
-  logs: "data/logs"              // Log files
-}
-```
-
-### Logging
-
-```hjson
-logging: {
-  level: "info"                  // trace, debug, info, warn, error, silent
-  file: "data/logs/bbs.log"
-  console: true
-}
-```
-
-### Game (Last Logon)
-
-```hjson
-game: {
-  enabled: true                          // Set false to disable the game entirely
-  aiModel: "claude-sonnet-4-20250514"    // Anthropic model for AI features
-  maxAiCallsPerMinute: 6                // Rate limit per player
-  killerResponseDelayMin: 1800           // Min delay for async messages (30 min)
-  killerResponseDelayMax: 86400          // Max delay (24 hours)
-  inactivityReminderHours: 48           // Nag inactive players after 2 days
-}
-```
-
-### Other Config Files
-
-| File | Purpose |
+| BBS / host | Command |
 |---|---|
-| `config/menus.hjson` | Menu tree definitions (hotkeys, actions, layout) |
-| `config/message-areas.hjson` | Message conferences and areas (seeded to DB on startup) |
-| `config/base-script.hjson` | Narrative skeleton — chapters, beats, killer personality |
-| `config/last-logon/puzzles.hjson` | Puzzle definitions (answers, hints, validators) |
-| `config/last-logon/npcs.hjson` | NPC personalities and trigger conditions |
-| `config/last-logon/filesystem.hjson` | Pseudo-filesystem tree for the hidden terminal |
-| `config/last-logon/ai-prompts.hjson` | System prompt templates for Claude |
+| **Mystic** (menu command `D3`) | `c:\mystic\doors\lastlogon\lastlogon.bat %P` |
+| Mystic, 40-column callers | `c:\mystic\doors\lastlogon\lastlogon.bat %P 40` (e.g. on a menu item with ACS `!x80`) |
+| Any drop file | `lastlogon.exe -D <path to the drop file>` |
+| DOORDROP.INI host | set `DOORDROP_INI=<path>` or use `-D <path>\DOORDROP.INI` |
+| BBSDEV.DRP host | set `BBSDEV_DRP=<path>` |
+| Local play | `lastlogon.exe -L` |
 
-## Running the BBS
+Command-line options:
 
-### Development (hot-reload)
+| Option | Meaning |
+|---|---|
+| `-D <file>` | Drop file to read |
+| `-L` | Local mode (sysop plays at the console) |
+| `-COLS n` or `-COLS nxROWS` | Screen width (40, 80, 132…), optionally with rows, e.g. `-COLS 132x37` |
+| `-ROWS n` | Screen height |
 
-```bash
-npm run dev
+## Configuration (AI)
+
+`lastlogon.cfg` sits next to the EXE:
+
+```ini
+; provider = gemini, or none for scripted replies only
+provider = gemini
+model = gemini-3.7-flash
+fallback_model = gemini-3.1-flash-lite
+; your Gemini API key - or leave it blank and point key_file at
+; another file that has an "api_key = ..." line
+api_key =
+key_file =
+; seconds to wait for an answer
+timeout = 30
 ```
 
-### Production
+Keep comments on their own lines (starting with `;`).
 
-```bash
-npm run build
-npm start
-```
+- With no key, or when a call fails, AXIOM answers with scripted lines from the game data.
+- The key is only sent to `generativelanguage.googleapis.com` (in the `x-goog-api-key` header)
+  and is never shown on screen or written to the log.
+- `lastlogon.log` records each AI call's model, status and timing, so you can see usage.
 
-### Startup sequence
+## Screen Sizes
 
-1. Load configuration from `config/default.hjson`
-2. Initialize Prisma / SQLite database
-3. Seed message areas from `config/message-areas.hjson`
-4. Start SSH server on configured port
-5. Start game scheduler (hourly background check for inactive players)
+The door picks the size in this order:
 
-## Connecting
+1. `-COLS` / `-ROWS` on the command line
+2. `TERM_COLS` / `TERM_ROWS` from DOORDROP.INI
+3. The terminal's own answer to a cursor-position query (`ESC[6n`)
+4. 80×25
 
-```bash
-# Local
-ssh -p 2222 -o StrictHostKeyChecking=no anyuser@localhost
+| Width | Layout |
+|---|---|
+| 40–79 columns | Narrow layout; art from `art\<name>.c40.ans` (36 wide); up to 45 rows |
+| 80–131 columns | The original 80-column layout and art |
+| 132+ columns | Wide frame, the 80-column art centred in it |
 
-# Remote (replace with your server IP)
-ssh -p 2222 user@your-server-ip
-```
+## The Game
 
-Any username works for first connection — you'll be prompted to register a new account or log in to an existing one. Passwords are hashed with argon2.
+The board starts out completely normal. Horror creeps in over several calls.
 
-## The Game: Last Logon
-
-### Concept
-
-The entire BBS **is** the game world. Every player has a persistent game state that determines what they see in the BBS. The game starts with a completely normal BBS experience — horror creeps in gradually over multiple logins.
-
-### Chapters
-
-| Chapter | Title | Description |
+| Chapter | Title | What happens |
 |---|---|---|
-| Prologue | Welcome to the Board | Everything seems normal. Classic BBS. |
+| Prologue | Welcome to the Board | Everything seems normal. A classic BBS. |
 | Chapter 1 | Something's Off | Strange messages. A user mentions disappearances. |
-| Chapter 2 | The Game Begins | The killer notices you. Direct contact. |
+| Chapter 2 | The Game Begins | The sysop notices you. Direct contact. |
 | Chapter 3 | Cat and Mouse | Adaptive difficulty. NPC alliances. |
 | Chapter 4 | Closing In | Evidence mounting. Stakes rise. |
-| Chapter 5a | Gotcha | Good ending — killer caught. |
-| Chapter 5b | Last Logon | Cliffhanger — killer escapes. |
+| Chapter 5a | Gotcha | The killer is caught. |
+| Chapter 5b | Last Logon | The killer escapes. |
 
-### Game Features
+- **Board features unlock** as the story moves on.
+- **Hidden Terminal (T)**: `ls`, `cd`, `cat`, `grep`, `decode`, with Tab completion. Files unlock
+  with clues and reveal more clues.
+- **9 puzzles**: answers are recognised in chat, mail replies, board posts and `decode`.
+  The **Journal (J)** lists clues and solved puzzles, with hints.
+- **NPCs** send first-contact mail, answer your board posts and follow up in your threads.
+  A door has no server running between calls, so this happens at login and every few minutes.
+  AXIOM asks "Where are you?" after 48 hours away.
+- **Door Games (D)**: Matrix Rain, Number Station, Memory Sequence, Hack the Firewall and Worm,
+  unlocked by chapter. They hide secrets and feed three of the puzzles.
+  Arrow keys or W A S D; ESC leaves a game.
+- Lists (mail, messages, areas, bulletins, polls) use lightbars (Up/Down/PgUp/PgDn/Enter)
+  and also take a typed number.
 
-- **Progressive feature unlocking**: BBS features unlock as you progress (messages, bulletins, hidden files, system logs, admin traces)
-- **Killer AI persona**: Powered by Claude — adapts mood, trust, and behavior to each player
-- **5 puzzle types**: Cipher (ROT13), riddle (fuzzy matching), numeric, filesystem exploration, AI-evaluated evidence assembly
-- **Hidden terminal**: Pseudo-shell (`ls`, `cd`, `cat`, `grep`) to "hack" into system files — clue-gated areas
-- **NPCs**: Worried user, investigator, ghost user — each with personality and story arc
-- **Async gameplay**: The killer responds over hours. Background scheduler sends messages to inactive players.
-- **Bilingual**: Full English and German support (player choice at game start)
-
-### How AI Costs Are Managed
-
-- First scripted beats (prologue) require **zero API calls**
-- Rolling conversation window (last 15 messages + AI-generated summary)
-- Structured responses via forced tool_use (no wasted tokens)
-- Rate limiting: configurable max calls per minute per player
-- Deterministic puzzle validation for most puzzles (AI only for free-form answers)
-- Configurable killer response delays (hours, not seconds)
-
-## Testing
-
-### Run all tests
-
-```bash
-npm test
-```
-
-### Watch mode
-
-```bash
-npm run test:watch
-```
-
-### Test coverage
-
-81 tests across 4 test files:
-
-| Test File | What It Tests |
-|---|---|
-| `tests/game/base-script-loader.test.ts` | Config loading, chapters, beats, clues, puzzles, NPCs, filesystem, AI prompts, template interpolation |
-| `tests/game/puzzle-engine.test.ts` | All 6 validation strategies (exact, fuzzy, rot13, numeric, contains, AI fallback) |
-| `tests/game/game-layer.test.ts` | Feature unlocking, clue/beat/puzzle state, beat trigger types, chapter progression |
-| `tests/game/hidden-terminal.test.ts` | Path resolution, filesystem navigation, node visibility, clue gating |
-
-### Interactive game tester
-
-Test puzzles, explore the filesystem, and inspect game data without a full BBS session:
-
-```bash
-npx tsx scripts/test-game.ts
-```
-
-Options:
-1. Browse base script and killer personality
-2. Solve puzzles interactively (with hints and answer reveal)
-3. Explore the pseudo-filesystem (all clues unlocked)
-4. View NPC definitions
-5. View and interpolate AI prompt templates
-6. Chapter and beat overview
-
-## Project Structure
+## Files
 
 ```
-last-logon/
-├── config/
-│   ├── default.hjson              # Main BBS configuration
-│   ├── menus.hjson                # Menu definitions
-│   ├── message-areas.hjson        # Message board areas
-│   ├── base-script.hjson          # Game narrative skeleton
-│   └── last-logon/
-│       ├── puzzles.hjson          # Puzzle definitions
-│       ├── npcs.hjson             # NPC personalities
-│       ├── filesystem.hjson       # Pseudo-filesystem tree
-│       └── ai-prompts.hjson       # AI system prompt templates
-├── prisma/
-│   └── schema.prisma              # Database schema (23 models)
-├── src/
-│   ├── index.ts                   # Entry point
-│   ├── core/
-│   │   ├── bbs.ts                 # Main BBS loop & modules
-│   │   ├── config.ts              # Config loading
-│   │   ├── database.ts            # Prisma client singleton
-│   │   ├── events.ts              # Typed event bus
-│   │   ├── logger.ts              # Pino logger
-│   │   └── errors.ts              # Error types
-│   ├── server/
-│   │   ├── ssh-server.ts          # SSH server (ssh2)
-│   │   └── connection.ts          # Transport abstraction
-│   ├── terminal/
-│   │   ├── terminal.ts            # Terminal I/O (readKey, readLine, cursor)
-│   │   ├── screen-frame.ts        # 80x25 frame with borders & hotkeys
-│   │   ├── ansi.ts                # ANSI color/cursor codes
-│   │   └── menu-art.ts            # Generated menu art
-│   ├── auth/
-│   │   └── session.ts             # Session & auth management
-│   ├── messages/
-│   │   └── message-service.ts     # Message board CRUD
-│   ├── utils/
-│   │   └── pipe-codes.ts          # BBS pipe code parser (|00-|23)
-│   └── game/
-│       ├── index.ts               # Game entry point & menu
-│       ├── game-layer.ts          # Central game logic & state
-│       ├── game-types.ts          # TypeScript interfaces
-│       ├── game-init.ts           # Language select & prologue
-│       ├── ai-engine.ts           # Vercel AI SDK + Anthropic
-│       ├── base-script-loader.ts  # HJSON config loader
-│       ├── narrative.ts           # Typewriter effects & chat UI
-│       ├── hidden-terminal.ts     # Pseudo-shell (ls, cd, cat, grep)
-│       ├── message-bridge.ts      # Game messages → BBS messages
-│       ├── scheduler.ts           # Background job for async messages
-│       └── puzzles/
-│           └── puzzle-engine.ts   # Puzzle framework & validation
-├── tests/
-│   ├── setup.ts                   # Test setup (mocked config)
-│   └── game/
-│       ├── base-script-loader.test.ts
-│       ├── puzzle-engine.test.ts
-│       ├── game-layer.test.ts
-│       └── hidden-terminal.test.ts
-├── scripts/
-│   ├── generate-ssh-keys.ts       # SSH key generation
-│   └── test-game.ts               # Interactive game tester
-├── data/                          # SQLite database & logs (gitignored)
-├── art/                           # ANSI art files
-├── vitest.config.ts
-├── package.json
-├── tsconfig.json
-└── .env                           # Environment variables (not in repo)
+lastlogon/
+├── lastlogon.exe      the door (32-bit Windows)
+├── LASTLOGON.BAT      launcher for the BBS menu
+├── lastlogon.cfg      AI settings
+├── README.TXT         sysop notes
+├── data/              game content (JSON, converted from the original hjson)
+├── art/               ANSI screens (CP437, |nn pipe colours; *.c40.ans for 40 columns)
+├── players/           one save file per caller (created automatically)
+└── lastlogon.log      log (created automatically)
 ```
 
-## Database
-
-SQLite via Prisma ORM. The database is stored at `data/bbs.sqlite3`.
-
-### Core BBS models
-
-`User`, `Node`, `Oneliner`, `Bulletin`, `LastCaller`, `Poll`, `PollOption`, `PollVote`, `DoorGame`, `MessageConference`, `MessageArea`, `Message`, `MessageRead`, `GameState`, `GameScore`, `SystemLog`
-
-### Last Logon game models
-
-| Model | Purpose |
-|---|---|
-| `PlayerGame` | Per-player game state (chapter, phase, killer mood/trust, clues, puzzles, features) |
-| `GameEvent` | Timeline of story events for AI memory (type, importance, chapter) |
-| `GameNPC` | NPCs instantiated per player (handle, role, personality, relationship) |
-| `GameConversation` | AI conversation log (messages between player and killer) |
-| `GameNotification` | Pending notifications (killer messages, story events) |
-| `GamePuzzleState` | Puzzle progress (attempts, hints used, solved status) |
-
-### Database commands
-
-```bash
-npm run db:push       # Apply schema changes to SQLite
-npm run db:generate   # Regenerate Prisma client after schema edits
-npm run db:studio     # Open Prisma Studio GUI (browser-based)
-```
-
-## Scripts Reference
-
-| Command | Description |
-|---|---|
-| `npm run dev` | Start BBS with hot-reload (tsx --watch) |
-| `npm run build` | Production build (tsup, ESM output) |
-| `npm start` | Run production build |
-| `npm test` | Run tests (vitest) |
-| `npm run test:watch` | Run tests in watch mode |
-| `npm run lint` | ESLint on src/ |
-| `npm run format` | Prettier on src/ and config/ |
-| `npm run generate-keys` | Generate SSH host keys (one-time) |
-| `npm run create-sysop` | Create sysop account interactively |
-| `npm run seed` | Seed demo data (users, messages) |
-| `npm run db:push` | Push Prisma schema to SQLite |
-| `npm run db:generate` | Regenerate Prisma client |
-| `npm run db:studio` | Open Prisma Studio in browser |
-| `npx tsx scripts/test-game.ts` | Interactive game/puzzle tester |
-
-## Architecture
-
-### Connection Flow
+In this repository, `door/` holds the door's source:
 
 ```
-SSH Client → ssh-server.ts → SSHConnection → Terminal → Session → ScreenFrame → bbs.ts
+door/
+├── src/                                  C source (OpenDoors + cJSON)
+├── data/, art/                           game content and screens
+├── tools/convert.py                      converts the original hjson data to JSON
+├── opendoors-doordrop-pcboard.patch      OpenDoors changes (DOORDROP.INI, PCBOARD.SYS, telnet Enter fix)
+├── build.sh                              Linux and 32-bit Windows build
+├── LASTLOGON.BAT, lastlogon.cfg.sample, README.TXT
+└── third_party/                          cJSON licence
 ```
 
-### Game Flow
+## Building from Source
 
+You need GCC, the `i686-w64-mingw32` cross compiler (for Windows), CMake and Ninja.
+
+```sh
+# 1. OpenDoors, with this door's patch
+git clone https://github.com/RealDeuce/OpenDoors.git
+cd OpenDoors
+git checkout 2325949
+git apply ../last-logon/door/opendoors-doordrop-pcboard.patch
+cmake -G Ninja -B build-lin -DCMAKE_BUILD_TYPE=Release && ninja -C build-lin
+cmake -G Ninja -B build-w32 -DCMAKE_BUILD_TYPE=Release -DCMAKE_SYSTEM_NAME=Windows \
+      -DCMAKE_C_COMPILER=i686-w64-mingw32-gcc && ninja -C build-w32
+cd ..
+
+# 2. The door
+cd last-logon/door
+OD=../../OpenDoors ./build.sh        # bin/lastlogon (Linux) and bin/lastlogon.exe (Windows)
 ```
-Player Login → GameLayer.onPlayerLogin() → Check Notifications → Main Menu
-                                                                      │
-                    ┌──────────────┬──────────────┬──────────────┐    │
-                    ▼              ▼              ▼              ▼    ▼
-              Terminal Chat   Messages    Hidden Terminal   Journal  Puzzles
-              (AI Killer)    (Killer/NPC)  (Pseudo-Shell)  (Clues)  (Cipher/Riddle)
-                    │              │              │              │    │
-                    └──────────────┴──────────────┴──────────────┘    │
-                                        │                             │
-                              GameLayer (state updates)               │
-                                        │                             │
-                              AI Engine (Claude API)                  │
-                                        │                             │
-                              Base Script (HJSON) ────────────────────┘
-```
 
-### Key Design Decisions
-
-- **ESM modules** with `.js` import extensions (TypeScript source, ESM output)
-- **ScreenFrame pattern**: Every screen renders within an 80x25 bordered frame
-- **Pipe codes**: Classic BBS `|00`-`|15` foreground, `|16`-`|23` background colors
-- **Singleton config**: `getConfig()` returns cached parsed HJSON
-- **Prisma singleton**: `getDb()` returns shared Prisma client
-- **Structured AI responses**: Forced tool_use (`respond_to_player`) ensures predictable response format
-- **Pre-scripted intro**: Prologue beats are hardcoded — no API calls until the player progresses
-
-## Access Levels
-
-| Level | Role | Capabilities |
-|---|---|---|
-| 0 | Locked | Cannot log in |
-| 20 | New User | Basic BBS features |
-| 100 | Normal | Full BBS access |
-| 200 | Co-SysOp | Moderation tools |
-| 255 | SysOp | Full admin access |
+The OpenDoors patch adds DOORDROP.INI and PCBOARD.SYS support and fixes a telnet issue
+where Enter had to be pressed twice.
 
 ## License
 
-MIT
+- Last Logon (original game, story, content and art): MIT, © Daniel Kreuzhofer.
+- OpenDoors: LGPL 2.1. It is linked statically; the full source of the door and the OpenDoors
+  patch are included so it can be rebuilt and relinked.
+- cJSON: MIT, © Dave Gamble and cJSON contributors.

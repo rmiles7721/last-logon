@@ -11,6 +11,50 @@ index ea3e1e0..779104d 100644
  #define NO_DOOR_FILE          100      /* No door information file was found */
  
  /* Error type (od_control.od_error). */
+diff --git a/src/ODCom.c b/src/ODCom.c
+index e7fd300..397ac22 100644
+--- a/src/ODCom.c
++++ b/src/ODCom.c
+@@ -3070,8 +3070,13 @@ tODResult ODComGetByte(tPortHandle hPort, char *pbtNext, BOOL bWait)
+                   }
+                   if(btReceived == '\r')
+                   {
++                     /* Deliver CR at once; a following LF or NUL is dropped
++                      * when it arrives (telnet CR LF / CR NUL). Holding the
++                      * CR until the next byte made Enter need two presses
++                      * on clients that send a bare CR. */
+                      pPortInfo->TelnetInputState = kTelnetInputCR;
+-                     continue;
++                     *pbtNext = '\r';
++                     return(kODRCSuccess);
+                   }
+                   *pbtNext = (char)btReceived;
+                   return(kODRCSuccess);
+@@ -3118,12 +3123,20 @@ tODResult ODComGetByte(tPortHandle hPort, char *pbtNext, BOOL bWait)
+ 
+                case kTelnetInputCR:
+                   pPortInfo->TelnetInputState = kTelnetInputData;
+-                  *pbtNext = '\r';
+-                  if(btReceived != '\n' && btReceived != '\0')
++                  if(btReceived == '\n' || btReceived == '\0')
++                     continue;
++                  if(btReceived == TELNET_IAC)
++                  {
++                     pPortInfo->TelnetInputState = kTelnetInputIAC;
++                     continue;
++                  }
++                  if(btReceived == '\r')
+                   {
+-                     pPortInfo->bTelnetInputReplay = TRUE;
+-                     pPortInfo->btTelnetInputReplay = btReceived;
++                     pPortInfo->TelnetInputState = kTelnetInputCR;
++                     *pbtNext = '\r';
++                     return(kODRCSuccess);
+                   }
++                  *pbtNext = (char)btReceived;
+                   return(kODRCSuccess);
+ 
+                default:
 diff --git a/src/ODInEx1.c b/src/ODInEx1.c
 index c6dcc6a..132fc5f 100644
 --- a/src/ODInEx1.c
