@@ -1,4 +1,4 @@
-LAST LOGON - OpenDoors door edition                          v0.6.0 (Phase 6)
+LAST LOGON - OpenDoors door edition                          v0.7.0         
 =================================================================================
 A port of "Last Logon" by Daniel Kreuzhofer (MIT license,
 https://github.com/kreuzhofer/last-logon): an AI-driven horror/mystery game in
@@ -68,11 +68,12 @@ STATUS (Phase 6 of 6)
   memory_glitch puzzles. Arrow keys or W A S D; ESC leaves a game.
   Enter works with one press (0.5.1: OpenDoors held a bare telnet CR until
   the next key). 40-column screens use up to 45 rows (0.6.0).
-  40-column callers get art\*.c40.ans (36 wide) in place of the 76-column art.
+  Not yet: 40-column art.
   lastlogon.log in the door folder logs starts, AI calls (timing, status),
   puzzles and chapter changes - never the API key or what callers type.
 
 LICENSES
+  This door edition: MIT (see LICENSE).
   Last Logon (original game, content, art): MIT, (c) Daniel Kreuzhofer.
   OpenDoors: LGPL 2.1 (statically linked; full source of this door and the
   modified OpenDoors are included so it can be rebuilt/relinked).

@@ -406,9 +406,15 @@ void beats_run(const char *action)
       {
          if(!strcmp(tag, "first_login") || !strcmp(tag, "confrontation") || !strcmp(tag, "resolution") || !strcmp(tag, "escape"))
          {
+            /* effects as the story darkens: the welcome is just typed out;
+             * the confrontation flashes and distorts; the escape glitches */
+            fx_begin();
+            if(!strcmp(tag, "confrontation")) { fx_flash(); fx_distort(); }
+            else if(!strcmp(tag, "escape")) { fx_glitch(); fx_distort(); }
+            else if(!strcmp(tag, "resolution")) fx_glitch();
             fr_refresh(game_bbs_name(), g_pl.de ? "Systemnachricht" : "System Message", HK_BACK, 0);
             fr_skip();
-            fr_text_block(txt);
+            fr_text_block_typed(txt, 18);
             fr_any_key();
          }
          else

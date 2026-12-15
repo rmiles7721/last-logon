@@ -7,7 +7,7 @@
 #include "OpenDoor.h"
 #include "cJSON.h"
 
-#define LL_VERSION "0.6.0"
+#define LL_VERSION "0.7.0"
 
 /* ---- term.c ---- */
 void ll_color(int fg, int bg);
@@ -143,6 +143,19 @@ void journal_screen(void);
 
 /* ---- games.c ---- */
 void games_menu(void);
+
+/* fx.c - screen effects (upstream narrative.ts) */
+void fx_begin(void);
+int  fx_skipped(void);
+void fx_pause(int ms);
+void fx_type(const char *pipetext, int ms);
+void fx_glitch(void);
+void fx_flash(void);
+void fx_distort(void);
+void fx_creepy(const char *text, int fg);
+void fx_connect(void);
+void fx_disconnect(void);
+void fr_text_block_typed(const char *utf8pipe, int ms);  /* fr_text_block, typed out */
 
 /* ---- terminal.c ---- */
 void hidden_terminal(void);

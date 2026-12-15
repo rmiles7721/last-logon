@@ -125,9 +125,10 @@ static void check_progression(void)
    {
       strncpy(g_pl.chapter, "complete", sizeof(g_pl.chapter) - 1);
       pl_save();
+      fx_begin(); fx_distort();
       fr_refresh(bbs_name(), "...", HK_ANY, 0);
       fr_skip(); fr_skip(); fr_skip();
-      fr_center("|12T H E   E N D");
+      { int r = fr_row(); ll_goto(r, FR_LEFT + (FR_WIDTH - 13) / 2); fx_creepy("T H E   E N D", 12); fr_set_row(r + 1); }
       fr_skip();
       fr_center(g_pl.de ? "|07Die Geschichte der Neon Underground ist erz\x84hlt." : "|07The story of The Neon Underground has been told.");
       fr_center(g_pl.de ? "|08Danke f\x81r's Spielen." : "|08Thanks for playing.");
@@ -140,6 +141,9 @@ static void check_progression(void)
    f = cJSON_GetObjectItemCaseSensitive(next, "features");
    cJSON_ArrayForEach(r, f) if(cJSON_IsString(r)) pl_unlock(r->valuestring);
    pl_save();
+   /* from chapter 2 on the sysop knows about you: the screen glitches and flashes */
+   fx_begin();
+   if(strcmp(to, "chapter1")) { fx_glitch(); fx_flash(); }
    fr_refresh(bbs_name(), "...", HK_ANY, 0);
    fr_skip(); fr_skip(); fr_skip();
    {
@@ -149,7 +153,7 @@ static void check_progression(void)
       { char cp[200]; ll_utf8_to_cp437(line, cp, sizeof(cp)); fr_center(cp); }
       fr_skip();
       snprintf(line, sizeof(line), "|07%s", data_str(next, "description", g_pl.de));
-      fr_text_block(line);
+      fr_text_block_typed(line, 18);
    }
    fr_any_key();
    chapter_mail();
@@ -263,6 +267,8 @@ static void goodbye(void)
    fr_refresh(bbs_name(), "Goodbye", NULL, 0);
    fr_art("goodbye.ans");
    fr_skip();
+   /* once the sysop has noticed you (chapter 2 on), leaving glitches */
+   if(strcmp(g_pl.chapter, "prologue") && strcmp(g_pl.chapter, "chapter1")) fx_disconnect();
    fr_center(g_pl.de ? "|08NO CARRIER" : "|08NO CARRIER");
    ll_pause_ms(1500);
 }
@@ -444,6 +450,9 @@ int main(int argc, char *argv[])
    welcome(isnew);
    if(isnew) choose_language();
    login_screen(isnew);
+   /* connectionEffect: at the start of a new game, and for returning players
+    * past the prologue (game-init.ts, bbs.ts) - here with a dial-up handshake */
+   if(isnew || strcmp(g_pl.chapter, "prologue")) fx_connect();
    g_prev_login = g_pl.last_login;
    g_pl.last_login = (long)time(NULL);
    ++g_pl.logins;

@@ -53,6 +53,9 @@ SSH BBS is still in the rest of the repository, documented in [README-SSH.md](RE
   Hack the Firewall and Worm.
 - **AI sysop "AXIOM"** answers mail and chat through Google Gemini. Without a key it uses
   scripted replies, so the game is fully playable offline.
+- **Atmosphere effects** from the original: an animated dial-up handshake and CONNECTION ESTABLISHED,
+  typed-out story screens, glitches, screen flashes and distortion as the story darkens.
+  Any key skips an effect.
 - **English and German**, chosen by the caller.
 - **Per-caller saves**, a log of starts, AI calls and puzzles (never the API key or what callers type).
 
@@ -228,6 +231,7 @@ where Enter had to be pressed twice.
 
 ## License
 
+- This door edition (`door/`): **MIT** — see [`door/LICENSE`](door/LICENSE).
 - Last Logon (original game, story, content and art): MIT, © Daniel Kreuzhofer.
 - OpenDoors: LGPL 2.1. It is linked statically; the full source of the door and the OpenDoors
   patch are included so it can be rebuilt and relinked.

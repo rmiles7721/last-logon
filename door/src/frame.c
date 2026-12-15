@@ -171,6 +171,8 @@ static void clip(const char *in, char *out, size_t outlen, int width)
    out[o] = '\0';
 }
 
+static int type_ms = 0;   /* > 0: fr_line types its text out (fr_text_block_typed) */
+
 void fr_line(const char *pipetext)
 {
    char buf[1200];
@@ -178,7 +180,8 @@ void fr_line(const char *pipetext)
    clip(pipetext, buf, sizeof(buf), FR_WIDTH);
    ll_goto(row, FR_LEFT);
    ll_color(7, 0);
-   ll_pipe(buf);
+   if(type_ms > 0) { fx_type(buf, type_ms); fx_pause(120); }
+   else ll_pipe(buf);
    ll_color(7, 0);
    ++row;
 }
@@ -203,9 +206,9 @@ void fr_center(const char *pipetext)
    fr_line(buf);
 }
 
-/* Art is drawn for 76 columns. On narrow screens art/<name>.c40.ans is used
+/* Art is up to 76 columns, centred by its widest line. On narrow screens art/<name>.c40.ans is used
  * when it exists (36 wide), otherwise nothing is drawn (callers fall back to
- * text). On wide screens the 76-column art is centred. */
+ * text). */
 int fr_art(const char *name)
 {
    char path[260], line[1024], pad[100] = "";
@@ -229,12 +232,24 @@ int fr_art(const char *name)
    else
    {
       snprintf(path, sizeof(path), "art%c%s", sep, name);
-      indent = (FR_WIDTH - 76) / 2;
+   }
+   if((f = fopen(path, "rb")) == NULL) return 0;
+   if(!LL_NARROW)
+   {
+      /* centre the art by its widest line */
+      int w = 0;
+      while(fgets(line, sizeof(line), f) != NULL)
+      {
+         size_t n = strlen(line);
+         while(n && (line[n-1] == '\n' || line[n-1] == '\r')) line[--n] = '\0';
+         if(ll_pipe_len(line) > w) w = ll_pipe_len(line);
+      }
+      rewind(f);
+      indent = (FR_WIDTH - w) / 2;
       if(indent < 0) indent = 0;
       if(indent > 98) indent = 98;
       memset(pad, ' ', indent); pad[indent] = '\0';
    }
-   if((f = fopen(path, "rb")) == NULL) return 0;
    while(fgets(line, sizeof(line), f) != NULL && fr_remaining() > 0)
    {
       size_t n = strlen(line);
@@ -318,6 +333,14 @@ void fr_text_block(const char *utf8)
       if(!nl) break;
       p = nl + 1;
    }
+}
+
+void fr_text_block_typed(const char *utf8, int ms)
+{
+   fx_begin();
+   type_ms = ms;
+   fr_text_block(utf8);
+   type_ms = 0;
 }
 
 /* Content area full: "more" prompt, clear the inside of the frame, start at the top. */
