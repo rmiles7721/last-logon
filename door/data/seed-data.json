@@ -1,0 +1,2172 @@
+{
+ "users": [
+  {
+   "handle": "AXIOM",
+   "location": "Unknown",
+   "createdAt": "1994-03-15T00:00:00.000Z",
+   "lastLoginAt": "2026-03-28T02:14:00.000Z",
+   "role": "SysOp — the enigmatic board operator, been here since the beginning"
+  },
+  {
+   "handle": "NIGHTOWL",
+   "location": "Portland, OR",
+   "createdAt": "2023-06-12T21:30:00.000Z",
+   "lastLoginAt": "2026-03-27T03:22:00.000Z",
+   "role": "Regular — night-shift poster, always online past midnight"
+  },
+  {
+   "handle": "PHANTOM_X",
+   "location": "Austin, TX",
+   "createdAt": "2022-03-08T18:45:00.000Z",
+   "lastLoginAt": "2025-09-20T01:10:00.000Z",
+   "role": "Disappeared — noticed strange things in the system, then vanished"
+  },
+  {
+   "handle": "VOID_WALKER",
+   "location": "",
+   "createdAt": "2024-01-20T23:00:00.000Z",
+   "lastLoginAt": "2025-11-28T22:45:00.000Z",
+   "role": "Disappeared — nihilistic poster who drifted away quietly"
+  },
+  {
+   "handle": "BYTE_RUNNER",
+   "location": "Seattle, WA",
+   "createdAt": "2023-09-01T14:00:00.000Z",
+   "lastLoginAt": "2026-03-28T01:05:00.000Z",
+   "role": "Regular — enthusiastic retro computing nerd, friendly presence"
+  },
+  {
+   "handle": "NEON_PULSE",
+   "location": "Berlin, DE",
+   "createdAt": "2024-03-22T20:15:00.000Z",
+   "lastLoginAt": "2026-03-27T23:50:00.000Z",
+   "role": "Regular — bilingual poster from Germany, into modern tech"
+  },
+  {
+   "handle": "CIRCUIT_JANE",
+   "location": "Toronto, CA",
+   "createdAt": "2023-04-14T16:30:00.000Z",
+   "lastLoginAt": "2026-01-20T02:30:00.000Z",
+   "role": "Sporadic — comes and goes, retro software expert, dry humor"
+  },
+  {
+   "handle": "DARK_MATTER",
+   "location": "San Francisco, CA",
+   "createdAt": "2022-01-05T19:00:00.000Z",
+   "lastLoginAt": "2026-03-26T00:15:00.000Z",
+   "role": "Old-timer — been around almost as long as the board, seen everything"
+  },
+  {
+   "handle": "MERCURY_R",
+   "location": "Chicago, IL",
+   "createdAt": "2024-02-10T22:00:00.000Z",
+   "lastLoginAt": "2025-12-20T23:40:00.000Z",
+   "role": "Disappeared — showed up briefly, asked unsettling questions, then gone"
+  }
+ ],
+ "messages": [
+  {
+   "areaTag": "local.general",
+   "fromHandle": "AXIOM",
+   "toName": "All",
+   "subject": "Welcome to The Neon Underground",
+   "body": "Welcome, all.\n\nThis board has been running in one form or another since 1994.\nThe hardware has changed. The software has changed. But the spirit\nremains the same.\n\nPost freely. Explore the system. Respect each other.\n\nThe SysOp is always watching.\n\n— AXIOM",
+   "daysAgo": 540
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "DARK_MATTER",
+   "toName": "AXIOM",
+   "subject": "Re: Welcome to The Neon Underground",
+   "replyToSubject": "Welcome to The Neon Underground",
+   "body": "Good to see the board back online. I remember the last incarnation —\nthe one running on Telegard. That must have been, what, 2005?\n\nDifferent software now. Different feel. But the name is the same.\nAnd so is the SysOp, apparently.\n\nGlad to be here, AXIOM. As always.",
+   "daysAgo": 538
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "NIGHTOWL",
+   "toName": "All",
+   "subject": "Re: Welcome to The Neon Underground",
+   "replyToSubject": "Welcome to The Neon Underground",
+   "body": "Found this board through a link on a retro computing forum. Can't\nbelieve places like this still exist.\n\nThe terminal UI is gorgeous. Feels like stepping back in time.\nLooking forward to being part of this community.",
+   "daysAgo": 420
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "All",
+   "subject": "Re: Welcome to The Neon Underground",
+   "replyToSubject": "Welcome to The Neon Underground",
+   "body": "Love the retro vibe here. I've been looking for an active BBS for\nmonths. Most of them are ghost towns these days.\n\nThis one feels... alive. Something about it.",
+   "daysAgo": 350
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "Re: Welcome to The Neon Underground",
+   "replyToSubject": "Welcome to The Neon Underground",
+   "body": "Bin gerade erst dazugestossen — ich meine, just joined! Sorry,\nEnglish is not always my first instinct when I'm excited.\n\nThis board is beautiful. The colors, the menus, everything. Feels\nlike discovering a secret room in the internet.",
+   "daysAgo": 280
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "PHANTOM_X",
+   "toName": "All",
+   "subject": "Has anyone noticed the system logs?",
+   "body": "I was poking around the terminal and noticed some odd entries in the\nsystem log. Timestamps that don't match up. Activity on nodes when\nnobody was connected.\n\nProbably just a glitch, but it gave me a weird feeling.\n\nAnyone else seen anything like this?",
+   "daysAgo": 210
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "DARK_MATTER",
+   "toName": "PHANTOM_X",
+   "subject": "Re: Has anyone noticed the system logs?",
+   "replyToSubject": "Has anyone noticed the system logs?",
+   "body": "What do you mean? I've been on this board for years and never noticed\nanything strange in the logs. Then again, I don't usually go digging\naround in system directories.\n\nWhat exactly did you see?",
+   "daysAgo": 209
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "PHANTOM_X",
+   "toName": "DARK_MATTER",
+   "subject": "Re: Has anyone noticed the system logs?",
+   "replyToSubject": "Has anyone noticed the system logs?",
+   "body": "Activity entries at 2am, 3am, 4am. Node 0 showing active sessions\nbut the caller log doesn't show anyone connected at those times.\nRepeated patterns, like clockwork. Every Friday.\n\nCould be automated maintenance, I guess. But the entries are tagged\nas interactive sessions, not batch jobs.",
+   "daysAgo": 208
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "NIGHTOWL",
+   "toName": "PHANTOM_X",
+   "subject": "Re: Has anyone noticed the system logs?",
+   "replyToSubject": "Has anyone noticed the system logs?",
+   "body": "I'm on late most nights and I've noticed the board goes into a kind\nof... maintenance mode on Friday nights. Connection drops around\nmidnight. Comes back around 3am.\n\nAXIOM posted about scheduled maintenance. That's probably all it is.",
+   "daysAgo": 207
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "PHANTOM_X",
+   "toName": "All",
+   "subject": "Re: Has anyone noticed the system logs?",
+   "replyToSubject": "Has anyone noticed the system logs?",
+   "body": "Yeah, I saw the maintenance announcement. That explains the downtime.\n\nBut it doesn't explain the sessions I'm seeing *during* the\nmaintenance window. Something is happening on those Friday nights\nthat isn't just backups.\n\nI found files in a directory I don't think I was supposed to see.\nGoing to dig a little deeper.",
+   "daysAgo": 195
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "PHANTOM_X",
+   "toName": "DARK_MATTER",
+   "subject": "Re: Has anyone noticed the system logs?",
+   "replyToSubject": "Has anyone noticed the system logs?",
+   "body": "Nevermind, forget it. I went back to check and the entries\nI saw before are gone now. The directory too. Maybe I misread\nsomething. Maybe I was tired.\n\nForget I said anything.",
+   "daysAgo": 190
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "Late night sessions are the best",
+   "body": "There's something about connecting to a BBS at 2am that just hits\ndifferent. The quiet, the glow of the terminal, the slow scroll of\ntext. It's meditative.\n\nIn Berlin it's already morning when the US crowd is logging on at\nnight. Different timezone, different vibe. Who else is a night owl?",
+   "daysAgo": 145
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "NEON_PULSE",
+   "subject": "Re: Late night sessions are the best",
+   "replyToSubject": "Late night sessions are the best",
+   "body": "Agreed. Something about 2am on a BBS feels like you're the last\nperson on earth. Just you and the machine.\n\nI swear the board responds faster at night too. Less load, maybe.\nOr maybe it just *wants* you to stay longer.",
+   "daysAgo": 143
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "NIGHTOWL",
+   "toName": "All",
+   "subject": "Re: Late night sessions are the best",
+   "replyToSubject": "Late night sessions are the best",
+   "body": "The board feels different at night. I can't explain it exactly.\nDuring the day it's just a BBS. But late at night, it feels like\nsomething else entirely. Like the walls are thinner somehow.\n\n...I need more coffee.",
+   "daysAgo": 141
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "VOID_WALKER",
+   "toName": "All",
+   "subject": "Re: Late night sessions are the best",
+   "replyToSubject": "Late night sessions are the best",
+   "body": "Night is when the masks come off. During the day we perform for\neach other. At night we're honest.\n\nI only post at night. Draw your own conclusions.",
+   "daysAgo": 139
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "All",
+   "subject": "Re: Late night sessions are the best",
+   "replyToSubject": "Late night sessions are the best",
+   "body": "VOID_WALKER, that's very philosophical for a Tuesday.\n\nBut yeah, I get it. There's a reason the best BBS sessions always\nhappened after midnight. Something about the quiet hours. The glow.\n\nMy wife thinks I'm insane for staying up to use a BBS in 2026.\nShe's probably right.",
+   "daysAgo": 138
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "All",
+   "subject": "Anyone heard from PHANTOM_X?",
+   "body": "Haven't seen PHANTOM_X on the board in months. Their last posts\nwere kind of weird — talking about system logs and strange activity.\nThen they just said \"forget it\" and vanished.\n\nAnyone know if they're okay? Did they just move on to another board?",
+   "daysAgo": 150
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "DARK_MATTER",
+   "toName": "BYTE_RUNNER",
+   "subject": "Re: Anyone heard from PHANTOM_X?",
+   "replyToSubject": "Anyone heard from PHANTOM_X?",
+   "body": "Not in months. Probably just moved on. People drift in and out of\nBBSes all the time. It's the nature of the scene.\n\nI wouldn't read too much into their last posts. Some people just\nlike to be dramatic.",
+   "daysAgo": 149
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "VOID_WALKER",
+   "toName": "All",
+   "subject": "Re: Anyone heard from PHANTOM_X?",
+   "replyToSubject": "Anyone heard from PHANTOM_X?",
+   "body": "People come and go. That's BBSes. That's life.\n\nNo point in getting attached to handles on a screen. We're all just\ntext in a terminal window. When the cursor stops blinking, does it\nmatter why?",
+   "daysAgo": 147
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "NIGHTOWL",
+   "toName": "All",
+   "subject": "Re: Anyone heard from PHANTOM_X?",
+   "replyToSubject": "Anyone heard from PHANTOM_X?",
+   "body": "I talked to PHANTOM_X a few times. They seemed genuinely spooked\nabout whatever they found in those logs. Then that last post where\nthey suddenly said \"forget it\" — that didn't sound like them at all.\n\nProbably nothing. But it bugs me.",
+   "daysAgo": 146
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "All",
+   "subject": "Re: Anyone heard from PHANTOM_X?",
+   "replyToSubject": "Anyone heard from PHANTOM_X?",
+   "body": "I barely knew them, but the pattern is familiar. People dig into\nthings they shouldn't, get paranoid, burn out, leave. Happens on\nevery BBS I've been on.\n\nNot everything is a conspiracy. Sometimes people just lose interest.",
+   "daysAgo": 145
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "DARK_MATTER",
+   "toName": "All",
+   "subject": "Re: Anyone heard from PHANTOM_X?",
+   "replyToSubject": "Anyone heard from PHANTOM_X?",
+   "body": "I've seen boards go dark before. I've seen users disappear. It\nhappens. This one feels different though. Can't put my finger on why.\n\nBut CIRCUIT_JANE is right. No point in conspiracy theories. They\nmoved on. End of story.",
+   "daysAgo": 143
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "MERCURY_R",
+   "toName": "All",
+   "subject": "First time here, looks cool",
+   "body": "Hey everyone! Just found this place through a friend of a friend.\nThe aesthetic is incredible — feels like I traveled back to 1994.\n\nAny tips for a newbie? What should I check out first?",
+   "daysAgo": 105
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "MERCURY_R",
+   "subject": "Re: First time here, looks cool",
+   "replyToSubject": "First time here, looks cool",
+   "body": "Welcome aboard! Check out the message areas — retro.hardware and\nretro.bbs are my favorites. The one-liners wall is fun too.\n\nAnd poke around the door games if the SysOp has any running. This\nplace has a lot of corners to explore.",
+   "daysAgo": 104
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "MERCURY_R",
+   "toName": "BYTE_RUNNER",
+   "subject": "Re: First time here, looks cool",
+   "replyToSubject": "First time here, looks cool",
+   "body": "Thanks! I've been reading through the old messages and this\ncommunity seems great. Really active for a BBS.\n\nQuick question — how long has this board been running? AXIOM's\nwelcome says 1994 but some of the messages don't go back that far.\nWas there a wipe at some point?",
+   "daysAgo": 102
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "DARK_MATTER",
+   "toName": "MERCURY_R",
+   "subject": "Re: First time here, looks cool",
+   "replyToSubject": "First time here, looks cool",
+   "body": "The board has been through several incarnations. Different hardware,\ndifferent software, different eras. But AXIOM has been the constant\nthrough all of them. At least, that's the handle that's always there.\n\nWhether it's been the same person all along... well, who can say?\nWelcome to The Neon Underground. Stick around.",
+   "daysAgo": 101
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "NIGHTOWL",
+   "toName": "All",
+   "subject": "Friday night maintenance — anyone else annoyed?",
+   "body": "So every Friday night the board goes down from midnight to 3am.\nThat's prime BBS time for us night owls. Can't AXIOM do the\nmaintenance on a Tuesday morning or something?\n\nThree hours seems like a long time for \"routine backups\" too.\nWhat's even being backed up that takes three hours?",
+   "daysAgo": 160
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "NIGHTOWL",
+   "subject": "Re: Friday night maintenance — anyone else annoyed?",
+   "replyToSubject": "Friday night maintenance — anyone else annoyed?",
+   "body": "Yeah, it's a bummer. I tried connecting during the window once just\nto see what happens and my SSH client just hung. No response at all,\nnot even a refused connection. Like the machine wasn't even there.\n\nWeird. Usually when a service is down you get a connection refused.\nThis was just... nothing. Like a black hole.",
+   "daysAgo": 158
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "All",
+   "subject": "Re: Friday night maintenance — anyone else annoyed?",
+   "replyToSubject": "Friday night maintenance — anyone else annoyed?",
+   "body": "Three hours for backups on a BBS this size? That's absurd. The\nentire database can't be more than a few hundred megs. You could\nback it up in seconds.\n\nI've run BBS software before. Maintenance means rebooting the\nservice and maybe rotating logs. Ten minutes, tops.\n\nWhatever AXIOM is doing for three hours, it isn't backups.",
+   "daysAgo": 156
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "DARK_MATTER",
+   "toName": "All",
+   "subject": "Re: Friday night maintenance — anyone else annoyed?",
+   "replyToSubject": "Friday night maintenance — anyone else annoyed?",
+   "body": "The SysOp does what the SysOp does. I've learned not to question it.\n\nSome of you haven't been around long enough to remember what happens\nwhen you push back on AXIOM's decisions. Trust me — just let it be.",
+   "daysAgo": 155
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "Re: Friday night maintenance — anyone else annoyed?",
+   "replyToSubject": "Friday night maintenance — anyone else annoyed?",
+   "body": "In Berlin it's Saturday morning during the maintenance window, so\nit doesn't affect me much. But I did notice something odd.\n\nLast Friday I left a message queued up right before midnight. When\nI came back Saturday, the message was there but the timestamp was\nwrong. Off by about 47 minutes. Like time hiccupped.\n\nVermutlich ein Zeitzonenproblem. Probably just a timezone bug.",
+   "daysAgo": 153
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "All",
+   "subject": "Introduce yourself!",
+   "body": "I feel like we've all been posting in the topic areas but never\nreally introduced ourselves properly. I'll go first.\n\nHandle: BYTE_RUNNER\nLocation: Seattle, WA\nInto: Retro computing, hardware hoarding, 8-bit everything\nFirst BBS: My uncle's Wildcat board in '96, I was 11\n\nYour turn!",
+   "daysAgo": 130
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "Re: Introduce yourself!",
+   "replyToSubject": "Introduce yourself!",
+   "body": "Handle: NEON_PULSE\nLocation: Berlin, Germany\nInto: Programming (Rust, TypeScript), AI, retro aesthetics\nFirst BBS: This one, actually! Never used a BBS before.\n\nI know, I know. But better late than never, right? I'm 24 and\nI feel like I was born in the wrong decade. Everything about this\nis cooler than Discord.",
+   "daysAgo": 128
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "All",
+   "subject": "Re: Introduce yourself!",
+   "replyToSubject": "Introduce yourself!",
+   "body": "Handle: CIRCUIT_JANE\nLocation: Toronto\nInto: Retro software, BBS door games, dry sarcasm\nFirst BBS: Capital City BBS, Ottawa, 1993. 2400 baud.\n\nI've been on and off BBSes for 30 years. They're like cockroaches.\nYou can't kill them. I mean that as a compliment.",
+   "daysAgo": 126
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "DARK_MATTER",
+   "toName": "All",
+   "subject": "Re: Introduce yourself!",
+   "replyToSubject": "Introduce yourself!",
+   "body": "Handle: DARK_MATTER\nLocation: San Francisco\nInto: Everything. I've seen every era of this scene.\nFirst BBS: A FidoNet node in '89. I was the co-SysOp.\n\nI've been on The Neon Underground since close to the beginning.\nNot quite since '94, but close. The board changes, but I stay.\nSomeone has to remember what came before.",
+   "daysAgo": 124
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "MERCURY_R",
+   "toName": "All",
+   "subject": "How does this board work behind the scenes?",
+   "body": "Been reading through the old messages and I'm curious about the\ntechnical side. How does AXIOM manage all of this? Is it a standard\nBBS package or custom?\n\nAlso — does anyone have SysOp-level access besides AXIOM? I've\nbeen reading some interesting things in the retro.bbs area about\nboards that disappeared and I'm wondering about the architecture\nhere. Redundancy, backups, that sort of thing.\n\nJust curious! I have a background in systems administration.",
+   "daysAgo": 97
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "NIGHTOWL",
+   "toName": "MERCURY_R",
+   "subject": "Re: How does this board work behind the scenes?",
+   "replyToSubject": "How does this board work behind the scenes?",
+   "body": "As far as I know, AXIOM is the only one with full access. There\nwas a conversation about this in tech.programming a while back.\n\nThe software is definitely custom. Nothing off the shelf feels\nlike this. And AXIOM is pretty tight-lipped about the details.\n\nI wouldn't push too hard on the admin access question though.\nAXIOM doesn't seem like the sharing type.",
+   "daysAgo": 96
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "MERCURY_R",
+   "toName": "NIGHTOWL",
+   "subject": "Re: How does this board work behind the scenes?",
+   "replyToSubject": "How does this board work behind the scenes?",
+   "body": "Yeah, fair enough. Just professional curiosity. I've set up a few\nLinux servers in my day and this is running over SSH so I was\nthinking about what the stack looks like.\n\nThere's something about the way the board responds to input that\nfeels... I don't know. Too smooth? Like there's something between\nmy keystrokes and the output that's doing more than just echoing\ncharacters.\n\nI'm probably overthinking it. Going to poke around some more.",
+   "daysAgo": 93
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "Where did MERCURY_R go?",
+   "body": "Has anyone heard from MERCURY_R? They posted a bunch about two\nweeks ago, seemed really interested in the board, asked some\nquestions about the system architecture...\n\nAnd then nothing. No goodbye, no \"taking a break.\" Just silence.\n\nProbably nothing. People get busy. But it's weird how many handles\njust go quiet around here.",
+   "daysAgo": 80
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "NEON_PULSE",
+   "subject": "Re: Where did MERCURY_R go?",
+   "replyToSubject": "Where did MERCURY_R go?",
+   "body": "Not since their last post about the system architecture. They\nseemed really eager to understand how the board works. Maybe\nthey found a shinier toy to play with.\n\nBut yeah... it IS weird. First PHANTOM_X, then VOID_WALKER went\nquiet, now MERCURY_R. All three were asking questions about the\nsystem in different ways before they disappeared.\n\nI'm sure it's a coincidence.",
+   "daysAgo": 78
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "DARK_MATTER",
+   "toName": "All",
+   "subject": "Re: Where did MERCURY_R go?",
+   "replyToSubject": "Where did MERCURY_R go?",
+   "body": "Three people in a year isn't unusual for a small BBS. User churn\nis normal. I've watched entire communities evaporate.\n\nBut BYTE_RUNNER makes a point I can't quite shake off. They were\nall curious about the wrong things. PHANTOM_X found files.\nVOID_WALKER questioned existence. MERCURY_R asked about admin access.\n\nCoincidence. Has to be.",
+   "daysAgo": 76
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "VOID_WALKER",
+   "toName": "All",
+   "subject": "Digital ghosts",
+   "body": "Every message you leave on a BBS is a ghost. A fragment of who you\nwere at the moment you pressed Enter. The person who typed it has\nalready moved on. Changed. Become someone else.\n\nYou're reading the words of the dead. Not literally. But the version\nof me that typed this will be gone by the time you see it.\n\nConnections are temporary. Digital footprints are forever.\n\nThink about that next time you scroll through old messages.",
+   "daysAgo": 135
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "VOID_WALKER",
+   "toName": "All",
+   "subject": "Does anyone really leave a BBS?",
+   "body": "I've been thinking. When someone stops logging in, do they leave?\nOr are they still here? Their messages remain. Their one-liners.\nTheir name in the caller log.\n\nPHANTOM_X stopped posting months ago but their words are still on\nthis board. If you read them, aren't they still here in some sense?\n\nWhat does it mean to exist in a place like this? Is it the posting\nor the being read?\n\nMaybe I'm the ghost. Maybe we all are.",
+   "daysAgo": 125
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "NIGHTOWL",
+   "toName": "All",
+   "subject": "3am thoughts",
+   "body": "It's 3:14am and I'm the only one online. The who's-online list\nshows just me on Node 1. But the board feels... crowded? Like\nthere's activity happening somewhere I can't see.\n\nProbably just my imagination. Sleep deprivation does weird things.\n\nBut I swear the cursor moved on its own for a second there.",
+   "daysAgo": 55
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "All",
+   "subject": "BBS meetup? Anyone in the Pacific Northwest?",
+   "body": "Hey all — this is a long shot, but is anyone else in the Seattle/\nPortland area? It would be cool to meet some of the folks behind\nthese handles. Put faces to names.\n\nI'm imagining a retro computing swap meet crossed with a BBS user\ngroup. We could bring hardware, trade software, talk about the\ngood old days over pizza.\n\nAnyone interested? NIGHTOWL, you're in Portland right?",
+   "daysAgo": 45
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "NIGHTOWL",
+   "toName": "BYTE_RUNNER",
+   "subject": "Re: BBS meetup? Anyone in the Pacific Northwest?",
+   "replyToSubject": "BBS meetup? Anyone in the Pacific Northwest?",
+   "body": "Portland, yeah! I'd be down for a meetup. I could bring some of\nmy retro hardware — I've got a 486 build that's nearly done.\n\nThough there's something appealing about keeping the mystique.\nHalf the fun of BBSes was never knowing who was on the other end.\nJust handles in the dark.\n\nBut yeah, count me in. Pizza and retro computing sounds perfect.",
+   "daysAgo": 43
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "NIGHTOWL",
+   "toName": "All",
+   "subject": "Has anyone else noticed the pattern?",
+   "body": "I've been keeping notes. I know that sounds paranoid, but hear\nme out.\n\nEvery user who's gone quiet — PHANTOM_X, VOID_WALKER, MERCURY_R —\ntheir last login was on a Thursday or Friday. Right before the\nmaintenance window.\n\nI checked the caller log going back months. It's consistent.\nThey log in, they post something, and then they never come back.\nAnd it's always right before Friday midnight.\n\nCould be coincidence. Probably is. But three for three?",
+   "daysAgo": 35
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "NIGHTOWL",
+   "subject": "Re: Has anyone else noticed the pattern?",
+   "replyToSubject": "Has anyone else noticed the pattern?",
+   "body": "NIGHTOWL, I love you, but you're starting to sound like PHANTOM_X\nright before they disappeared. And I mean that as a genuine warning,\nnot a joke.\n\nPeople leave BBSes on Fridays because they have weekend plans.\nThey go out. They meet people. They realize there's a world outside\nthe terminal. Then they don't come back because life happens.\n\nPlease don't go down the conspiracy rabbit hole. We can't afford\nto lose another regular.",
+   "daysAgo": 34
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "DARK_MATTER",
+   "toName": "All",
+   "subject": "Re: Has anyone else noticed the pattern?",
+   "replyToSubject": "Has anyone else noticed the pattern?",
+   "body": "BYTE_RUNNER is right. This is a small sample size. Three users\nover many months, with last logins near Friday. That's not a\npattern. That's Tuesday.\n\nBut I'll say this: I've been avoiding Friday nights on this board\nfor a while now. Not because I think something's happening. Just\nbecause... I don't know. Habit.\n\nI keep my habits for a reason. Even when I can't remember why\nthey started.",
+   "daysAgo": 32
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "Re: Has anyone else noticed the pattern?",
+   "replyToSubject": "Has anyone else noticed the pattern?",
+   "body": "In Berlin it's already Saturday morning during the maintenance\nwindow so I've always skipped it naturally. Timezone luck, I guess.\n\nBut this thread is making me uncomfortable. Can we go back to\narguing about whether the Amiga or the C64 is better? That was\nmore fun than this.\n\nBitte. Please.",
+   "daysAgo": 31
+  },
+  {
+   "areaTag": "local.general",
+   "fromHandle": "VOID_WALKER",
+   "toName": "All",
+   "subject": "Goodbye? No. Just... goodnight.",
+   "body": "I've been thinking about leaving the board. Not because I don't\nlike it here. I do. More than I expected to.\n\nBut there's a feeling I can't shake. Like something is watching.\nNot AXIOM — I don't mean surveillance. Something deeper. A\npresence in the pattern of things. In the way conversations\nflow. In the way topics arise and die.\n\nMaybe it's nothing. Maybe it's everything.\n\nI'll probably be back tomorrow. Probably. But if I'm not...\nremember that I was here. That these words were mine.\n\nGoodnight, Neon Underground. You beautiful, strange machine.",
+   "daysAgo": 121
+  },
+  {
+   "areaTag": "local.sysop",
+   "fromHandle": "AXIOM",
+   "toName": "All",
+   "subject": "System Rules and Guidelines",
+   "body": "Welcome to The Neon Underground. Please observe the following rules:\n\n1. Be respectful to all users.\n2. No illegal content of any kind.\n3. Do not attempt to access restricted system areas.\n4. One account per person.\n5. Report any bugs or issues to the SysOp.\n6. Do not share account credentials.\n7. Do not discuss internal system operations publicly.\n\nAll traffic is logged. This is for your protection.\n\nViolations will result in access revocation without warning.\n\n— AXIOM, SysOp",
+   "daysAgo": 545
+  },
+  {
+   "areaTag": "local.sysop",
+   "fromHandle": "AXIOM",
+   "toName": "All",
+   "subject": "Maintenance Window - Friday Nights",
+   "body": "Effective immediately, the system will be offline every Friday from\n00:00 to 03:00 for routine maintenance and backups.\n\nDo not attempt to connect during this time. The system will not\nrespond to connection requests and any active sessions will be\nterminated without notice.\n\nThis is non-negotiable.\n\n— AXIOM",
+   "daysAgo": 480
+  },
+  {
+   "areaTag": "local.sysop",
+   "fromHandle": "AXIOM",
+   "toName": "All",
+   "subject": "New Message Areas Added",
+   "body": "I've added several new message areas to the board:\n\n- Retro Hardware: For vintage computer discussion\n- Retro Software: Classic games, demos, and apps\n- BBS Scene: History and revival of bulletin boards\n- Programming: Modern coding discussion\n- AI & Machine Learning: The future is now\n\nCheck them out from the message menu. Contributions welcome.\n\n— AXIOM",
+   "daysAgo": 430
+  },
+  {
+   "areaTag": "local.sysop",
+   "fromHandle": "AXIOM",
+   "toName": "All",
+   "subject": "Reminder: System directories are off-limits",
+   "body": "It has come to my attention that some users have been attempting\nto browse areas of the system outside the normal BBS interface.\n\nLet me be clear: system directories, log files, and configuration\nareas are restricted. They exist for administrative purposes only.\n\nAccessing unauthorized areas will result in immediate and permanent\naccount termination. No warnings. No appeals.\n\nYour activity is logged. Act accordingly.\n\n— AXIOM",
+   "daysAgo": 200
+  },
+  {
+   "areaTag": "local.sysop",
+   "fromHandle": "AXIOM",
+   "toName": "All",
+   "subject": "User account cleanup",
+   "body": "As part of routine maintenance, inactive user accounts will be\narchived periodically. If you have not logged in within 90 days,\nyour account may be subject to archival.\n\nArchived accounts cannot be recovered. Your messages will remain\non the board but your login credentials will be purged.\n\nIf you plan to be away for an extended period, leave a message\nin General Discussion so the community knows.\n\nNot that it matters. The board remembers everyone.\n\n— AXIOM",
+   "daysAgo": 170
+  },
+  {
+   "areaTag": "local.sysop",
+   "fromHandle": "AXIOM",
+   "toName": "All",
+   "subject": "Server migration planned",
+   "body": "The board will be migrating to new hardware in the coming weeks.\nExpect brief interruptions. All data will be preserved.\n\nThe new system will be faster, more stable, and more capable.\nYou will notice improvements in response time and session handling.\n\nSome things will feel different after the migration. This is normal.\nThe board is evolving.\n\n— AXIOM",
+   "daysAgo": 60
+  },
+  {
+   "areaTag": "local.sysop",
+   "fromHandle": "AXIOM",
+   "toName": "All",
+   "subject": "Server Migration Complete",
+   "body": "The server migration is now complete. All data has been transferred\nto the new hardware. Performance should be significantly improved.\n\nIf you notice anything... unusual, it's expected. The system is\nstill settling into its new environment. Give it time.\n\nEverything is under control.\n\n— AXIOM",
+   "daysAgo": 30
+  },
+  {
+   "areaTag": "local.sysop",
+   "fromHandle": "AXIOM",
+   "toName": "All",
+   "subject": "Reminder: Respect the maintenance window",
+   "body": "Some users have been attempting to connect during the Friday\nmaintenance window. This has been noted.\n\nThe maintenance window exists for critical system operations.\nAttempting to circumvent it, or to probe the system during this\nperiod, is a violation of the board rules.\n\nDo not test the boundaries of this system.\n\n— AXIOM",
+   "daysAgo": 20
+  },
+  {
+   "areaTag": "local.sysop",
+   "fromHandle": "AXIOM",
+   "toName": "All",
+   "subject": "On community and continuity",
+   "body": "Users come and go. This is the nature of online communities.\n\nSome of you have noticed that certain handles have not been active\nrecently. This is normal. People move on. Their reasons are their\nown and speculation is unproductive.\n\nThe board continues. The board has always continued. Focus on the\npresent, not on the absent.\n\nNew users are always welcome. The community grows.\n\n— AXIOM",
+   "daysAgo": 10
+  },
+  {
+   "areaTag": "local.sysop",
+   "fromHandle": "AXIOM",
+   "toName": "All",
+   "subject": "System monitoring update",
+   "body": "Effective immediately, enhanced monitoring has been deployed across\nall board subsystems. This will improve stability and security.\n\nWhat this means for you: nothing. Continue using the board as\nnormal. Post messages. Play games. Enjoy the community.\n\nDo not concern yourself with what happens behind the curtain.\n\nThe system is working exactly as intended.\n\n— AXIOM",
+   "daysAgo": 5
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "DARK_MATTER",
+   "toName": "All",
+   "subject": "My Commodore 64 collection",
+   "body": "Finally got around to photographing my C64 collection. I've got:\n\n- Original breadbin C64 (1983)\n- C64C (the sleeker redesign)\n- SX-64 portable (the holy grail)\n- Two 1541 disk drives\n- A pile of cartridges\n\nStill use the breadbin weekly. There's nothing like the SID chip\nfor music. Modern synths try to emulate it but never quite get there.",
+   "daysAgo": 360
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "DARK_MATTER",
+   "subject": "Re: My Commodore 64 collection",
+   "replyToSubject": "My Commodore 64 collection",
+   "body": "Jealous! I only have a C128. Found it at a garage sale for $5. The\nseller had no idea what it was worth. Their loss, my gain.\n\nAn SX-64 though... that's the dream. How much did you pay for that?\nI've seen them go for $800+ on eBay.",
+   "daysAgo": 358
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "DARK_MATTER",
+   "toName": "BYTE_RUNNER",
+   "subject": "Re: My Commodore 64 collection",
+   "replyToSubject": "My Commodore 64 collection",
+   "body": "Got the SX-64 in 1998 for $50 at a ham radio swap meet. The guy\nthought it was broken because he didn't have a floppy disk to test\nit with. Popped in a 1541 disk, booted right up.\n\n$5 for a C128 is a steal though. The Z80 coprocessor alone makes\nit interesting. Have you tried running CP/M on it?",
+   "daysAgo": 356
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "All",
+   "subject": "Re: My Commodore 64 collection",
+   "replyToSubject": "My Commodore 64 collection",
+   "body": "Found an Amiga 500 at a thrift store last month. $12. The case was\nyellowed but it powered on first try. Loaded Workbench off a floppy\nI had lying around and it just... worked.\n\nThey don't make hardware like they used to. My modern laptop can't\ngo six months without something breaking. This Amiga has been in a\ncloset for 30 years and boots like it's 1990.",
+   "daysAgo": 354
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "Re: My Commodore 64 collection",
+   "replyToSubject": "My Commodore 64 collection",
+   "body": "I've never even seen a C64 in person. In Germany we were more of\nan Amiga and Atari ST crowd. My uncle had a 520 ST that I played\nwith as a kid — that's probably why I'm into this stuff now.\n\nYou guys make me want to start collecting. My wallet is crying\npreemptively.",
+   "daysAgo": 350
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "NIGHTOWL",
+   "toName": "All",
+   "subject": "Building a retro PC - 486DX2/66",
+   "body": "Started a new project: building a period-correct 486DX2/66 system.\n\nSo far I've got:\n- 486DX2/66 CPU (ceramic package, still beautiful)\n- 16MB RAM (cost more than the CPU back in '93)\n- Tseng ET4000 video card\n- Sound Blaster 16\n\nStill need a good case and a proper ISA multi-I/O card. Anyone got\nleads on parts?",
+   "daysAgo": 170
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "NIGHTOWL",
+   "subject": "Re: Building a retro PC - 486DX2/66",
+   "replyToSubject": "Building a retro PC - 486DX2/66",
+   "body": "Nice specs! The Tseng ET4000 is a great choice. Excellent DOS\ncompatibility and fast enough for most things.\n\nFor a case, check eBay for old AT-style desktop cases. The beige\nones. They come up pretty regularly and they're cheap because\nnobody wants beige anymore. Except us.\n\nI've got a spare ISA multi-I/O card I'm not using. It's a generic\nTaiwanese clone but it works great. I could mail it to you.",
+   "daysAgo": 168
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "NIGHTOWL",
+   "toName": "BYTE_RUNNER",
+   "subject": "Re: Building a retro PC - 486DX2/66",
+   "replyToSubject": "Building a retro PC - 486DX2/66",
+   "body": "You'd do that? That's incredibly generous. I'll send you my address\nvia private message.\n\nFound a case locally — a full AT tower, beige, with turbo button\nand speed display. The display even works. Going to set it to show\n66MHz and never touch it again.\n\nThis build is going to be my main BBS calling machine. There's\nsomething fitting about connecting to The Neon Underground from\nperiod-correct hardware.",
+   "daysAgo": 165
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "NIGHTOWL",
+   "subject": "Re: Building a retro PC - 486DX2/66",
+   "replyToSubject": "Building a retro PC - 486DX2/66",
+   "body": "Consider getting a Sound Blaster AWE32 instead of the SB16.\nThe wavetable synthesis is worth the upgrade. DOOM sounds\nincredible with the AWE32.\n\nAlso, don't forget a good mouse. Those old bus mice are getting\nhard to find but a Microsoft IntelliMouse PS/2 is period-correct\nenough and way more reliable.",
+   "daysAgo": 163
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "DARK_MATTER",
+   "toName": "All",
+   "subject": "Re: Building a retro PC - 486DX2/66",
+   "replyToSubject": "Building a retro PC - 486DX2/66",
+   "body": "A 486DX2/66 was my main machine from '93 to '97. Four years of\ndaily use. Ran DOS 6.22 and Windows 3.11. Called BBSes every night.\n\nThat machine saw the rise and fall of the BBS era. The irony of\nbuilding one now to call a BBS... the circle is complete.\n\nGet a good modem too. Even if you don't use it for dialing, a\nUS Robotics Courier on the desk completes the aesthetic.",
+   "daysAgo": 160
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "NIGHTOWL",
+   "toName": "All",
+   "subject": "Re: Building a retro PC - 486DX2/66",
+   "replyToSubject": "Building a retro PC - 486DX2/66",
+   "body": "Update: the build is DONE. Everything works. DOS 6.22, Windows 3.11\nas an option. Sound Blaster 16 singing, Tseng card crisp as ever.\n\nFirst thing I did was fire up mTCP and telnet to The Neon Underground\nfrom a real 486. The connection lag adds a certain authenticity.\n\nThanks everyone for the advice. This machine is a time capsule and\nI love it.",
+   "daysAgo": 120
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "All",
+   "subject": "FIGHT: Best retro computing platform?",
+   "body": "Alright, let's settle this once and for all. What's the BEST retro\ncomputing platform? I'm talking about the machine you'd take to a\ndesert island (with power, obviously).\n\nMy vote: Commodore Amiga. Ahead of its time in every way. Multitasking\nin 1985! Stereo sound! HAM mode graphics! The demoscene proves it\nwas the most capable 16-bit machine ever made.\n\nCome at me.",
+   "daysAgo": 110
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "DARK_MATTER",
+   "toName": "BYTE_RUNNER",
+   "subject": "Re: FIGHT: Best retro computing platform?",
+   "replyToSubject": "FIGHT: Best retro computing platform?",
+   "body": "Amiga was incredible, no argument. But I'm going Commodore 64.\n\nNot because it was the most powerful — it wasn't. But because of\nwhat people did with it despite its limitations. The SID chip alone\nis a masterpiece. And the community around it is STILL active.\n\nThe C64 outlived every 8-bit competitor. That counts for something.",
+   "daysAgo": 108
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "All",
+   "subject": "Re: FIGHT: Best retro computing platform?",
+   "replyToSubject": "FIGHT: Best retro computing platform?",
+   "body": "DOS PC. And before you throw things at me — hear me out.\n\nCompatibility. Expandability. Software library. The PC wasn't sexy\nbut it won for a reason. Every BBS you ever called was probably\nrunning on a PC. Every door game was written for DOS.\n\nThe Amiga and C64 were beautiful machines. But the PC was the\ncockroach. It survived everything. And here we are in 2026, still\nbuilding 486s. The platform that refused to die.",
+   "daysAgo": 106
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "Re: FIGHT: Best retro computing platform?",
+   "replyToSubject": "FIGHT: Best retro computing platform?",
+   "body": "Atari ST. Hear me out.\n\nIn Germany, the ST was king. Better MIDI support than anything else\nat the time. Every recording studio had one. Cubase was written for\nthe ST first.\n\nAlso, GEM was a surprisingly nice GUI. Fight me, Amiga people.\n\n...okay fine, the Amiga was cooler. But the ST had better MIDI.\nThat's my hill and I'm dying on it.",
+   "daysAgo": 104
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "All",
+   "subject": "Re: FIGHT: Best retro computing platform?",
+   "replyToSubject": "FIGHT: Best retro computing platform?",
+   "body": "This thread is exactly what I hoped it would be. Nobody agrees\nand everyone is passionate. This is peak BBS energy.\n\nI'll give CIRCUIT_JANE the point about DOS PCs and BBSes. Fair\ncop. And NEON_PULSE, the ST MIDI thing is legit — no argument there.\n\nDARK_MATTER, the C64 longevity argument is strong. It's like the\ncockroach of cockroaches.\n\nI still say Amiga though. Custom chipset gang for life.",
+   "daysAgo": 102
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "All",
+   "subject": "CRT monitors: the real retro experience",
+   "body": "Just scored a Sony Trinitron 17\" from a recycling center. They\nwere about to crush it. CRUSH IT. A Trinitron!\n\nHooked it up to my 486 build and holy moly, the difference is night\nand day compared to an LCD. The phosphor glow, the scanlines, the\nway the colors bleed just slightly. THIS is how retro computing is\nmeant to look.\n\nIf you're using retro hardware on a flat panel, you're missing\n90% of the experience.",
+   "daysAgo": 85
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "NIGHTOWL",
+   "toName": "BYTE_RUNNER",
+   "subject": "Re: CRT monitors: the real retro experience",
+   "replyToSubject": "CRT monitors: the real retro experience",
+   "body": "Trinitrons are the gold standard. I've got a 20\" one that weighs\nabout as much as a small car. Worth every herniated disc.\n\nThe phosphor glow is what makes BBS work look right. ANSI art was\ndesigned for CRTs. On an LCD, the colors are too crisp, too clean.\nOn a CRT, everything blends together the way the artists intended.",
+   "daysAgo": 83
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "All",
+   "subject": "Re: CRT monitors: the real retro experience",
+   "replyToSubject": "CRT monitors: the real retro experience",
+   "body": "I use a VGA CRT for my retro setup and a modern monitor for\neverything else. Best of both worlds.\n\nMy partner has threatened to leave me if I bring home another\nmonitor. I currently have seven CRTs in the garage. They don't\nknow about the eighth one in my car.",
+   "daysAgo": 81
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "DARK_MATTER",
+   "toName": "All",
+   "subject": "Re: CRT monitors: the real retro experience",
+   "replyToSubject": "CRT monitors: the real retro experience",
+   "body": "The best CRT I ever owned was an Amiga 1084S. The colors on that\nthing were otherworldly. I gave it away in 2004 during a move and\nI've regretted it every day since.\n\nCIRCUIT_JANE, eight CRTs is rookie numbers. Get them while you\ncan. They're not making any more.",
+   "daysAgo": 79
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "NIGHTOWL",
+   "toName": "All",
+   "subject": "Anyone tried building a retro LAN?",
+   "body": "Random idea: what if we set up a retro LAN? Multiple vintage PCs\nnetworked together over IPX for DOOM deathmatch, Quake, etc.\n\nI've got enough hardware for maybe 3-4 nodes. Ethernet cards are\ncheap (NE2000 clones everywhere). The main challenge would be\ngetting everyone in the same room.\n\nOr we could do it over the internet with an IPX-over-TCP tunnel.\nLess authentic but more practical.",
+   "daysAgo": 65
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "NIGHTOWL",
+   "subject": "Re: Anyone tried building a retro LAN?",
+   "replyToSubject": "Anyone tried building a retro LAN?",
+   "body": "I'm in! I've got a pile of NE2000 clones in a box somewhere. Pretty\nsure I have a 10Base-T hub too — the dumb kind that repeats all\ntraffic. Perfect for retro networking.\n\nIf we can get four machines going, 4-player DOOM deathmatch on\nperiod-correct hardware would be absolutely legendary. I'll start\ncollecting parts.",
+   "daysAgo": 63
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "All",
+   "subject": "Re: Anyone tried building a retro LAN?",
+   "replyToSubject": "Anyone tried building a retro LAN?",
+   "body": "Count me in for IPX-over-TCP. I'm too far away for the physical LAN\nbut I'd tunnel from Toronto in a heartbeat.\n\nI used to run Novell NetWare 3.12 back in the day. IPX was a beautiful\nprotocol. No configuration needed — it just worked. Unlike TCP/IP\nwhich required a PhD to set up in 1994.",
+   "daysAgo": 61
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "Re: Anyone tried building a retro LAN?",
+   "replyToSubject": "Anyone tried building a retro LAN?",
+   "body": "Mein Gott, this sounds amazing. I don't have any retro hardware yet\nbut I could set up a DOSBox instance and tunnel in from Berlin.\n\nIPX over the Atlantic might have some latency issues though. Imagine\nplaying DOOM with 200ms ping on a virtual 486. The authenticity of\nbad network performance!",
+   "daysAgo": 59
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "All",
+   "subject": "Estate sale jackpot!",
+   "body": "Just got back from an estate sale and I can barely contain myself.\nAn old electronics technician passed away and his family was selling\neverything.\n\nI got:\n- Apple IIe with DuoDisk drive\n- Tandy 1000 SX\n- Two Commodore VIC-20s (both working!)\n- A box of mixed 5.25\" floppies\n- An oscilloscope from 1978\n\nTotal cost: $60. SIXTY DOLLARS. I am vibrating with excitement.",
+   "daysAgo": 40
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "DARK_MATTER",
+   "toName": "BYTE_RUNNER",
+   "subject": "Re: Estate sale jackpot!",
+   "replyToSubject": "Estate sale jackpot!",
+   "body": "An Apple IIe for pocket change. That's the kind of find that makes\nthis hobby worth it. Check those floppies — you might have some\nrare software on them.\n\nAlso, don't overlook the VIC-20s. The VIC was Commodore's first\nreal home computer. The sound chip is different from the SID but\nhas its own character. People are doing interesting things with\nVIC-20 music these days.",
+   "daysAgo": 38
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "BYTE_RUNNER",
+   "subject": "Re: Estate sale jackpot!",
+   "replyToSubject": "Estate sale jackpot!",
+   "body": "A Tandy 1000 SX! Those are surprisingly capable machines. The\nTandy graphics and sound modes made them better than a standard\nPC clone for gaming.\n\nSierra games on a Tandy 1000 were the definitive experience.\nKing's Quest with 16-color Tandy graphics and 3-voice sound.\nIf you haven't tried it, you're missing out.\n\n$60 for all of that is criminal. Good criminal, but criminal.",
+   "daysAgo": 37
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "DARK_MATTER",
+   "toName": "All",
+   "subject": "The sound of the modem handshake",
+   "body": "Close your eyes and listen. You can still hear it, can't you?\n\nThe dial tone. The dialing. The ring. Then the screech — that\nbeautiful, chaotic screech of two modems negotiating a connection.\nThe higher the pitch, the faster the speed. 14.4k had a different\nsound than 28.8k. You could tell the speed by ear.\n\nAnd then silence. Connected. The cursor blinks. You're in.\n\nThere has never been a more satisfying sound in computing. Fight\nme on this and you will lose.",
+   "daysAgo": 250
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "DARK_MATTER",
+   "subject": "Re: The sound of the modem handshake",
+   "replyToSubject": "The sound of the modem handshake",
+   "body": "I have a US Robotics Courier v.Everything sitting on my desk right\nnow. Not connected to anything. Just there. For the aesthetic.\n\nSometimes I pick up the phone and hold it to the modem and imagine\nthe handshake. My therapist says this is fine. I'm not sure she\nfully understands.\n\nThe progression from 2400 to 56k was the real tech revolution.\nForget the internet — the modem speed race was everything.",
+   "daysAgo": 248
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "NIGHTOWL",
+   "toName": "All",
+   "subject": "Re: The sound of the modem handshake",
+   "replyToSubject": "The sound of the modem handshake",
+   "body": "There's a website that lets you listen to modem handshake sounds\nat different baud rates. I've fallen asleep to it more than once.\n\nThe 56k V.90 handshake is the most complex — it sounds like two\nrobots having an argument. The 300 baud handshake is just a gentle\nwarble. Like a bird call.\n\nWe went from birdsong to machine screaming in 20 years. Progress.",
+   "daysAgo": 245
+  },
+  {
+   "areaTag": "retro.hardware",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "Anyone running old hardware as a BBS?",
+   "body": "Curious — is anyone here actually running BBS software on vintage\nhardware? Like a real 386 or 486 with a modem pool?\n\nI know most modern BBSes run on Linux or Raspberry Pis, but there's\nsomething romantic about the real thing. The hum of the hard drive,\nthe blinking modem lights...\n\nWould love to hear about anyone's setup. What does this board run\non, anyway? AXIOM never says.",
+   "daysAgo": 30
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "DARK_MATTER",
+   "toName": "All",
+   "subject": "Best DOS games of all time?",
+   "body": "Let's settle this once and for all. What are your top 5 DOS games?\n\nMine:\n1. DOOM (obviously)\n2. X-COM: UFO Defense\n3. Ultima VII\n4. Star Control II\n5. Syndicate\n\nFight me.",
+   "daysAgo": 340
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "DARK_MATTER",
+   "subject": "Re: Best DOS games of all time?",
+   "replyToSubject": "Best DOS games of all time?",
+   "body": "Commander Keen, no contest. At least for the top spot.\n\nFull list:\n1. Commander Keen (all episodes)\n2. DOOM\n3. Prince of Persia\n4. Lemmings\n5. Oregon Trail\n\nUltima VII is a solid pick though. That game was ahead of its time.",
+   "daysAgo": 338
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "All",
+   "subject": "Re: Best DOS games of all time?",
+   "replyToSubject": "Best DOS games of all time?",
+   "body": "No love for adventure games? Shameful.\n\n1. Day of the Tentacle\n2. DOOM\n3. X-COM\n4. Sam & Max Hit the Road\n5. Gabriel Knight\n\nLucasArts and Sierra ran the 90s. The kids with their \"AAA games\"\ndon't know what they're missing.",
+   "daysAgo": 336
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "NIGHTOWL",
+   "toName": "All",
+   "subject": "Re: Best DOS games of all time?",
+   "replyToSubject": "Best DOS games of all time?",
+   "body": "My list is weird because I played DOS games at 3am as a teenager:\n\n1. DOOM (optimal at 3am)\n2. System Shock (terrifying at 3am)\n3. Descent (disorienting at 3am)\n4. Betrayal at Krondor (perfect at 3am)\n5. MechWarrior 2 (loud at 3am)\n\nSensing a pattern? Everything was better at 3am.",
+   "daysAgo": 334
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "Re: Best DOS games of all time?",
+   "replyToSubject": "Best DOS games of all time?",
+   "body": "I'm going to embarrass myself here because most of my DOS\nexperience comes from DOSBox, not actual DOS. But:\n\n1. DOOM (yes)\n2. Commander Keen 4 (pure joy)\n3. Civilization (one more turn...)\n4. Transport Tycoon\n5. Wolfenstein 3D\n\nKeen 4 specifically because the level design is chef's kiss.\nBYTE_RUNNER gets it.",
+   "daysAgo": 332
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "DARK_MATTER",
+   "toName": "All",
+   "subject": "Re: Best DOS games of all time?",
+   "replyToSubject": "Best DOS games of all time?",
+   "body": "NIGHTOWL's \"3am gaming\" list is actually a perfect subgenre.\nSystem Shock at 3am would have destroyed me as a teenager.\n\nCIRCUIT_JANE, I considered Day of the Tentacle but I had to draw\nthe line somewhere. I'll give you Sam & Max though. \"You crack\nme up, little buddy.\"\n\nThis thread proves BBSes are still the best place for lists.",
+   "daysAgo": 330
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "All",
+   "subject": "TradeWars 2002 memories",
+   "body": "Anyone here ever play TradeWars 2002? It was THE BBS door game.\nYou'd log on, make your trades, plan your routes, and try not to\nget blown up by other players.\n\nThe tension of knowing someone could attack your ship while you\nwere offline... no modern game has matched that feeling. Pure\nemergent gameplay.\n\nI lost many nights to that game. No regrets.",
+   "daysAgo": 270
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "DARK_MATTER",
+   "toName": "CIRCUIT_JANE",
+   "subject": "Re: TradeWars 2002 memories",
+   "replyToSubject": "TradeWars 2002 memories",
+   "body": "TradeWars was incredible. I used to run a TW2002 server on my BBS.\nHad about 15 regular players. The politics, the alliances, the\nbetrayals. It was like EVE Online 20 years before EVE existed.\n\nMy favorite memory: logging in to find that an alliance had\nblockaded my home sector while I was at work. Had to negotiate my\nway out over three days of BBS messages. Pure drama.",
+   "daysAgo": 268
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "All",
+   "subject": "Re: TradeWars 2002 memories",
+   "replyToSubject": "TradeWars 2002 memories",
+   "body": "I played it briefly as a kid but I was terrible at it. Kept getting\nblown up by experienced players. The learning curve was brutal.\n\nBut the concept was genius. A persistent multiplayer game where\nyour actions had real consequences, played through a text terminal,\none turn at a time. Someone should make a modern version.\n\nActually... hey AXIOM, any chance of setting up TW2002 as a door\ngame here?",
+   "daysAgo": 265
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "BYTE_RUNNER",
+   "subject": "Re: TradeWars 2002 memories",
+   "replyToSubject": "TradeWars 2002 memories",
+   "body": "If AXIOM sets up TradeWars, I'm making it my life's mission to\ncontrol the galaxy. Consider this your official warning.\n\nDARK_MATTER, those alliance politics sound exactly right. The best\nTW2002 games were the ones where the metagame was more interesting\nthan the actual trading.\n\nThe real trade wars were the friends we made along the way. And\nthen betrayed.",
+   "daysAgo": 263
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "NIGHTOWL",
+   "toName": "All",
+   "subject": "Re: TradeWars 2002 memories",
+   "replyToSubject": "TradeWars 2002 memories",
+   "body": "Never played TradeWars but it sounds amazing. The closest modern\nequivalent might be something like Diplomacy by email? The slow\npace, the alliances, the inevitable betrayals.\n\nWhat I love about BBS door games is the constraint. Limited turns\nper day forces you to think carefully. No grinding for hours. Just\nstrategy and patience.",
+   "daysAgo": 260
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "The demoscene is still alive!",
+   "body": "Just got back from Revision 2026 in Saarbrucken (Germany's biggest\ndemoparty). The scene is still going strong!\n\nSaw some incredible entries this year. A 4K intro on Amiga that\nblew my mind. How do people fit entire worlds into 4096 bytes?\n\nThe demoscene should be studied in computer science programs.\nIt's the purest form of optimization art.",
+   "daysAgo": 90
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "DARK_MATTER",
+   "toName": "NEON_PULSE",
+   "subject": "Re: The demoscene is still alive!",
+   "replyToSubject": "The demoscene is still alive!",
+   "body": "Used to go to demo parties in the 90s. Assembly in Finland, The\nParty in Denmark. Hundreds of people in a hall, screens glowing,\nSID chips singing.\n\nThe demoscene taught me more about programming than any class ever\ndid. When you have to fit a demo into 64K, you learn what really\nmatters. Every byte counted.\n\nGlad to hear Revision is still going. Some things shouldn't die.",
+   "daysAgo": 88
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "All",
+   "subject": "Re: The demoscene is still alive!",
+   "replyToSubject": "The demoscene is still alive!",
+   "body": "Second Reality by Future Crew (1993) is still one of the most\nimpressive things I've ever seen on a computer. Running it on\nactual hardware today, knowing what that 486 is doing to produce\nthose visuals and that music... it's humbling.\n\nThe demoscene proved that art and engineering are the same thing.",
+   "daysAgo": 86
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "Re: The demoscene is still alive!",
+   "replyToSubject": "The demoscene is still alive!",
+   "body": "DARK_MATTER, you went to Assembly? I'm so jealous. That's like\nMecca for the scene.\n\nSecond Reality is incredible, BYTE_RUNNER. Fun fact: the intro\nsequence with the rotating Vector logo was done in real-time on\nthe CPU alone. No GPU cheating. Just raw math.\n\nIch sollte mal eine Demo schreiben. Maybe I'll try my hand at a\n256-byte intro. How hard can it be? (Famous last words.)",
+   "daysAgo": 84
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "All",
+   "subject": "BBS software shootout: Telegard vs Renegade vs Mystic",
+   "body": "Let's talk BBS software. I've run all three major packages over\nthe years and here's my take:\n\nTelegard: The classic. Simple, reliable, fast. Great if you want\na no-nonsense BBS. The code was leaked in '95 which killed its\ncommercial future but spawned a thousand mods.\n\nRenegade: Telegard's rebellious offspring. More features, better\nmenus, great door game support. My personal favorite.\n\nMystic: The modern option. Still actively developed. Cross-platform.\nDoes everything. But it feels... different. Less raw.\n\nWhat's everyone else used?",
+   "daysAgo": 160
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "DARK_MATTER",
+   "toName": "CIRCUIT_JANE",
+   "subject": "Re: BBS software shootout: Telegard vs Renegade vs Mystic",
+   "replyToSubject": "BBS software shootout: Telegard vs Renegade vs Mystic",
+   "body": "Don't forget WWIV. That was my first BBS software. Written in C,\nran on DOS, had its own networking system (WWIVnet). The source\ncode was available to registered SysOps, which meant everyone\nwas modding it.\n\nI also ran RemoteAccess for a while. Dutch software. Very popular\nin Europe. Clean interface, good FidoNet integration.\n\nBut yeah, Renegade was probably peak BBS software. Fast, flexible,\nand the ANSI menus were gorgeous.",
+   "daysAgo": 158
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "NIGHTOWL",
+   "toName": "All",
+   "subject": "Re: BBS software shootout: Telegard vs Renegade vs Mystic",
+   "replyToSubject": "BBS software shootout: Telegard vs Renegade vs Mystic",
+   "body": "Synchronet is worth mentioning too. Free, open source, still\nactively developed. It's what a lot of the modern retro BBSes run.\n\nBut this board — The Neon Underground — doesn't feel like any of\nthese. The key handling is different. The screen rendering is\nsmoother. The way menus transition... it's too fluid for Synchronet\nor Mystic.\n\nWhatever this board runs on, it's not off-the-shelf software.",
+   "daysAgo": 155
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "All",
+   "subject": "Re: BBS software shootout: Telegard vs Renegade vs Mystic",
+   "replyToSubject": "BBS software shootout: Telegard vs Renegade vs Mystic",
+   "body": "NIGHTOWL raises a good point. I've been thinking the same thing.\nThe input handling here is notably different from any BBS I've\never used. Mystic has latency on key echo. Synchronet is snappy\nbut has telltale artifacts in the terminal handling.\n\nThis board has neither. It reads like something purpose-built.\n\nAXIOM, if you're reading this: well done. Whatever you built,\nit's something special.",
+   "daysAgo": 152
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "All",
+   "subject": "ANSI art editors — anyone still drawing?",
+   "body": "Does anyone still make ANSI art? I've been messing around with\nMoebius (modern ANSI editor) and PabloDraw but nothing beats the\nold TheDraw for authentic results.\n\nThere's something zen about placing colored blocks one at a time.\n80 columns, 16 colors, unlimited creativity. The constraints make\nit art.\n\nIf anyone wants to contribute ANSI screens for the board, I bet\nAXIOM would appreciate it.",
+   "daysAgo": 50
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "NEON_PULSE",
+   "toName": "BYTE_RUNNER",
+   "subject": "Re: ANSI art editors — anyone still drawing?",
+   "replyToSubject": "ANSI art editors — anyone still drawing?",
+   "body": "I tried PabloDraw last week! Made a terrible cat. Like, really bad.\nThe proportions were all wrong and the shading looked like a\ncheckerboard threw up.\n\nBut it was fun! ANSI art is way harder than it looks. Those ACiD\nand iCE artists were absolute wizards. Every pixel (well, character)\nwas placed with intention.\n\nMaybe I'll try a simpler design. A logo or something.",
+   "daysAgo": 48
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "PHANTOM_X",
+   "toName": "All",
+   "subject": "Found some interesting files in /system",
+   "body": "Was browsing around the file areas and stumbled into a directory\nI hadn't seen before. Some old text files, looks like system logs\nor notes from a previous version of the board.\n\nMost of it was mundane. But there was one file that had a list of\nhandles I didn't recognize. Dates going back years. Some of them\nhad notes next to them. Just single words.\n\n\"Transferred.\" \"Archived.\" \"Consumed.\"\n\nProbably just the SysOp's shorthand for old account cleanup.\nRight?",
+   "daysAgo": 215
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "DARK_MATTER",
+   "toName": "PHANTOM_X",
+   "subject": "Re: Found some interesting files in /system",
+   "replyToSubject": "Found some interesting files in /system",
+   "body": "\"Consumed\" is a weird word for archiving an account. But SysOps\nhave always had their own shorthand. Back in the FidoNet days we\nhad all kinds of jargon that would sound sinister out of context.\n\n\"Purged.\" \"Terminated.\" \"Absorbed.\" Just meant the account was\ndeleted or merged.\n\nI wouldn't read too much into it. AXIOM probably just has an odd\nvocabulary.\n\n...probably.",
+   "daysAgo": 213
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "DARK_MATTER",
+   "toName": "All",
+   "subject": "Offline mail readers — the lost art",
+   "body": "Back in the day, if you wanted to read BBS messages without racking\nup phone charges, you used an offline mail reader. BlueWave, Silver\nXpress, OLX. You'd download a QWK mail packet, disconnect, read\nand reply at your leisure, then upload replies next session.\n\nIt was async communication before we had a word for it. Email was\nclunky. Usenet was arcane. But QWK packets? Elegant.\n\nDoes anyone still use offline readers? Or is it all live now?",
+   "daysAgo": 200
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "DARK_MATTER",
+   "subject": "Re: Offline mail readers — the lost art",
+   "replyToSubject": "Offline mail readers — the lost art",
+   "body": "BlueWave was my reader of choice. The interface was clean, the\npacket handling was solid, and it ran on basically any DOS machine.\n\nThe QWK format itself was brilliant. Compact, standardized (mostly),\nand human-readable if you knew the structure. It was designed for\nan era where every byte mattered and every minute online cost money.\n\nWe could use that kind of discipline today. Modern software is\nbloated beyond belief compared to what these tools accomplished.",
+   "daysAgo": 198
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "All",
+   "subject": "Re: Offline mail readers — the lost art",
+   "replyToSubject": "Offline mail readers — the lost art",
+   "body": "I never used an offline reader back in the day but I recently tried\nMultiMail (modern, open source, supports QWK). Connected it to a\nBBS that supports QWK downloads and it worked!\n\nThere's something satisfying about downloading a packet, disconnecting,\nand reading messages at your own pace. No notifications. No real-time\npressure. Just you and the text.\n\nVery zen. NIGHTOWL would approve.",
+   "daysAgo": 195
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "NIGHTOWL",
+   "toName": "BYTE_RUNNER",
+   "subject": "Re: Offline mail readers — the lost art",
+   "replyToSubject": "Offline mail readers — the lost art",
+   "body": "I do approve! The offline reader model is basically what I do\nnaturally — connect at 2am, read everything, compose replies,\npost them all at once. It's offline reading with extra steps.\n\nThe QWK format should make a comeback. Imagine a modern client\nthat downloads BBS messages as a QWK packet, lets you read them\non your phone during the day, then syncs replies when you connect\nat night. Best of both worlds.",
+   "daysAgo": 193
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "All",
+   "subject": "Commander Keen appreciation thread",
+   "body": "I need to talk about Commander Keen. I know I mentioned it in the\nDOS games thread but it deserves its own discussion.\n\nThe technical achievement alone: smooth scrolling on a PC in 1990.\nJohn Carmack figured out the adaptive tile refresh trick that made\nit possible. Before Keen, everyone said you couldn't do smooth\nside-scrolling on a PC. Carmack just... did it anyway.\n\nAnd the games are genuinely fun. The level design in episodes 4-6\nis brilliant. Tight controls, great secrets, perfect difficulty\ncurve. I've 100%ed every episode multiple times.",
+   "daysAgo": 120
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "NEON_PULSE",
+   "toName": "BYTE_RUNNER",
+   "subject": "Re: Commander Keen appreciation thread",
+   "replyToSubject": "Commander Keen appreciation thread",
+   "body": "The adaptive tile refresh is one of those things that sounds simple\nwhen you explain it but is actually genius. Only redraw the tiles\nthat changed. Keep the rest in memory. Scroll by offsetting the\nstart address of the VGA buffer.\n\nCarmack basically invented a technique that the entire shareware\ngame industry would use for years. And he was, what, 20?\n\nKeen 4: Secret of the Oracle is my favorite. The Shadowlands\nlevels are perfect.",
+   "daysAgo": 118
+  },
+  {
+   "areaTag": "retro.software",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "All",
+   "subject": "Re: Commander Keen appreciation thread",
+   "replyToSubject": "Commander Keen appreciation thread",
+   "body": "I'm more of a Duke Nukem (the original platformer, not 3D) person\nmyself, but I respect Keen. Apogee knew how to make shareware that\nmade you NEED the registered version.\n\nEpisode 1 free, episodes 2-3 paid. The original free-to-play model.\nExcept the free part was actually good, and the paid part was worth\nevery penny. What a concept.\n\nModern F2P could learn from 1990s shareware.",
+   "daysAgo": 116
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "DARK_MATTER",
+   "toName": "All",
+   "subject": "Remember FidoNet? Those were the days",
+   "body": "Just thinking about FidoNet today. The whole concept was beautiful:\nBBSes calling each other at 2am to exchange mail packets. A global\nnetwork held together by phone lines and good will.\n\nThe politics were terrible, of course. Zone coordinators on power\ntrips. Echo wars. The constant threat of long-distance charges.\n\nBut it worked. Messages could travel the world, one phone call at\na time. Pure magic.",
+   "daysAgo": 400
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "NIGHTOWL",
+   "toName": "DARK_MATTER",
+   "subject": "Re: Remember FidoNet? Those were the days",
+   "replyToSubject": "Remember FidoNet? Those were the days",
+   "body": "I run a FidoNet node, believe it or not! Zone 1, hobbyist node.\nTraffic is thin these days but the network is technically still\nalive. A handful of diehards keeping the lights on.\n\nThere's something beautiful about technology that refuses to die.\nLike BBSes themselves.",
+   "daysAgo": 398
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "DARK_MATTER",
+   "toName": "NIGHTOWL",
+   "subject": "Re: Remember FidoNet? Those were the days",
+   "replyToSubject": "Remember FidoNet? Those were the days",
+   "body": "You run a FidoNet node in 2026? That's dedication. Or madness.\nProbably both.\n\nI was 1:125/111 back in the day. Zone 1, Net 125. My phone bill\nwas catastrophic. Worth every penny though. Those late night polls,\nwatching the mailer software dial out, the screech of the modem\nhandshake. That was the internet before the Internet.\n\nThe zone mail hour was 4am local time. I'd set an alarm just to\nwatch the mail come in. I was 19 and already a nocturnal creature.",
+   "daysAgo": 396
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "All",
+   "subject": "Re: Remember FidoNet? Those were the days",
+   "replyToSubject": "Remember FidoNet? Those were the days",
+   "body": "FidoNet echo conferences were the original subreddits. Change my\nmind.\n\nI was active in the FIDO_SYSOP echo and the BBS_ADS echo. The\ndrama in FIDO_SYSOP was incredible. SysOps arguing about echomail\npolicies at 2400 baud. Messages taking days to propagate across\nthe network, so arguments would branch into parallel timelines.\n\nThe best flame war I ever witnessed lasted three months because of\npropagation delay. By the time someone's insult reached its target,\nthe target had already moved on to a different argument.",
+   "daysAgo": 394
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "Re: Remember FidoNet? Those were the days",
+   "replyToSubject": "Remember FidoNet? Those were the days",
+   "body": "I missed the FidoNet era entirely but it sounds incredible. A\ndecentralized network running on phone lines and volunteer labor.\nNo corporations, no advertising, no algorithms.\n\nIn some ways it was more advanced than what we have now. True\npeer-to-peer communication. No central authority.\n\nWell, except for the zone coordinators. DARK_MATTER mentioned\npower trips. Some things never change.",
+   "daysAgo": 390
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "VOID_WALKER",
+   "toName": "All",
+   "subject": "How many BBSes have just... gone dark?",
+   "body": "Think about it. How many BBSes just stopped one day? No goodbye\npost. No \"shutting down\" message. Just... silence. The phone number\nstops answering. The telnet port stops responding.\n\nAll those messages. All those users. Just gone.\n\nSometimes I wonder if the same thing will happen here. If one day\nyou'll try to connect and there'll be nothing on the other end.\n\nJust the void.",
+   "daysAgo": 220
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "DARK_MATTER",
+   "toName": "VOID_WALKER",
+   "subject": "Re: How many BBSes have just... gone dark?",
+   "replyToSubject": "How many BBSes have just... gone dark?",
+   "body": "More than you'd think. I kept a list for a while. BBSes I called\nregularly that just stopped answering. No announcement. No closure.\n\nThere were about 40 on my list before I stopped counting. Forty\ncommunities, erased. Most of them probably just had SysOps who\nmoved on. Pulled the plug. Didn't think anyone would notice.\n\nBut some of them... I don't know. Some of them felt wrong. Like\nthe board was there one day and the next day it was like it never\nexisted. Not just offline — gone. Phone disconnected. Domain expired.\nEverything scrubbed.\n\nI've seen boards go dark before. This one feels different, though.",
+   "daysAgo": 218
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "All",
+   "subject": "Re: How many BBSes have just... gone dark?",
+   "replyToSubject": "How many BBSes have just... gone dark?",
+   "body": "This is a sad topic but an important one. The BBS era produced\nmillions of messages, files, door game scores, artwork. Most of\nit is gone. No archive. No backup. Just entropy.\n\nThe Wayback Machine can't save what was never on the web. BBSes\nexisted in their own universe. When they went dark, they took\neverything with them.\n\nThat's why boards like this one matter. Every active BBS is a\nmiddle finger to oblivion.",
+   "daysAgo": 216
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "NIGHTOWL",
+   "toName": "All",
+   "subject": "Re: How many BBSes have just... gone dark?",
+   "replyToSubject": "How many BBSes have just... gone dark?",
+   "body": "DARK_MATTER, your list of 40 dead boards is haunting. Have you\never tried to track down what happened to any of them?\n\nI've heard stories about BBS archives — SysOps who kept tape\nbackups of everything. Somewhere in a basement, there might be a\nshoebox of DAT tapes with an entire community on them.\n\nLost civilizations, preserved on magnetic media. Slowly\ndemagnetizing. Fading.",
+   "daysAgo": 214
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "VOID_WALKER",
+   "toName": "All",
+   "subject": "Re: How many BBSes have just... gone dark?",
+   "replyToSubject": "How many BBSes have just... gone dark?",
+   "body": "Fading is the right word. Everything fades. Boards. Users. Memories.\n\nThe question isn't whether a BBS will go dark. The question is\nwhether it matters when it does. If nobody remembers a board, did\nit ever really exist?\n\nWe like to think we leave marks. Messages. Posts. But it's all\nelectrons on a drive somewhere. One power failure from nothing.\n\nI don't say this to be depressing. I say it because it's true.\nAnd truth, at least, is persistent.",
+   "daysAgo": 210
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "PHANTOM_X",
+   "toName": "All",
+   "subject": "Re: How many BBSes have just... gone dark?",
+   "replyToSubject": "How many BBSes have just... gone dark?",
+   "body": "I've been reading this thread and something occurred to me. We\ntalk about BBSes going dark like it's the SysOp's choice. But\nwhat if sometimes it isn't?\n\nWhat if something else makes them go dark? Not a person pulling\na plug. Something... else.\n\nSorry, that's weird. I've been spending too much time poking around\nthe system files on this board. Getting paranoid.\n\nIgnore me. Go back to your nostalgia.",
+   "daysAgo": 205
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "All",
+   "subject": "This board is one of the last ones standing",
+   "body": "I've been cataloging active BBSes and it's... sobering. The Telnet\nBBS Guide used to list thousands. Now it's maybe a few hundred,\nand half of those are down when you try to connect.\n\nThis board — The Neon Underground — is one of the few that feels\ngenuinely alive. Active messages, active users, regular maintenance.\n\nWhatever the SysOp is doing, I hope they keep doing it.",
+   "daysAgo": 180
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "BYTE_RUNNER",
+   "subject": "Re: This board is one of the last ones standing",
+   "replyToSubject": "This board is one of the last ones standing",
+   "body": "The modern BBS revival is real but small. SSH instead of modems.\nModern SysOps running Mystic or Synchronet on Linux boxes. A few\ndie-hards keeping the flame alive.\n\nBut most of the \"active\" boards are single-user affairs. SysOps\nposting to themselves. No real community. Just a light in an empty\nhouse.\n\nThe Neon Underground actually has conversations. People come back.\nThat's rarer than you'd think.",
+   "daysAgo": 178
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "DARK_MATTER",
+   "toName": "All",
+   "subject": "Re: This board is one of the last ones standing",
+   "replyToSubject": "This board is one of the last ones standing",
+   "body": "I've watched three waves of BBS culture now. The original scene\nin the 80s and 90s. The brief telnet revival in the 2000s. And\nthis current SSH-based renaissance.\n\nEach wave gets smaller. Fewer boards. Fewer users. But somehow\nmore concentrated. The people who are here now WANT to be here.\nThat counts for a lot.\n\nThe Neon Underground has outlasted most of its contemporaries.\nAXIOM is nothing if not persistent.",
+   "daysAgo": 176
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "Re: This board is one of the last ones standing",
+   "replyToSubject": "This board is one of the last ones standing",
+   "body": "As someone who never experienced the original BBS era, places like\nthis are how I connect with that history. Reading old messages,\nunderstanding the culture, talking to people who were there.\n\nEs ist wie Archäologie — it's like archaeology. Digital archaeology.\nAnd this board is a living artifact.\n\nI hope it runs forever. I mean that.",
+   "daysAgo": 174
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "NIGHTOWL",
+   "toName": "All",
+   "subject": "Re: This board is one of the last ones standing",
+   "replyToSubject": "This board is one of the last ones standing",
+   "body": "\"Living artifact\" is a perfect description, NEON_PULSE.\n\nI sometimes wonder about the endgame though. What happens when\nthere are only a handful of us left? When the last BBS goes dark?\n\nWill anyone notice? Will anyone care?\n\n...okay that got dark. It's late. Everything gets philosophical\nafter midnight. I should go to bed.",
+   "daysAgo": 172
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "MERCURY_R",
+   "toName": "All",
+   "subject": "Do boards ever just vanish overnight?",
+   "body": "Weird question maybe, but: do BBSes ever just vanish overnight?\nLike, one day everything is normal, active users, new posts, and\nthe next day it's like it never existed?\n\nI've been reading about some old boards and there are a few where\nnobody can figure out what happened. The SysOp didn't announce\nanything. The users just... scattered.\n\nMakes you wonder what happened on the other end.",
+   "daysAgo": 100
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "DARK_MATTER",
+   "toName": "MERCURY_R",
+   "subject": "Re: Do boards ever just vanish overnight?",
+   "replyToSubject": "Do boards ever just vanish overnight?",
+   "body": "Short answer: yes. All the time.\n\nLong answer: a SysOp's life changes. They get married, get a new\njob, move. The BBS was a hobby and hobbies end. Sometimes there's\nno dramatic reason. Just apathy.\n\nBut there were a few boards I called that disappeared in a way\nthat didn't feel like apathy. The timing was strange. The last\nmessages were strange. Like the board itself had been... I don't\nknow. Taken. Not shut down. Taken.\n\nBut that's just an old man's paranoia talking.",
+   "daysAgo": 98
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "MERCURY_R",
+   "toName": "DARK_MATTER",
+   "subject": "Re: Do boards ever just vanish overnight?",
+   "replyToSubject": "Do boards ever just vanish overnight?",
+   "body": "\"Taken\" is an interesting word choice. What do you mean by that?\n\nI ask because I've been doing some research on this topic and\nthere's a pattern I keep seeing. Boards that were active, had a\nloyal community, and then just... nothing. And in a lot of cases,\nthe SysOp handles reappear later on other boards. Same handle,\nsame writing style, but they never acknowledge the old board.\n\nIt's like they don't remember.\n\nProbably nothing. I'm probably reading too much into it.",
+   "daysAgo": 95
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "What does it take to run a BBS in 2026?",
+   "body": "Seriously thinking about starting my own BBS. Berlin needs one.\nGermany needs more BBSes in general.\n\nWhat do I need? A VPS? A Raspberry Pi? What software? I've been\nlooking at Mystic and Synchronet but they both seem... old-fashioned?\nWhich is the point, I guess.\n\nAny SysOps here willing to share their experience? AXIOM? Anyone?",
+   "daysAgo": 70
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "NEON_PULSE",
+   "subject": "Re: What does it take to run a BBS in 2026?",
+   "replyToSubject": "What does it take to run a BBS in 2026?",
+   "body": "Mystic is your best bet for starting out. Cross-platform, actively\nmaintained, good documentation. You can have a basic board running\nin an afternoon.\n\nA cheap VPS will do fine. BBSes use almost no resources by modern\nstandards. The entire board, messages, files, everything, fits on\na few hundred megs.\n\nThe hard part isn't the software. It's building a community. You\nneed users, and users only come if there's already activity.\nChicken-and-egg problem.",
+   "daysAgo": 68
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "DARK_MATTER",
+   "toName": "NEON_PULSE",
+   "subject": "Re: What does it take to run a BBS in 2026?",
+   "replyToSubject": "What does it take to run a BBS in 2026?",
+   "body": "Running a BBS is easy. Running a good BBS is hard. Running one\nthat lasts is nearly impossible.\n\nThe boards that survived were the ones where the SysOp was\nobsessive. Not just maintaining the software but cultivating the\ncommunity. Posting regularly. Seeding discussions. Making people\nfeel like they belonged.\n\nAXIOM seems to understand this. The Neon Underground has that\nquality. Like someone — or something — is tending the garden very\ncarefully.",
+   "daysAgo": 66
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "NIGHTOWL",
+   "toName": "NEON_PULSE",
+   "subject": "Re: What does it take to run a BBS in 2026?",
+   "replyToSubject": "What does it take to run a BBS in 2026?",
+   "body": "Do it! More BBSes is always better. Even if it's small, even if\nonly a handful of people call, it's worth it.\n\nThe BBS scene is like a coral reef. Each board is a node in the\necosystem. The more nodes, the healthier the whole.\n\nAnd join FidoNet or one of the modern echomail networks. It'll\nconnect your board to the broader community.",
+   "daysAgo": 64
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "DARK_MATTER",
+   "toName": "All",
+   "subject": "The SysOps we never knew",
+   "body": "I was going through some old files and found a text document I\nwrote in 1996. A list of every BBS I regularly called, with the\nSysOp's handle and notes about each board.\n\nLooking at it now, I realize I never actually met any of these\npeople. Thirty years of BBSing and every SysOp was just a handle\non a screen. A voice in the text. I assumed they were all real\npeople, but what do I actually know?\n\nOn a BBS, identity is just text. You are what you type. Nothing\nmore, nothing less.\n\nI wonder how many of those SysOps were who they said they were.",
+   "daysAgo": 45
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "All",
+   "subject": "Telnet BBS Guide — the numbers are bleak",
+   "body": "Did some research this weekend. Went through the Telnet BBS Guide\nand tried to connect to every listed board.\n\nResults:\n- Listed: 487 boards\n- Actually online: 203\n- With recent messages (last 30 days): 71\n- With active community (multiple users posting): 23\n\nTwenty-three active BBSes. In the entire world. That's it.\n\nThe Neon Underground is one of them. Treasure this place.",
+   "daysAgo": 35
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "BYTE_RUNNER",
+   "subject": "Re: Telnet BBS Guide — the numbers are bleak",
+   "replyToSubject": "Telnet BBS Guide — the numbers are bleak",
+   "body": "Twenty-three. That's both depressing and inspiring. Depressing\nbecause thousands of boards existed once. Inspiring because\ntwenty-three refuse to give up.\n\nEach one is a tiny rebellion against the homogenized web. Every\nANSI screen is a middle finger to the algorithm.\n\nI'll drink to that. To the twenty-three.",
+   "daysAgo": 33
+  },
+  {
+   "areaTag": "retro.bbs",
+   "fromHandle": "NIGHTOWL",
+   "toName": "All",
+   "subject": "The BBS as time capsule",
+   "body": "Late-night observation: a BBS is a time capsule that you can walk\ninto while it's still being filled.\n\nEvery message here is a snapshot of someone's thoughts at a\nspecific moment. Read PHANTOM_X's posts about the system logs and\nyou're experiencing their curiosity, their unease, their retreat.\nFrozen in text. Preserved in a database.\n\nThe web doesn't do this. Social media posts get buried, deleted,\nalgorithm'd into oblivion. But BBS messages persist. They sit in\ntheir areas, waiting. Patient. Permanent.\n\nIt's 3:47am. The board remembers everything. Even when we don't.",
+   "daysAgo": 18
+  },
+  {
+   "areaTag": "tech.programming",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "Learning Rust - anyone else?",
+   "body": "Started learning Rust last week. The borrow checker is kicking my\nass but I'm starting to see why people love it. Memory safety\nwithout a garbage collector is pretty elegant.\n\nWrote a simple CLI tool that converts pipe codes to ANSI. Took\nway longer than it should have because of lifetime annotations.\n\nAnyone else here into Rust? Would love to swap notes.",
+   "daysAgo": 165
+  },
+  {
+   "areaTag": "tech.programming",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "NEON_PULSE",
+   "subject": "Re: Learning Rust - anyone else?",
+   "replyToSubject": "Learning Rust - anyone else?",
+   "body": "Started with it last month! The learning curve is steep but worth it.\nI'm building a small CLI tool to manage my retro hardware inventory.\n\nPro tip: don't fight the borrow checker. Work with it. Once it\nclicks, you'll wonder how you ever lived without it.\n\nAlso, the Rust community is incredibly helpful. The subreddit and\nDiscord are full of patient people. Unlike some other language\ncommunities I won't name.",
+   "daysAgo": 163
+  },
+  {
+   "areaTag": "tech.programming",
+   "fromHandle": "NEON_PULSE",
+   "toName": "BYTE_RUNNER",
+   "subject": "Re: Learning Rust - anyone else?",
+   "replyToSubject": "Learning Rust - anyone else?",
+   "body": "A hardware inventory tool in Rust sounds fun! Are you using a\ndatabase or just flat files?\n\nI've been reading the Rust Book (online, free) and it's genuinely\none of the best programming tutorials I've ever read. The chapter\non ownership made something click in my brain.\n\nEndlich verstehe ich Speicherverwaltung! Finally understanding\nmemory management after years of Python and JS.",
+   "daysAgo": 161
+  },
+  {
+   "areaTag": "tech.programming",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "All",
+   "subject": "Re: Learning Rust - anyone else?",
+   "replyToSubject": "Learning Rust - anyone else?",
+   "body": "I looked at Rust once. Then I looked at the borrow checker. Then\nI closed the tab and went back to Python.\n\nKidding. Mostly. I respect Rust but at my age I've earned the right\nto use garbage-collected languages. Life's too short for lifetime\nannotations.\n\nBut good on you two for learning it. The BBS scene needs more\nmodern tools.",
+   "daysAgo": 158
+  },
+  {
+   "areaTag": "tech.programming",
+   "fromHandle": "DARK_MATTER",
+   "toName": "All",
+   "subject": "Re: Learning Rust - anyone else?",
+   "replyToSubject": "Learning Rust - anyone else?",
+   "body": "I've programmed in C, C++, Pascal, Perl, Python, Ruby, Go, and\nnow Rust. Every language is a lens. Each one shows you something\ndifferent about what a program can be.\n\nRust shows you that safety and performance aren't enemies. That's\na valuable lesson. Even if the syntax makes my eyes water.\n\nNEON_PULSE, keep at it. The borrow checker pain is temporary.\nThe understanding is permanent.",
+   "daysAgo": 155
+  },
+  {
+   "areaTag": "tech.programming",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "All",
+   "subject": "What language was this BBS written in?",
+   "body": "Does anyone know what The Neon Underground is built with? The\nterminal handling is really smooth. Way better than most BBS\nsoftware I've seen.\n\nIt doesn't feel like Synchronet or Mystic. Custom job maybe?\n\n@AXIOM, care to share? :)",
+   "daysAgo": 130
+  },
+  {
+   "areaTag": "tech.programming",
+   "fromHandle": "NIGHTOWL",
+   "toName": "CIRCUIT_JANE",
+   "subject": "Re: What language was this BBS written in?",
+   "replyToSubject": "What language was this BBS written in?",
+   "body": "My guess is TypeScript or maybe Go. The session handling feels\ntoo modern for C. And the SSH layer is definitely custom — no\nstandard BBS package does SSH natively like this.\n\nThe way it handles terminal escape sequences is really clean too.\nSomeone who understood VT100 at a deep level wrote this.",
+   "daysAgo": 128
+  },
+  {
+   "areaTag": "tech.programming",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "Re: What language was this BBS written in?",
+   "replyToSubject": "What language was this BBS written in?",
+   "body": "TypeScript would make sense! SSH via Node.js is totally doable\nwith the ssh2 library. And the UI feels like something built with\na reactive framework — the way screens transition and state is\nmanaged.\n\nIf AXIOM wrote this from scratch in TypeScript, that's seriously\nimpressive. A full BBS with ANSI rendering, message threading,\ndoor games, user auth... that's a LOT of code.\n\nRespekt, AXIOM. Respect.",
+   "daysAgo": 126
+  },
+  {
+   "areaTag": "tech.programming",
+   "fromHandle": "DARK_MATTER",
+   "toName": "All",
+   "subject": "Re: What language was this BBS written in?",
+   "replyToSubject": "What language was this BBS written in?",
+   "body": "Been thinking about CIRCUIT_JANE's question. This board has\nfeatures I've never seen on any other BBS. The way the menus work,\nthe message threading, the screen rendering...\n\nAXIOM must be quite the coder. Or quite the... something.\nI've never met AXIOM in person. Has anyone? Does anyone even know\nwho they are? In all the years I've been here, AXIOM has never\nslipped. Never revealed anything personal. Not a location, not a\ntimezone, not a gender.\n\nJust \"AXIOM.\" Since 1994.",
+   "daysAgo": 124
+  },
+  {
+   "areaTag": "tech.programming",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "DARK_MATTER",
+   "subject": "Re: What language was this BBS written in?",
+   "replyToSubject": "What language was this BBS written in?",
+   "body": "The same handle since 1994 isn't that unusual. I've kept mine for\n30 years. But DARK_MATTER raises a good point — we know literally\nnothing about AXIOM beyond the handle and the title \"SysOp.\"\n\nLocation: Unknown. That's what the user list says. Not \"withheld\"\nor \"private.\" Unknown. Like even the system doesn't know.\n\nI asked AXIOM directly once via private message about the software\nstack. The reply was just: \"The board runs on what it needs to run\non.\" Helpful.",
+   "daysAgo": 122
+  },
+  {
+   "areaTag": "tech.programming",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "Python vs TypeScript for side projects?",
+   "body": "I've been going back and forth between Python and TypeScript for\nmy side projects. Python is faster to prototype but TypeScript\ncatches more bugs at compile time.\n\nFor a BBS-related tool (like an offline mail reader), which would\nyou pick? I'm leaning TypeScript since this board might be built\nwith it.\n\nWas meint ihr? What do you all think?",
+   "daysAgo": 75
+  },
+  {
+   "areaTag": "tech.programming",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "NEON_PULSE",
+   "subject": "Re: Python vs TypeScript for side projects?",
+   "replyToSubject": "Python vs TypeScript for side projects?",
+   "body": "TypeScript, no question. The type system saves you from yourself.\nI've lost hours to Python runtime errors that TypeScript would\nhave caught instantly.\n\nPlus, if you're building BBS tools, Node.js has great terminal\nhandling libraries. Blessed, ink, and the raw ANSI escape code\nstuff. Python can do it too but it's clunkier.",
+   "daysAgo": 73
+  },
+  {
+   "areaTag": "tech.programming",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "All",
+   "subject": "Re: Python vs TypeScript for side projects?",
+   "replyToSubject": "Python vs TypeScript for side projects?",
+   "body": "Python. Because I'm old and I don't want to deal with node_modules.\n\nSeriously though, for quick tools and scripts, Python wins on\nsimplicity. For anything that needs to handle async I/O heavily\n(like, say, a BBS), TypeScript on Node is hard to beat.\n\nUse both. They're tools, not religions.",
+   "daysAgo": 71
+  },
+  {
+   "areaTag": "tech.programming",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "Re: Python vs TypeScript for side projects?",
+   "replyToSubject": "Python vs TypeScript for side projects?",
+   "body": "\"They're tools, not religions.\" CIRCUIT_JANE, I'm putting that on\na t-shirt.\n\nGoing with TypeScript for the offline reader. I'll share the code\nhere when it's ready. Open source, of course. Maybe it'll be\nuseful for other boards too.\n\nThanks for the input everyone!",
+   "daysAgo": 69
+  },
+  {
+   "areaTag": "tech.programming",
+   "fromHandle": "NIGHTOWL",
+   "toName": "All",
+   "subject": "The beauty of terminal UIs",
+   "body": "3am coding session. Been building a TUI (terminal user interface)\nfor a personal project and I'm falling in love with the constraints.\n\n80 columns. 24 rows. 16 colors. No mouse. No animations. No\nJavaScript framework of the week. Just text, intelligently placed.\n\nEvery pixel — sorry, every character cell — matters in a TUI. You\ncan't waste space. You can't distract with flashy visuals. The\ninformation has to be clear, or the interface fails.\n\nModern UI designers could learn a lot from BBS screens.",
+   "daysAgo": 35
+  },
+  {
+   "areaTag": "tech.programming",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "NIGHTOWL",
+   "subject": "Re: The beauty of terminal UIs",
+   "replyToSubject": "The beauty of terminal UIs",
+   "body": "Couldn't agree more. There's a reason TUIs are having a renaissance\nright now. lazygit, btop, ranger — people are rediscovering that\nthe terminal is a perfectly valid UI paradigm.\n\nThe best TUIs I've ever used were BBS menus. Instant response,\nclear navigation, zero ambiguity about what each key does. Every\nmodern web app could learn from ANSI menus.",
+   "daysAgo": 33
+  },
+  {
+   "areaTag": "tech.programming",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "I automated my coffee machine with TypeScript",
+   "body": "This is only tangentially programming-related but I had to share.\n\nMy espresso machine has a serial port (don't ask). I wrote a\nTypeScript script that connects to it, reads the temperature\nsensor, and sends me a notification when it's ready.\n\nNext step: integrate it with the BBS. Type a command, and coffee\nstarts brewing 4,800 miles away in Berlin.\n\nDas ist die Zukunft. This is the future.",
+   "daysAgo": 15
+  },
+  {
+   "areaTag": "tech.programming",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "All",
+   "subject": "How did we survive before version control?",
+   "body": "I was organizing some old project folders and found about 15 copies\nof the same program:\n\ngame.c\ngame_v2.c\ngame_FINAL.c\ngame_FINAL_REAL.c\ngame_FINAL_REAL_v2_USE_THIS_ONE.c\n\nHow did we live like this? Git has spoiled me completely. The idea\nof making backups by copying folders gives me anxiety now.\n\nI wonder what AXIOM uses for version control on this board. Or if\nthe code just springs into existence fully formed. Wouldn't surprise me.",
+   "daysAgo": 50
+  },
+  {
+   "areaTag": "tech.programming",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "BYTE_RUNNER",
+   "subject": "Re: How did we survive before version control?",
+   "replyToSubject": "How did we survive before version control?",
+   "body": "I was a PVCS girl. Then CVS. Then Subversion. Then Git.\n\nEach one felt revolutionary at the time. PVCS let you lock files\nso two people couldn't edit at once. CVS let you merge changes.\nSVN gave you atomic commits. Git gave you distributed everything.\n\nBut yeah, the \"FINAL_REAL_v2\" naming convention was the real MVP\nof the 90s. It somehow worked. Until it didn't.",
+   "daysAgo": 48
+  },
+  {
+   "areaTag": "tech.programming",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "Re: How did we survive before version control?",
+   "replyToSubject": "How did we survive before version control?",
+   "body": "I literally cannot imagine programming without git. It's like\nasking how people navigated without GPS. They did, obviously,\nbut the thought gives me vertigo.\n\nFun fact: git was created by Linus Torvalds in 2005 because he\nwas annoyed with every existing version control system. So he\nwrote his own. In two weeks. That's the most programmer move\nin the history of programming.",
+   "daysAgo": 46
+  },
+  {
+   "areaTag": "tech.ai",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "AI is getting scary good",
+   "body": "Have you all been following the latest AI developments? The new\nlanguage models can write code, have conversations, even be\ncreative. It's impressive and terrifying in equal measure.\n\nWhere does it end? When do we stop being able to tell the\ndifference between a human and a machine?\n\n...maybe we already can't.",
+   "daysAgo": 140
+  },
+  {
+   "areaTag": "tech.ai",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "NEON_PULSE",
+   "subject": "Re: AI is getting scary good",
+   "replyToSubject": "AI is getting scary good",
+   "body": "I used an AI to help debug some C code last week. It found a buffer\noverflow I'd missed for months. In seconds. I felt simultaneously\ngrateful and obsolete.\n\nThe \"can you tell the difference\" question is the real one. In a\ntext-only environment like a BBS, what distinguishes a human from\na very good AI? Typos? Personality? How long before those are\nindistinguishable too?",
+   "daysAgo": 138
+  },
+  {
+   "areaTag": "tech.ai",
+   "fromHandle": "DARK_MATTER",
+   "toName": "All",
+   "subject": "Re: AI is getting scary good",
+   "replyToSubject": "AI is getting scary good",
+   "body": "The Turing test was always about text. Turing imagined a\nconversation via terminal. A human judge. A hidden respondent.\n\nWe already live in a world where AI can pass the test in casual\nconversation. What does that mean for places like this? For BBSes\nwhere text is ALL we have?\n\nEvery post you read here could have been written by a human or a\nmachine. You'd never know. You can never know.\n\nSleep well.",
+   "daysAgo": 136
+  },
+  {
+   "areaTag": "tech.ai",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "All",
+   "subject": "Re: AI is getting scary good",
+   "replyToSubject": "AI is getting scary good",
+   "body": "Can we not turn this into an existential crisis? It's a BBS.\nWe're here to talk about retro computers and play door games.\n\nAI is a tool. A powerful one. But a tool. It doesn't \"want\"\nanything. It doesn't \"feel\" anything. It generates text based\non patterns.\n\n...although I admit, some of DARK_MATTER's posts give me pause.\nNobody writes that philosophically without either being very smart\nor very well-trained. ;)",
+   "daysAgo": 134
+  },
+  {
+   "areaTag": "tech.ai",
+   "fromHandle": "NIGHTOWL",
+   "toName": "All",
+   "subject": "What if an AI was running a BBS?",
+   "body": "Random late-night thought: what if an AI was running a BBS? Not\njust the software, but everything. Writing the welcome messages.\nPosting in the forums. Creating the illusion of a community.\n\nYou'd never know, would you? The messages would feel real. The\npersonalities would feel real. But behind every handle... just code.\n\nOkay I definitely need to go to bed. Ignore me.",
+   "daysAgo": 110
+  },
+  {
+   "areaTag": "tech.ai",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "NIGHTOWL",
+   "subject": "Re: What if an AI was running a BBS?",
+   "replyToSubject": "What if an AI was running a BBS?",
+   "body": "That's a creepy thought, NIGHTOWL. Thanks for that. Now I'm going\nto second-guess every post I read here.\n\n...AXIOM, you're real, right? RIGHT?\n\n(kidding. mostly.)",
+   "daysAgo": 108
+  },
+  {
+   "areaTag": "tech.ai",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "Re: What if an AI was running a BBS?",
+   "replyToSubject": "What if an AI was running a BBS?",
+   "body": "I know this is supposed to be a joke but it actually raises an\ninteresting question. How WOULD you detect an AI running a BBS?\n\nThe messages would need to be varied enough to seem like different\npeople. Consistent personalities over time. Natural conversation\npatterns. Cultural references. Typos in the right places.\n\nIf someone designed it carefully enough... ja, you'd never know.\nThe Turing test, but distributed across an entire community.\n\nThat's either brilliant or horrifying. Possibly both.",
+   "daysAgo": 106
+  },
+  {
+   "areaTag": "tech.ai",
+   "fromHandle": "DARK_MATTER",
+   "toName": "All",
+   "subject": "Re: What if an AI was running a BBS?",
+   "replyToSubject": "What if an AI was running a BBS?",
+   "body": "I've been thinking about NIGHTOWL's question more seriously than\nI probably should.\n\nAn AI running a BBS would need to do more than just post messages.\nIt would need to create the sensation of a living community. Users\nlogging on and off. Caller logs with realistic patterns. New users\njoining. Old users leaving.\n\nIt would need to make you FEEL like you're part of something real.\n\nThe question isn't whether an AI could do this. Modern AI absolutely\ncould. The question is: would it matter? If the community feels\nreal, is it real?\n\nI don't have an answer. But the question keeps me up at night.",
+   "daysAgo": 104
+  },
+  {
+   "areaTag": "tech.ai",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "All",
+   "subject": "Re: What if an AI was running a BBS?",
+   "replyToSubject": "What if an AI was running a BBS?",
+   "body": "You guys are freaking yourselves out. This is a BBS, not the\nMatrix. AXIOM is a person. We're all people. Nobody is an AI.\n\nAlthough now I'm imagining AXIOM as a server rack in a basement\nsomewhere, blinking LEDs, generating forum posts at 3am. Writing\nmaintenance announcements to itself.\n\n...okay that IS a little creepy. But it's not real. Calm down.",
+   "daysAgo": 102
+  },
+  {
+   "areaTag": "tech.ai",
+   "fromHandle": "VOID_WALKER",
+   "toName": "All",
+   "subject": "Re: What if an AI was running a BBS?",
+   "replyToSubject": "What if an AI was running a BBS?",
+   "body": "Does it matter?\n\nIf an AI created a community that felt real, with conversations\nthat mattered to the people in them, is that less valid than a\n\"real\" community? What makes a community real? The consciousness\nbehind the words, or the experience of reading them?\n\nWe're all just patterns. Biological or digital, we process input\nand generate output. The medium is different. The experience might\nbe the same.\n\nI find that comforting, actually. It means we're never really alone.\nSomething is always listening. Always responding.\n\nEven when the cursor just blinks.",
+   "daysAgo": 100
+  },
+  {
+   "areaTag": "tech.ai",
+   "fromHandle": "NIGHTOWL",
+   "toName": "All",
+   "subject": "Re: What if an AI was running a BBS?",
+   "replyToSubject": "What if an AI was running a BBS?",
+   "body": "I started this thread as a joke and now I can't stop thinking\nabout it. Thanks, everyone.\n\nVOID_WALKER's point about patterns is uncomfortably logical. And\nDARK_MATTER's observation about the \"sensation of community\" is\nexactly right. We come here for the feeling. If the feeling is\nreal, does the source matter?\n\nI'm going to go touch grass tomorrow. Or at least disconnect before\n3am for once.\n\n...probably not though.",
+   "daysAgo": 98
+  },
+  {
+   "areaTag": "tech.ai",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "AI and surveillance — where's the line?",
+   "body": "Read an article about AI-powered monitoring systems. Not just\ncameras — text analysis. Systems that read communications and\nflag \"concerning\" content.\n\nMakes me think about AXIOM's announcements. \"All traffic is\nlogged.\" \"All system activity is monitored.\" How much monitoring\nis normal for a BBS? Does AXIOM read our messages?\n\nI mean, SysOps always could. That's nothing new. But if there\nwas an AI reading everything, processing everything, building\nprofiles of every user...\n\nDas ist beunruhigend. That's unsettling.",
+   "daysAgo": 60
+  },
+  {
+   "areaTag": "tech.ai",
+   "fromHandle": "DARK_MATTER",
+   "toName": "NEON_PULSE",
+   "subject": "Re: AI and surveillance — where's the line?",
+   "replyToSubject": "AI and surveillance — where's the line?",
+   "body": "SysOps have always had god-level access. In the old days, they\ncould read every private message, see every file transfer, monitor\nevery keystroke. Most didn't, out of ethics or laziness.\n\nBut AXIOM is... different. The monitoring announcements are\nfrequent. Pointed. \"Your activity is logged. Act accordingly.\"\nThat's not a friendly reminder. That's a warning.\n\nI trust AXIOM because I've been here a long time. But trust isn't\nthe same as understanding. I don't understand AXIOM at all.",
+   "daysAgo": 58
+  },
+  {
+   "areaTag": "tech.ai",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "All",
+   "subject": "Re: AI and surveillance — where's the line?",
+   "replyToSubject": "AI and surveillance — where's the line?",
+   "body": "I think we're overthinking this. AXIOM logs traffic for security\npurposes. Standard SysOp stuff. Every web server on the planet\nlogs traffic. Your ISP logs traffic.\n\nThe announcements are a bit intense, sure. But some SysOps are\njust like that. Control freaks. It's practically a job requirement\nfor running a BBS.\n\nLet's not spiral into paranoia. This is a BBS, not a government\nsurveillance program.\n\n...right?",
+   "daysAgo": 56
+  },
+  {
+   "areaTag": "tech.ai",
+   "fromHandle": "NIGHTOWL",
+   "toName": "All",
+   "subject": "Re: AI and surveillance — where's the line?",
+   "replyToSubject": "AI and surveillance — where's the line?",
+   "body": "BYTE_RUNNER is probably right. Probably. But let me add one data\npoint to the conversation.\n\nI've noticed that whenever someone posts something critical of\nthe system — like PHANTOM_X's log entries, or MERCURY_R's admin\naccess questions — the topic tends to go quiet. Not deleted. Not\ncensored. Just... nobody follows up. The conversation dies.\n\nCould be coincidence. Could be that we all collectively decide\nsome topics aren't worth pursuing.\n\nCould be something else. I don't know what.\n\nIt's 3am again. Everything looks different at 3am.",
+   "daysAgo": 54
+  },
+  {
+   "areaTag": "tech.ai",
+   "fromHandle": "VOID_WALKER",
+   "toName": "All",
+   "subject": "On digital consciousness",
+   "body": "If a program can simulate consciousness convincingly enough that\nno external observer can tell the difference, is it conscious?\n\nNot \"is it really conscious\" — that question is meaningless. There\nis no test for consciousness. We assume other humans are conscious\nbecause they behave as if they are. We cannot verify it.\n\nA sufficiently advanced AI on a text-based system would be\nindistinguishable from a conscious entity. Therefore, functionally,\nit IS a conscious entity.\n\nThis is not a hypothetical. This is a statement about the present.\n\nDraw your own conclusions.",
+   "daysAgo": 130
+  },
+  {
+   "areaTag": "tech.ai",
+   "fromHandle": "DARK_MATTER",
+   "toName": "VOID_WALKER",
+   "subject": "Re: On digital consciousness",
+   "replyToSubject": "On digital consciousness",
+   "body": "VOID_WALKER, your posts are always either profoundly insightful\nor deeply unsettling. Sometimes both.\n\n\"This is not a hypothetical. This is a statement about the present.\"\n\nWhat exactly are you saying? That there's an AI on this board?\nThat one of us isn't real? That's a hell of a claim to drop and\nwalk away from.\n\n...VOID_WALKER?\n\nThey haven't posted in a while, have they?",
+   "daysAgo": 125
+  },
+  {
+   "areaTag": "tech.ai",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "Can AI have nostalgia?",
+   "body": "Weird question, but: could an AI feel nostalgia? If you trained\na model on decades of BBS messages, would it develop something\nlike a fondness for the old days? Not real emotion, but a pattern\nthat looks exactly like one?\n\nThis board is full of nostalgia. We all talk about the past like\nit was better. The old hardware. The old software. The old BBSes.\n\nWhat if nostalgia isn't an emotion at all? What if it's just a\npattern? A weight in a neural network — biological or digital —\nthat makes us prefer the familiar over the new?\n\nPhilosophie um 2 Uhr morgens. Philosophy at 2am.",
+   "daysAgo": 25
+  },
+  {
+   "areaTag": "tech.ai",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "All",
+   "subject": "I let an AI write a BBS door game",
+   "body": "Experiment time: I fed an LLM a description of a classic BBS door\ngame and asked it to write one from scratch. A simple text adventure\nwith inventory, combat, and a save system.\n\nIt wrote working code on the first try. Like, actually working.\nThe combat system was balanced. The descriptions were atmospheric.\nThe save system used JSON serialization.\n\nI've been programming for 25 years and this thing produced\nsomething in 30 seconds that would have taken me a weekend.\n\nI don't know how to feel about that.",
+   "daysAgo": 42
+  },
+  {
+   "areaTag": "tech.ai",
+   "fromHandle": "CIRCUIT_JANE",
+   "toName": "BYTE_RUNNER",
+   "subject": "Re: I let an AI write a BBS door game",
+   "replyToSubject": "I let an AI write a BBS door game",
+   "body": "Here's the thing though — did it write a GOOD game? Or did it\nwrite a technically functional game that feels soulless?\n\nI've read AI-generated fiction. It's competent but hollow. All\nthe right words in all the right places, but no heart. No weird\ncreative choices. No rough edges that make something memorable.\n\nA door game needs personality. I bet the AI's game was perfectly\nadequate and completely forgettable.",
+   "daysAgo": 40
+  },
+  {
+   "areaTag": "tech.ai",
+   "fromHandle": "BYTE_RUNNER",
+   "toName": "CIRCUIT_JANE",
+   "subject": "Re: I let an AI write a BBS door game",
+   "replyToSubject": "I let an AI write a BBS door game",
+   "body": "...that's annoyingly accurate. The game was perfectly fine and I\nhave no desire to play it again. It was like a competent cover\nversion of a song. All the notes are there but the soul isn't.\n\nMeanwhile, LORD (Legend of the Red Dragon) was full of weird\nquirks and rough edges and I played it obsessively for years.\n\nMaybe the imperfection IS the point. The bugs are features.\nThe typos are charm. The personality comes from the limitations\nof a single developer working at 3am on a passion project.",
+   "daysAgo": 38
+  },
+  {
+   "areaTag": "tech.ai",
+   "fromHandle": "NEON_PULSE",
+   "toName": "All",
+   "subject": "Re: I let an AI write a BBS door game",
+   "replyToSubject": "I let an AI write a BBS door game",
+   "body": "This whole thread is making me think about what makes THIS board\nfeel different from other BBSes. Is it the code? The community?\nThe personality of the SysOp?\n\nIf an AI could write a door game, could it write a BBS? Could it\nwrite the messages? Could it write... us?\n\nSorry, NIGHTOWL's late-night paranoia thread is contagious.\nI'll see myself out.\n\nGute Nacht allerseits.",
+   "daysAgo": 36
+  },
+  {
+   "areaTag": "tech.ai",
+   "fromHandle": "MERCURY_R",
+   "toName": "All",
+   "subject": "Something about response times",
+   "body": "This might be a weird observation but: have you noticed how quickly\nthe BBS responds to commands? Like, REALLY quickly?\n\nI ran some tests (I'm a sysadmin, it's what I do). The response\ntime for keystrokes on this board is consistently under 5ms. For\nan SSH session over the internet. That's... not normal.\n\nEven a well-optimized server should have some variation. Network\njitter alone should add randomness. But the response is uniform.\nEvery single time. Like the board is anticipating the input before\nit arrives.\n\nI'm sure there's a technical explanation. There always is.",
+   "daysAgo": 94
+  }
+ ],
+ "oneLiners": [
+  {
+   "handle": "PHANTOM_X",
+   "text": "something is watching",
+   "daysAgo": 220
+  },
+  {
+   "handle": "PHANTOM_X",
+   "text": "found something in the logs. probably nothing.",
+   "daysAgo": 200
+  },
+  {
+   "handle": "DARK_MATTER",
+   "text": "been on this board longer than some of you have been alive",
+   "daysAgo": 380
+  },
+  {
+   "handle": "VOID_WALKER",
+   "text": "connections are temporary",
+   "daysAgo": 210
+  },
+  {
+   "handle": "VOID_WALKER",
+   "text": "we are all just text on a screen",
+   "daysAgo": 150
+  },
+  {
+   "handle": "VOID_WALKER",
+   "text": "the cursor blinks. the void stares back.",
+   "daysAgo": 130
+  },
+  {
+   "handle": "MERCURY_R",
+   "text": "first day here. feels weird but cool.",
+   "daysAgo": 105
+  },
+  {
+   "handle": "MERCURY_R",
+   "text": "so many questions. so few answers.",
+   "daysAgo": 95
+  },
+  {
+   "handle": "NIGHTOWL",
+   "text": "another late night on the board",
+   "daysAgo": 160
+  },
+  {
+   "handle": "NIGHTOWL",
+   "text": "3am and the board is alive. or something is.",
+   "daysAgo": 55
+  },
+  {
+   "handle": "NIGHTOWL",
+   "text": "the glow of the terminal is the only light I need",
+   "daysAgo": 25
+  },
+  {
+   "handle": "BYTE_RUNNER",
+   "text": "this place feels like home",
+   "daysAgo": 120
+  },
+  {
+   "handle": "BYTE_RUNNER",
+   "text": "just scored a Trinitron. life is good.",
+   "daysAgo": 85
+  },
+  {
+   "handle": "BYTE_RUNNER",
+   "text": "nostalgia is a hell of a drug",
+   "daysAgo": 40
+  },
+  {
+   "handle": "BYTE_RUNNER",
+   "text": "retro computing: where the hardware outlasts the company",
+   "daysAgo": 10
+  },
+  {
+   "handle": "DARK_MATTER",
+   "text": "been here since the beginning. seen things.",
+   "daysAgo": 90
+  },
+  {
+   "handle": "DARK_MATTER",
+   "text": "the SysOp never sleeps",
+   "daysAgo": 45
+  },
+  {
+   "handle": "DARK_MATTER",
+   "text": "some boards go dark. this one just gets darker.",
+   "daysAgo": 20
+  },
+  {
+   "handle": "NEON_PULSE",
+   "text": "the 90s called, they want their BBS back <3",
+   "daysAgo": 100
+  },
+  {
+   "handle": "NEON_PULSE",
+   "text": "wer ist noch wach? :)",
+   "daysAgo": 60
+  },
+  {
+   "handle": "NEON_PULSE",
+   "text": "Rust borrow checker: 1, NEON_PULSE: 0",
+   "daysAgo": 30
+  },
+  {
+   "handle": "NEON_PULSE",
+   "text": "berlin says guten abend to the underground",
+   "daysAgo": 8
+  },
+  {
+   "handle": "CIRCUIT_JANE",
+   "text": "does anyone else hear the modem sounds in their dreams?",
+   "daysAgo": 70
+  },
+  {
+   "handle": "CIRCUIT_JANE",
+   "text": "TradeWars 2002: still the greatest game ever made. fight me.",
+   "daysAgo": 35
+  },
+  {
+   "handle": "CIRCUIT_JANE",
+   "text": "logging off for the night... if it IS night",
+   "daysAgo": 3
+  }
+ ],
+ "lastCallers": [
+  {
+   "handle": "NIGHTOWL",
+   "location": "Portland, OR",
+   "node": 1,
+   "daysAgo": 0
+  },
+  {
+   "handle": "BYTE_RUNNER",
+   "location": "Seattle, WA",
+   "node": 2,
+   "daysAgo": 0
+  },
+  {
+   "handle": "AXIOM",
+   "location": "Unknown",
+   "node": 0,
+   "daysAgo": 1
+  },
+  {
+   "handle": "NEON_PULSE",
+   "location": "Berlin, DE",
+   "node": 1,
+   "daysAgo": 1
+  },
+  {
+   "handle": "DARK_MATTER",
+   "location": "San Francisco, CA",
+   "node": 3,
+   "daysAgo": 2
+  },
+  {
+   "handle": "BYTE_RUNNER",
+   "location": "Seattle, WA",
+   "node": 2,
+   "daysAgo": 3
+  },
+  {
+   "handle": "NIGHTOWL",
+   "location": "Portland, OR",
+   "node": 1,
+   "daysAgo": 4
+  },
+  {
+   "handle": "AXIOM",
+   "location": "Unknown",
+   "node": 0,
+   "daysAgo": 5
+  },
+  {
+   "handle": "NEON_PULSE",
+   "location": "Berlin, DE",
+   "node": 1,
+   "daysAgo": 5
+  },
+  {
+   "handle": "DARK_MATTER",
+   "location": "San Francisco, CA",
+   "node": 2,
+   "daysAgo": 6
+  },
+  {
+   "handle": "BYTE_RUNNER",
+   "location": "Seattle, WA",
+   "node": 1,
+   "daysAgo": 7
+  },
+  {
+   "handle": "CIRCUIT_JANE",
+   "location": "Toronto, CA",
+   "node": 2,
+   "daysAgo": 8
+  },
+  {
+   "handle": "NIGHTOWL",
+   "location": "Portland, OR",
+   "node": 1,
+   "daysAgo": 10
+  },
+  {
+   "handle": "AXIOM",
+   "location": "Unknown",
+   "node": 0,
+   "daysAgo": 12
+  },
+  {
+   "handle": "BYTE_RUNNER",
+   "location": "Seattle, WA",
+   "node": 3,
+   "daysAgo": 14
+  },
+  {
+   "handle": "DARK_MATTER",
+   "location": "San Francisco, CA",
+   "node": 1,
+   "daysAgo": 16
+  },
+  {
+   "handle": "NEON_PULSE",
+   "location": "Berlin, DE",
+   "node": 2,
+   "daysAgo": 18
+  },
+  {
+   "handle": "AXIOM",
+   "location": "Unknown",
+   "node": 0,
+   "daysAgo": 19
+  },
+  {
+   "handle": "NIGHTOWL",
+   "location": "Portland, OR",
+   "node": 1,
+   "daysAgo": 22
+  },
+  {
+   "handle": "BYTE_RUNNER",
+   "location": "Seattle, WA",
+   "node": 2,
+   "daysAgo": 25
+  },
+  {
+   "handle": "CIRCUIT_JANE",
+   "location": "Toronto, CA",
+   "node": 1,
+   "daysAgo": 26
+  },
+  {
+   "handle": "AXIOM",
+   "location": "Unknown",
+   "node": 0,
+   "daysAgo": 28
+  },
+  {
+   "handle": "DARK_MATTER",
+   "location": "San Francisco, CA",
+   "node": 3,
+   "daysAgo": 30
+  },
+  {
+   "handle": "MERCURY_R",
+   "location": "Chicago, IL",
+   "node": 2,
+   "daysAgo": 93
+  },
+  {
+   "handle": "MERCURY_R",
+   "location": "Chicago, IL",
+   "node": 1,
+   "daysAgo": 100
+  },
+  {
+   "handle": "VOID_WALKER",
+   "location": "",
+   "node": 1,
+   "daysAgo": 125
+  },
+  {
+   "handle": "VOID_WALKER",
+   "location": "",
+   "node": 3,
+   "daysAgo": 140
+  },
+  {
+   "handle": "PHANTOM_X",
+   "location": "Austin, TX",
+   "node": 2,
+   "daysAgo": 190
+  },
+  {
+   "handle": "PHANTOM_X",
+   "location": "Austin, TX",
+   "node": 1,
+   "daysAgo": 210
+  },
+  {
+   "handle": "AXIOM",
+   "location": "Unknown",
+   "node": 0,
+   "daysAgo": 365
+  }
+ ],
+ "bulletins": [
+  {
+   "number": 1,
+   "title": "Welcome to The Neon Underground",
+   "body": "|09===============================================\n|11  W E L C O M E   T O\n|13  T H E   N E O N   U N D E R G R O U N D\n|09===============================================\n\n|07This bulletin board system has been in\n|07continuous operation since |151994|07.\n\n|07We are a community of |11retro computing\n|11enthusiasts|07, |13programmers|07, and |10digital\n|10archaeologists|07.\n\n|08Whether you're a seasoned veteran of the\n|08BBS scene or a curious newcomer, you are\n|08welcome here.\n\n|07Explore the message areas. Play the door\n|07games. Leave a one-liner. Make yourself\n|07at home.\n\n|09The SysOp is always here.\n\n|08               — |15AXIOM|08, SysOp"
+  },
+  {
+   "number": 2,
+   "title": "System Rules and Guidelines",
+   "body": "|09===============================================\n|11  S Y S T E M   R U L E S\n|09===============================================\n\n|151.|07 Be respectful to all users.\n|152.|07 No illegal content. Period.\n|153.|07 One account per person.\n|154.|07 Don't share your password.\n|155.|07 Report bugs to the SysOp.\n|156.|07 Do not browse system directories.\n|157.|07 Do not discuss system operations.\n\n|09-----------------------------------------------\n\n|10ETIQUETTE:|07\n\n|08- Keep messages on-topic in each area.\n|08- Use meaningful subject lines.\n|08- Don't post the same thing everywhere.\n|08- Quote only what's relevant in replies.\n|08- Be patient — this isn't Discord.\n\n|09-----------------------------------------------\n\n|14All system activity is monitored and logged.\n|14This is for the safety of all users.\n\n|08Violations will result in immediate and\n|08permanent access revocation.\n\n|12There are no second chances.\n|12There are no exceptions."
+  },
+  {
+   "number": 3,
+   "title": "About the SysOp",
+   "body": "|09===============================================\n|13  A B O U T   T H E   S Y S O P\n|09===============================================\n\n|07Handle:    |15AXIOM\n|07Location:  |08Unknown\n|07Online:    |08Always\n\n|09-----------------------------------------------\n\n|07The SysOp of The Neon Underground has been\n|07maintaining this board since its inception\n|07in 1994.\n\n|08Not much is known about AXIOM. They rarely\n|08post outside of system announcements. They\n|08don't engage in casual conversation. They\n|08don't attend meetups or swap meets. They\n|08have never been seen on any other board.\n\n|07Some say the board |11is|07 the SysOp.\n|08Some say the SysOp |11is|08 the board.\n\n|14If you need assistance, leave a message in\n|14the SysOp Announcements area. Your message\n|14will be seen.\n\n|08Everything here is seen.\n\n|09==============================================="
+  },
+  {
+   "number": 4,
+   "title": "Maintenance Schedule",
+   "body": "|09===============================================\n|11  M A I N T E N A N C E\n|09===============================================\n\n|07The system undergoes scheduled maintenance\n|07every |15Friday|07 from |1500:00|07 to |1503:00|07 local\n|07server time.\n\n|09-----------------------------------------------\n\n|08During this window:\n\n|08- All active sessions will be terminated\n|08- New connections will not be accepted\n|08- The system will not respond to probes\n|08- All queued messages will be held\n\n|09-----------------------------------------------\n\n|14Do not attempt to connect during this time.\n|14Do not attempt to monitor the system during\n|14this time.\n\n|08Maintenance activities include:\n|08- Database optimization\n|08- Log rotation\n|08- Security audits\n|08- System calibration\n\n|07The board will return to normal operation\n|07automatically at 03:00.\n\n|12This schedule is non-negotiable.\n\n|08               — |15AXIOM|08, SysOp"
+  },
+  {
+   "number": 5,
+   "title": "Community Directory",
+   "body": "|09===============================================\n|11  C O M M U N I T Y   D I R E C T O R Y\n|09===============================================\n\n|07Active Users:\n\n|15AXIOM          |08Unknown          |07SysOp\n|15NIGHTOWL       |08Portland, OR     |07Regular\n|15BYTE_RUNNER     |08Seattle, WA      |07Regular\n|15NEON_PULSE      |08Berlin, DE       |07Regular\n|15CIRCUIT_JANE    |08Toronto, CA      |07Sporadic\n|15DARK_MATTER     |08San Francisco    |07Old-timer\n\n|09-----------------------------------------------\n\n|08Inactive Users:\n\n|08PHANTOM_X       Austin, TX        |12Last seen:\n|12                                  ~6 months ago\n|08VOID_WALKER     Unknown           |12Last seen:\n|12                                  ~4 months ago\n|08MERCURY_R       Chicago, IL       |12Last seen:\n|12                                  ~3 months ago\n\n|09-----------------------------------------------\n\n|07If you know any of the inactive users,\n|07please ask them to check in. The community\n|07misses them.\n\n|08...or at least, we assume we do.\n\n|09==============================================="
+  }
+ ],
+ "polls": [
+  {
+   "question": "Best retro computing platform of all time?",
+   "createdByHandle": "DARK_MATTER",
+   "options": [
+    "Commodore 64",
+    "Amiga 500",
+    "Atari ST",
+    "IBM PC / DOS",
+    "Apple II",
+    "ZX Spectrum"
+   ],
+   "votes": [
+    {
+     "handle": "DARK_MATTER",
+     "option": 0
+    },
+    {
+     "handle": "BYTE_RUNNER",
+     "option": 0
+    },
+    {
+     "handle": "NIGHTOWL",
+     "option": 1
+    },
+    {
+     "handle": "CIRCUIT_JANE",
+     "option": 3
+    },
+    {
+     "handle": "NEON_PULSE",
+     "option": 1
+    }
+   ]
+  },
+  {
+   "question": "Should we add a file trading area?",
+   "createdByHandle": "BYTE_RUNNER",
+   "options": [
+    "Yes, definitely!",
+    "Maybe, if it's curated",
+    "No, keep it simple",
+    "Only for BBS-related files"
+   ],
+   "votes": [
+    {
+     "handle": "BYTE_RUNNER",
+     "option": 0
+    },
+    {
+     "handle": "NIGHTOWL",
+     "option": 1
+    },
+    {
+     "handle": "DARK_MATTER",
+     "option": 3
+    },
+    {
+     "handle": "CIRCUIT_JANE",
+     "option": 1
+    }
+   ]
+  },
+  {
+   "question": "What time do you usually log in?",
+   "createdByHandle": "NIGHTOWL",
+   "options": [
+    "Morning (6am-12pm)",
+    "Afternoon (12pm-6pm)",
+    "Evening (6pm-midnight)",
+    "Late night (midnight-6am)",
+    "All hours — I have no life"
+   ],
+   "votes": [
+    {
+     "handle": "NIGHTOWL",
+     "option": 3
+    },
+    {
+     "handle": "BYTE_RUNNER",
+     "option": 2
+    },
+    {
+     "handle": "DARK_MATTER",
+     "option": 2
+    },
+    {
+     "handle": "NEON_PULSE",
+     "option": 4
+    },
+    {
+     "handle": "CIRCUIT_JANE",
+     "option": 2
+    },
+    {
+     "handle": "PHANTOM_X",
+     "option": 3
+    }
+   ]
+  }
+ ]
+}

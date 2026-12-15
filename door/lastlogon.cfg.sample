@@ -1,0 +1,10 @@
+; Last Logon - AI settings (the sysop AXIOM and, later, the NPCs)
+; provider = gemini   (or none: scripted replies only)
+provider = gemini
+model = gemini-3.7-flash
+fallback_model = gemini-3.1-flash-lite
+; Leave api_key empty to use the key already in Elsie's config (key_file).
+; The key is only sent to generativelanguage.googleapis.com and never shown.
+api_key =
+key_file =
+timeout = 30

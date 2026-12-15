@@ -1,0 +1,328 @@
+{
+ "puzzles": [
+  {
+   "tag": "cipher_01",
+   "type": "cipher",
+   "chapter": "chapter1",
+   "difficulty": "easy",
+   "presentation": "|12═══ ENCODED MESSAGE ═══|08\n|07Found in Message Area: local.general\n|07From: [DELETED USER] | Date: 3 months ago\n\n|15GUVF VF ABG JUNG VG FRRZF\n|15UR XABJF JUNG LBH QVQ YNFG FHZZRE\n|15GUR FLFBC VF JNGPUVAT\n\n|08[The message appears to be encoded in some kind of cipher]",
+   "presentationDe": "|12═══ VERSCHLÜSSELTE NACHRICHT ═══|08\n|07Gefunden in Nachrichtenbereich: local.general\n|07Von: [GELÖSCHTER USER] | Datum: vor 3 Monaten\n\n|15GUVF VF ABG JUNG VG FRRZF\n|15UR XABJF JUNG LBH QVQ YNFG FHZZRE\n|15GUR FLFBC VF JNGPUVAT\n\n|08[Die Nachricht scheint in einer Art Chiffre codiert zu sein]",
+   "validator": "rot13",
+   "answers": [
+    "THIS IS NOT WHAT IT SEEMS HE KNOWS WHAT YOU DID LAST SUMMER THE SYSOP IS WATCHING",
+    "THIS IS NOT WHAT IT SEEMS",
+    "THE SYSOP IS WATCHING"
+   ],
+   "fuzzyTokens": [
+    "sysop",
+    "watching"
+   ],
+   "maxAttempts": 10,
+   "hints": [
+    "This looks like a simple letter substitution. Each letter is shifted by the same amount.",
+    "Try ROT13 — a classic cipher where A becomes N, B becomes O, and so on.",
+    "The decoded message starts with: THIS IS NOT WHAT IT SEEMS"
+   ],
+   "hintsDe": [
+    "Das sieht aus wie eine einfache Buchstabenverschiebung. Jeder Buchstabe ist um den gleichen Betrag verschoben.",
+    "Versuche ROT13 — eine klassische Chiffre, bei der A zu N wird, B zu O, und so weiter.",
+    "Die entschlüsselte Nachricht beginnt mit: THIS IS NOT WHAT IT SEEMS"
+   ],
+   "onSolve": {
+    "clue": "cipher_decoded",
+    "killerResponse": "impressed",
+    "trustDelta": 10,
+    "unlocks": [
+     "bulletins"
+    ]
+   },
+   "onFail": {
+    "killerResponse": "condescending",
+    "trustDelta": -5
+   }
+  },
+  {
+   "tag": "riddle_01",
+   "type": "riddle",
+   "chapter": "chapter2",
+   "difficulty": "medium",
+   "presentation": "|12AXIOM says:|08\n\n|15\"Before we go further, prove yourself.\"\n\n|11\"I have cities but no houses,\n|11 forests but no trees,\n|11 and water but no fish.\n|11 What am I?\"\n\n|08Type your answer:",
+   "presentationDe": "|12AXIOM sagt:|08\n\n|15\"Bevor wir weitermachen, beweise dich.\"\n\n|11\"Ich habe Städte, aber keine Häuser,\n|11 Wälder, aber keine Bäume,\n|11 und Wasser, aber keine Fische.\n|11 Was bin ich?\"\n\n|08Gib deine Antwort ein:",
+   "validator": "fuzzy",
+   "answers": [
+    "a map",
+    "map",
+    "eine karte",
+    "karte",
+    "landkarte",
+    "eine landkarte"
+   ],
+   "fuzzyTokens": [
+    "map",
+    "karte"
+   ],
+   "maxAttempts": 5,
+   "hints": [
+    "Think about representations, not reality.",
+    "Cartographers would know the answer.",
+    "You hold it in your hands when you travel — or hang it on a wall."
+   ],
+   "hintsDe": [
+    "Denk an Darstellungen, nicht an die Realität.",
+    "Kartografen würden die Antwort kennen.",
+    "Du hältst es in der Hand wenn du reist — oder hängst es an die Wand."
+   ],
+   "onSolve": {
+    "clue": "hidden_system_access",
+    "killerResponse": "impressed",
+    "trustDelta": 15,
+    "unlocks": [
+     "hiddenFiles"
+    ]
+   },
+   "onFail": {
+    "killerResponse": "condescending",
+    "trustDelta": -10
+   }
+  },
+  {
+   "tag": "decrypt_logs",
+   "type": "logic",
+   "chapter": "chapter3",
+   "difficulty": "medium",
+   "presentation": "|12═══ ENCRYPTED SYSTEM LOGS ═══|08\n\n|07The following log entries are encrypted with a numeric\n|07shift cipher. The key is the sysop's favorite number.\n\n|15Log Entry #1: 7-15-20  1-3-3-5-19-19  6-18-15-13  14-15-4-5  55\n|15Log Entry #2: 19-5-18-22-5-18  12-15-3-1-20-9-15-14  3-15-14-6-9-18-13-5-4\n|15Log Entry #3: 2-1-3-11-21-16  1-20  13-9-4-14-9-7-8-20\n\n|07HINT: Each number represents a letter position (A=1, B=2, ...)\n\n|08What city is mentioned in the server location log?",
+   "presentationDe": "|12═══ VERSCHLÜSSELTE SYSTEM-LOGS ═══|08\n\n|07Die folgenden Log-Einträge sind mit einer numerischen\n|07Verschiebungschiffre verschlüsselt.\n\n|15Log #1: 7-15-20  1-3-3-5-19-19  6-18-15-13  14-15-4-5  55\n|15Log #2: 19-5-18-22-5-18  12-15-3-1-20-9-15-14  3-15-14-6-9-18-13-5-4\n|15Log #3: 2-1-3-11-21-16  1-20  13-9-4-14-9-7-8-20\n\n|07HINWEIS: Jede Zahl steht für eine Buchstabenposition (A=1, B=2, ...)\n\n|08Welche Stadt wird im Server-Standort-Log erwähnt?",
+   "validator": "ai",
+   "answers": [],
+   "maxAttempts": 8,
+   "hints": [
+    "A=1, B=2, C=3... Decode each number sequence to reveal words.",
+    "The logs spell out: GOT ACCESS FROM NODE 55 / SERVER LOCATION CONFIRMED / BACKUP AT MIDNIGHT",
+    "The AI will generate a specific city name for your story. Think about what you've learned so far."
+   ],
+   "hintsDe": [
+    "A=1, B=2, C=3... Dekodiere jede Zahlenfolge um Wörter zu enthüllen.",
+    "Die Logs buchstabieren: GOT ACCESS FROM NODE 55 / SERVER LOCATION CONFIRMED / BACKUP AT MIDNIGHT",
+    "Die KI wird einen spezifischen Stadtnamen für deine Story generieren. Denk darüber nach, was du bisher gelernt hast."
+   ],
+   "onSolve": {
+    "clue": "server_region",
+    "killerResponse": "threatened",
+    "trustDelta": 20
+   },
+   "onFail": {
+    "killerResponse": "condescending",
+    "trustDelta": -5
+   }
+  },
+  {
+   "tag": "trace_server",
+   "type": "exploration",
+   "chapter": "chapter3",
+   "difficulty": "hard",
+   "presentation": "|12═══ SERVER TRACE ═══|08\n\n|07Using the decrypted logs, you can now trace the server's\n|07network path. Navigate the filesystem to find the trace\n|07results.\n\n|15Path: /system/logs/trace/\n\n|08Use the Hidden Terminal to explore.",
+   "presentationDe": "|12═══ SERVER-TRACE ═══|08\n\n|07Mit den entschlüsselten Logs kannst du nun den Netzwerk-\n|07pfad des Servers verfolgen. Navigiere im Dateisystem um\n|07die Trace-Ergebnisse zu finden.\n\n|15Pfad: /system/logs/trace/\n\n|08Benutze das Hidden Terminal zum Erkunden.",
+   "validator": "exact",
+   "answers": [],
+   "maxAttempts": 15,
+   "hints": [
+    "Use 'ls' and 'cd' to navigate. Start at /system/logs/trace/",
+    "Look for files with unusual timestamps or sizes.",
+    "The trace result is in a file called 'final_hop.log'"
+   ],
+   "hintsDe": [
+    "Benutze 'ls' und 'cd' zum Navigieren. Starte bei /system/logs/trace/",
+    "Achte auf Dateien mit ungewöhnlichen Zeitstempeln oder Größen.",
+    "Das Trace-Ergebnis ist in einer Datei namens 'final_hop.log'"
+   ],
+   "onSolve": {
+    "clue": "server_location",
+    "killerResponse": "manic",
+    "trustDelta": 25
+   },
+   "onFail": {
+    "killerResponse": "irritated",
+    "trustDelta": -10
+   }
+  },
+  {
+   "tag": "final_trace",
+   "type": "exploration",
+   "chapter": "chapter4",
+   "difficulty": "hard",
+   "presentation": "|12═══ FINAL SERVER TRACE ═══|08\n\n|07The evidence is assembled. One last step: use the\n|07hidden terminal to complete the network trace.\n\n|07The final hop reveals the server's physical location.\n|07Navigate to |15/system/logs/trace/final_hop.log|07\n|07and find the IP address of the origin server.\n\n|08Enter the server's IP address:",
+   "presentationDe": "|12═══ LETZTE SERVER-RÜCKVERFOLGUNG ═══|08\n\n|07Die Beweise sind zusammengestellt. Ein letzter Schritt:\n|07Benutze das Hidden Terminal um die Netzwerk-Rückverfolgung\n|07abzuschließen.\n\n|07Der letzte Hop enthüllt den physischen Standort des Servers.\n|07Navigiere zu |15/system/logs/trace/final_hop.log|07\n|07und finde die IP-Adresse des Ursprungsservers.\n\n|08Gib die IP-Adresse des Servers ein:",
+   "validator": "contains",
+   "answers": [],
+   "fuzzyTokens": [
+    "192",
+    "168",
+    "44",
+    "1"
+   ],
+   "maxAttempts": 10,
+   "hints": [
+    "Use the Hidden Terminal. Navigate to /system/logs/trace/",
+    "Read final_hop.log carefully — the IP address is in the last line.",
+    "The IP address format is 192.168.44.1"
+   ],
+   "hintsDe": [
+    "Benutze das Hidden Terminal. Navigiere zu /system/logs/trace/",
+    "Lies final_hop.log genau — die IP-Adresse steht in der letzten Zeile.",
+    "Das IP-Adressformat ist 192.168.44.1"
+   ],
+   "onSolve": {
+    "clue": "server_location",
+    "killerResponse": "manic",
+    "trustDelta": 30
+   },
+   "onFail": {
+    "killerResponse": "threatening",
+    "trustDelta": -15
+   }
+  },
+  {
+   "tag": "assemble_evidence",
+   "type": "logic",
+   "chapter": "chapter4",
+   "difficulty": "hard",
+   "presentation": "|12═══ EVIDENCE ASSEMBLY ═══|08\n\n|07You have gathered enough clues. Now compile them into\n|07a coherent evidence package.\n\n|07List the key pieces of evidence you've found, separated\n|07by commas. Include: the killer's method, the server\n|07location, and the connection to the victims.\n\n|08What is your evidence summary?",
+   "presentationDe": "|12═══ BEWEISZUSAMMENSTELLUNG ═══|08\n\n|07Du hast genug Hinweise gesammelt. Stelle sie jetzt zu\n|07einem zusammenhängenden Beweispaket zusammen.\n\n|07Liste die wichtigsten Beweisstücke auf, getrennt durch\n|07Kommas. Einschließlich: die Methode des Mörders, der\n|07Server-Standort und die Verbindung zu den Opfern.\n\n|08Was ist deine Beweiszusammenfassung?",
+   "validator": "ai",
+   "answers": [],
+   "maxAttempts": 5,
+   "hints": [
+    "Review your journal for all clues you've collected.",
+    "The AI will evaluate whether your summary is comprehensive enough.",
+    "You need to mention at least 3 key pieces of evidence."
+   ],
+   "hintsDe": [
+    "Überprüfe dein Journal für alle gesammelten Hinweise.",
+    "Die KI wird bewerten, ob deine Zusammenfassung umfassend genug ist.",
+    "Du musst mindestens 3 wichtige Beweisstücke nennen."
+   ],
+   "onSolve": {
+    "killerResponse": "manic",
+    "trustDelta": 30
+   },
+   "onFail": {
+    "killerResponse": "condescending",
+    "trustDelta": -15
+   }
+  },
+  {
+   "tag": "matrix_words",
+   "type": "pattern",
+   "chapter": "chapter1",
+   "difficulty": "medium",
+   "presentation": "|12═══ SIGNAL INTERCEPTION ═══|08\n\n|07A strange data stream has been detected in the system.\n|07Run the Matrix Rain viewer from the Games menu and\n|07watch for words that appear in the falling characters.\n\n|15Capture three words from the data stream to decode\n|15the intercepted message.\n\n|08[Play the Matrix Rain game to find the words]",
+   "presentationDe": "|12═══ SIGNAL ABFANGEN ═══|08\n\n|07Ein seltsamer Datenstrom wurde im System entdeckt.\n|07Starte den Matrix Rain Viewer im Spielemenü und\n|07achte auf Wörter in den fallenden Zeichen.\n\n|15Fange drei Wörter aus dem Datenstrom ab, um die\n|15abgefangene Nachricht zu entschlüsseln.\n\n|08[Spiele Matrix Rain um die Wörter zu finden]",
+   "validator": "contains",
+   "answers": [],
+   "fuzzyTokens": [
+    "axiom",
+    "friday",
+    "basement"
+   ],
+   "maxAttempts": 20,
+   "hints": [
+    "Watch the Matrix Rain carefully — real words appear among the noise.",
+    "The words flash briefly. Look for English words, not random characters.",
+    "Three words: a name, a day, and a location."
+   ],
+   "hintsDe": [
+    "Beobachte den Matrix Rain genau — echte Wörter erscheinen im Rauschen.",
+    "Die Wörter blinken kurz auf. Achte auf englische Wörter.",
+    "Drei Wörter: ein Name, ein Tag und ein Ort."
+   ],
+   "onSolve": {
+    "clue": "maintenance_pattern",
+    "killerResponse": "impressed",
+    "trustDelta": 15
+   },
+   "onFail": {
+    "killerResponse": "condescending",
+    "trustDelta": -5
+   }
+  },
+  {
+   "tag": "number_station",
+   "type": "cipher",
+   "chapter": "chapter2",
+   "difficulty": "hard",
+   "presentation": "|12═══ NUMBERS STATION BROADCAST ═══|08\n\n|07A mysterious transmission has been detected on the\n|07system's internal network. The Numbers Station game\n|07broadcasts encoded sequences.\n\n|15Listen to the broadcast and decode the message.\n|15Each number represents a letter (A=1, B=2, ...).\n\n|08[Play the Numbers Station game to hear the broadcast]",
+   "presentationDe": "|12═══ ZAHLENSENDER-ÜBERTRAGUNG ═══|08\n\n|07Eine mysteriöse Übertragung wurde im internen\n|07Netzwerk des Systems entdeckt. Das Zahlensender-Spiel\n|07sendet verschlüsselte Sequenzen.\n\n|15Höre die Sendung und entschlüssle die Nachricht.\n|15Jede Zahl steht für einen Buchstaben (A=1, B=2, ...).\n\n|08[Spiele den Zahlensender um die Sendung zu hören]",
+   "validator": "fuzzy",
+   "answers": [
+    "help me",
+    "help",
+    "trapped"
+   ],
+   "fuzzyTokens": [
+    "help",
+    "trapped"
+   ],
+   "maxAttempts": 15,
+   "hints": [
+    "Each number in the broadcast maps to a letter: 1=A, 2=B, 3=C...",
+    "Write down the numbers and convert them one by one.",
+    "The message is a cry for help from someone trapped."
+   ],
+   "hintsDe": [
+    "Jede Zahl der Sendung entspricht einem Buchstaben: 1=A, 2=B, 3=C...",
+    "Schreibe die Zahlen auf und konvertiere sie einzeln.",
+    "Die Nachricht ist ein Hilferuf von jemandem der gefangen ist."
+   ],
+   "onSolve": {
+    "clue": "trapped_user",
+    "killerResponse": "threatened",
+    "trustDelta": 20,
+    "unlocks": [
+     "systemLogs"
+    ]
+   },
+   "onFail": {
+    "killerResponse": "irritated",
+    "trustDelta": -10
+   }
+  },
+  {
+   "tag": "memory_glitch",
+   "type": "pattern",
+   "chapter": "chapter3",
+   "difficulty": "hard",
+   "presentation": "|12═══ SYSTEM MEMORY CORRUPTION ═══|08\n\n|07The system's memory appears to be corrupted. Play\n|07the Memory Sequence game — at higher levels, glitches\n|07reveal fragments of deleted data.\n\n|15Reach level 12 in the Memory Sequence to recover\n|15the corrupted file path.\n\n|08[Play Memory Sequence and watch for glitches]",
+   "presentationDe": "|12═══ SYSTEM-SPEICHER BESCHÄDIGT ═══|08\n\n|07Der Systemspeicher scheint beschädigt zu sein. Spiele\n|07das Memory-Sequence-Spiel — auf höheren Leveln zeigen\n|07Glitches Fragmente gelöschter Daten.\n\n|15Erreiche Level 12 im Memory Sequence um den\n|15beschädigten Dateipfad wiederherzustellen.\n\n|08[Spiele Memory Sequence und achte auf Glitches]",
+   "validator": "contains",
+   "answers": [],
+   "fuzzyTokens": [
+    "system",
+    "private",
+    "notes"
+   ],
+   "maxAttempts": 30,
+   "hints": [
+    "Play the Memory Sequence game — glitches appear at levels 5, 8, and 12.",
+    "The glitch at level 12 shows a file path. Remember it.",
+    "The path leads to /system/private/ — a hidden area."
+   ],
+   "hintsDe": [
+    "Spiele Memory Sequence — Glitches erscheinen bei Level 5, 8 und 12.",
+    "Der Glitch bei Level 12 zeigt einen Dateipfad. Merke ihn dir.",
+    "Der Pfad führt zu /system/private/ — ein versteckter Bereich."
+   ],
+   "onSolve": {
+    "clue": "hidden_system_access",
+    "killerResponse": "manic",
+    "trustDelta": 25,
+    "unlocks": [
+     "hiddenFiles"
+    ]
+   },
+   "onFail": {
+    "killerResponse": "condescending",
+    "trustDelta": -5
+   }
+  }
+ ]
+}

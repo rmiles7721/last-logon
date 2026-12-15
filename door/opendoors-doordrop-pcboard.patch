@@ -1,0 +1,439 @@
+diff --git a/include/OpenDoor.h b/include/OpenDoor.h
+index ea3e1e0..779104d 100644
+--- a/include/OpenDoor.h
++++ b/include/OpenDoor.h
+@@ -579,6 +579,8 @@ typedef struct
+ #define TRIBBSSYS             12                               /* TRIBBS.SYS */
+ #define DOOR32SYS             13                               /* DOOR32.SYS */
+ #define BBSDEVDRP             14                               /* BBSDEV.DRP */
++#define DOORDROPINI           15                             /* DOORDROP.INI */
++#define PCBOARDSYS            16                    /* PCBoard PCBOARD.SYS */
+ #define NO_DOOR_FILE          100      /* No door information file was found */
+ 
+ /* Error type (od_control.od_error). */
+diff --git a/src/ODInEx1.c b/src/ODInEx1.c
+index c6dcc6a..132fc5f 100644
+--- a/src/ODInEx1.c
++++ b/src/ODInEx1.c
+@@ -282,6 +282,8 @@ static char *apszDropFileNames[] =
+    "sfsysop.dat",
+    "tribbs.sys",
+    "door32.sys",
++   "doordrop.ini",
++   "pcboard.sys",
+ };
+ 
+ /* Array of door information (drop) file numbers 
+@@ -300,6 +302,8 @@ enum {
+    FOUND_SFSYSOP_DAT,
+    FOUND_TRIBBS_SYS,
+    FOUND_DOOR32_SYS,
++   FOUND_DOORDROP_INI,
++   FOUND_PCBOARD_SYS,
+ };
+ 
+ #define FOUND_NONE -1
+@@ -328,6 +332,7 @@ INT nBBSDevComMethod;
+ BOOL bBBSDevOpenHandleSet;
+ char *pszBBSDevStorage;
+ char *pszBBSDevUserID;
++static char *pszDoorDropUserKey = NULL;
+ BOOL bSysopNameSet = FALSE;
+ char szForcedSysopName[40];
+ BOOL bSystemNameSet = FALSE;
+@@ -439,11 +444,14 @@ ODAPIDEF const char * ODCALL od_get_user_id(void)
+       return(szUserID);
+    if(od_control.od_info_type == BBSDEVDRP)
+       return(pszBBSDevUserID == NULL ? szUserID : pszBBSDevUserID);
++   if(od_control.od_info_type == DOORDROPINI && pszDoorDropUserKey != NULL)
++      return(pszDoorDropUserKey);
+ 
+    bHasNumber = TRUE;
+    if(od_control.od_info_type < EXITINFO)
+       bHasNumber = FALSE;
+-   if(od_control.od_info_type > DOOR32SYS)
++   if(od_control.od_info_type > DOOR32SYS
++      && od_control.od_info_type != PCBOARDSYS)
+       bHasNumber = FALSE;
+    if(od_control.od_info_type == CALLINFO)
+       bHasNumber = FALSE;
+@@ -1390,6 +1398,344 @@ finished:
+    return(bValid);
+ }
+ 
++
++/* ----------------------------------------------------------------------------
++ * DOORDROP.INI version 1.0 (Synchronet docs/doordrop_ini.md, 2026-10-31).
++ *
++ * Named-value INI drop file. The launcher names it with the DOORDROP_INI
++ * environment variable or on the command line (-D path\DOORDROP.INI).
++ * Unknown keys are ignored; required keys are checked.
++ */
++
++static void ODDoorDropTrim(char *psz)
++{
++   size_t n = strlen(psz);
++   while(n > 0 && (psz[n-1] == '\r' || psz[n-1] == '\n' || psz[n-1] == ' '
++      || psz[n-1] == '\t'))
++      psz[--n] = '\0';
++}
++
++static BOOL ODDoorDropTrue(const char *psz)
++{
++   return(psz[0] == '1' || psz[0] == 'y' || psz[0] == 'Y' || psz[0] == 't'
++      || psz[0] == 'T');
++}
++
++BOOL ODInitReadDoorDropIni(const char *pszPath)
++{
++   FILE *pfFile;
++   char szLine[260];
++   char szSection[40] = "";
++   char szCommType[16] = "";
++   char szCharset[24] = "";
++   char szTermType[24] = "";
++   char szRealName[80] = "";
++   char szAlias[80] = "";
++   char szHandle[80] = "";
++   BOOL bHaveTime = FALSE, bHaveNode = FALSE, bHaveSysName = FALSE;
++   BOOL bHaveSysOp = FALSE, bHaveSoftware = FALSE, bHaveFileTime = FALSE;
++   BOOL bHaveUserNumber = FALSE;
++   BOOL bUTF8File = FALSE;
++   BOOL bRIP = FALSE;
++   BOOL bMono = FALSE;
++   unsigned long dwHandle = 0;
++   BOOL bHaveHandle = FALSE;
++   long lRate = 0;
++   long lTimeLeft = -1;
++   unsigned uCols = 0, uRows = 0;
++   tComMethod nMode = kComMethodUnspecified;
++   BOOL bLocal = FALSE;
++
++   if((pfFile = fopen(pszPath, "r")) == NULL)
++      return(FALSE);
++
++   while(fgets(szLine, sizeof(szLine), pfFile) != NULL)
++   {
++      char *pszKey = szLine;
++      char *pszValue;
++      ODDoorDropTrim(szLine);
++      while(*pszKey == ' ' || *pszKey == '\t') ++pszKey;
++      if(*pszKey == '\0' || *pszKey == ';') continue;
++      if(*pszKey == '[')
++      {
++         char *pszEnd = strchr(pszKey, ']');
++         if(pszEnd == NULL) continue;
++         *pszEnd = '\0';
++         strncpy(szSection, pszKey + 1, sizeof(szSection) - 1);
++         szSection[sizeof(szSection) - 1] = '\0';
++         continue;
++      }
++      if((pszValue = strchr(pszKey, '=')) == NULL) continue;
++      *pszValue++ = '\0';
++      ODDoorDropTrim(pszKey);
++      while(*pszValue == ' ' || *pszValue == '\t') ++pszValue;
++
++      if(stricmp(pszKey, "FILE_UTF8") == 0) bUTF8File = ODDoorDropTrue(pszValue);
++      else if(stricmp(pszKey, "FILE_TIME") == 0) bHaveFileTime = TRUE;
++      else if(stricmp(pszKey, "SYS_SOFTWARE") == 0) bHaveSoftware = TRUE;
++      else if(stricmp(pszKey, "SYS_NAME") == 0)
++      {
++         strncpy(od_control.system_name, pszValue, sizeof(od_control.system_name) - 1);
++         od_control.system_name[sizeof(od_control.system_name) - 1] = '\0';
++         bHaveSysName = TRUE;
++      }
++      else if(stricmp(pszKey, "SYS_OP") == 0)
++      {
++         strncpy(od_control.sysop_name, pszValue, sizeof(od_control.sysop_name) - 1);
++         od_control.sysop_name[sizeof(od_control.sysop_name) - 1] = '\0';
++         bHaveSysOp = TRUE;
++      }
++      else if(stricmp(pszKey, "SYS_NODE_NUM") == 0)
++      {
++         od_control.od_node = (WORD)atoi(pszValue);
++         bHaveNode = TRUE;
++      }
++      else if(stricmp(pszKey, "COMM_TYPE") == 0)
++      {
++         strncpy(szCommType, pszValue, sizeof(szCommType) - 1);
++      }
++      else if(stricmp(pszKey, "COMM_CHARSET") == 0)
++      {
++         strncpy(szCharset, pszValue, sizeof(szCharset) - 1);
++      }
++      else if(stricmp(pszKey, "COMM_HANDLE") == 0)
++      {
++         dwHandle = strtoul(pszValue, NULL, 10);
++         bHaveHandle = TRUE;
++      }
++      else if(stricmp(pszKey, "COMM_PORT") == 0)
++      {
++         /* "COM1" style names or a plain port number. */
++         const char *p = pszValue;
++         while(*p && (*p < '0' || *p > '9')) ++p;
++         if(*p) od_control.port = (INT16)(atoi(p) - 1);
++      }
++#if defined(ODPLAT_DOS) || defined(ODPLAT_DOS32)
++      else if(stricmp(pszKey, "UART_BASE") == 0)
++         od_control.od_com_address = (INT16)strtol(pszValue, NULL, 16);
++      else if(stricmp(pszKey, "UART_IRQ") == 0)
++         od_control.od_com_irq = (BYTE)atoi(pszValue);
++#endif
++      else if(stricmp(pszKey, "COMM_RATE") == 0) lRate = atol(pszValue);
++      else if(stricmp(pszKey, "USER_ALIAS") == 0)
++         strncpy(szAlias, pszValue, sizeof(szAlias) - 1);
++      else if(stricmp(pszKey, "USER_HANDLE") == 0)
++         strncpy(szHandle, pszValue, sizeof(szHandle) - 1);
++      else if(stricmp(pszKey, "USER_REALNAME") == 0)
++         strncpy(szRealName, pszValue, sizeof(szRealName) - 1);
++      else if(stricmp(pszKey, "USER_NUMBER") == 0)
++      {
++         od_control.user_num = atoi(pszValue);
++         bHaveUserNumber = TRUE;
++      }
++      else if(stricmp(pszKey, "USER_KEY") == 0)
++      {
++         if(pszDoorDropUserKey != NULL) free(pszDoorDropUserKey);
++         pszDoorDropUserKey = (char *)malloc(strlen(pszValue) + 1);
++         if(pszDoorDropUserKey != NULL) strcpy(pszDoorDropUserKey, pszValue);
++      }
++      else if(stricmp(pszKey, "USER_ROLE") == 0)
++      {
++         bIsSysop = stricmp(pszValue, "sysop") == 0;
++         bIsCoSysop = stricmp(pszValue, "cosysop") == 0;
++         if(bIsSysop) od_control.user_security = 255;
++      }
++      else if(stricmp(pszKey, "USER_LOCATION") == 0)
++      {
++         strncpy(od_control.user_location, pszValue, sizeof(od_control.user_location) - 1);
++         od_control.user_location[sizeof(od_control.user_location) - 1] = '\0';
++      }
++      else if(stricmp(pszKey, "X_SBBS_LEVEL") == 0 || stricmp(pszKey, "X_MYSTIC_LEVEL") == 0)
++         od_control.user_security = (WORD)atoi(pszValue);
++      else if(stricmp(pszKey, "TERM_COLS") == 0) uCols = (unsigned)atoi(pszValue);
++      else if(stricmp(pszKey, "TERM_ROWS") == 0) uRows = (unsigned)atoi(pszValue);
++      else if(stricmp(pszKey, "TERM_TYPE") == 0)
++         strncpy(szTermType, pszValue, sizeof(szTermType) - 1);
++      else if(stricmp(pszKey, "TERM_RIP") == 0) bRIP = pszValue[0] != '\0' && pszValue[0] != '0';
++      else if(stricmp(pszKey, "TERM_MONO") == 0) bMono = ODDoorDropTrue(pszValue);
++      else if(stricmp(pszKey, "TIME_LEFT") == 0)
++      {
++         lTimeLeft = atol(pszValue);
++         bHaveTime = TRUE;
++      }
++      else if(stricmp(pszKey, "PREF_PAUSE") == 0)
++         od_control.od_page_pausing = ODDoorDropTrue(pszValue);
++   }
++   fclose(pfFile);
++   (void)bUTF8File; (void)bHaveTime; (void)bMono;
++
++   if(!bHaveFileTime || !bHaveSoftware || !bHaveSysName || !bHaveSysOp
++      || !bHaveNode || szCommType[0] == '\0')
++      return(FALSE);
++
++   if(stricmp(szCommType, "local") == 0)
++   {
++      bLocal = TRUE;
++   }
++   else
++   {
++      if(szAlias[0] == '\0' || !bHaveUserNumber || pszDoorDropUserKey == NULL)
++         return(FALSE);
++      if(stricmp(szCommType, "socket") == 0 || stricmp(szCommType, "telnet") == 0)
++      {
++#if defined(ODPLAT_NIX) || defined(ODPLAT_WIN32)
++         if(!bHaveHandle) return(FALSE);
++         nMode = stricmp(szCommType, "telnet") == 0 ? kComMethodTelnetSocket
++            : kComMethodSocket;
++#else
++         return(FALSE);
++#endif
++      }
++      else if(stricmp(szCommType, "stdio") == 0)
++      {
++#ifdef ODPLAT_NIX
++         nMode = kComMethodStdIO;
++#else
++         return(FALSE);
++#endif
++      }
++      else if(stricmp(szCommType, "serial") == 0)
++      {
++#if defined(ODPLAT_WIN32)
++         nMode = kComMethodWin32;
++         if(!bHaveHandle) return(FALSE);
++#elif defined(ODPLAT_NIX)
++         nMode = kComMethodStdIO;
++#else
++         return(FALSE);
++#endif
++      }
++      else if(stricmp(szCommType, "fossil") == 0)
++      {
++#if defined(ODPLAT_DOS) || defined(ODPLAT_DOS32)
++         nMode = kComMethodFOSSIL;
++#else
++         return(FALSE);
++#endif
++      }
++      else if(stricmp(szCommType, "uart") == 0)
++      {
++#if defined(ODPLAT_DOS) || defined(ODPLAT_DOS32)
++         nMode = kComMethodUART;
++         od_control.od_no_fossil = TRUE;
++#else
++         return(FALSE);
++#endif
++      }
++      else
++         return(FALSE);
++      /* PETSCII / ATASCII terminals cannot be served by OpenDoors. */
++      if(szCharset[0] == '\0') return(FALSE);
++      if(strnicmp(szCharset, "PETSCII", 7) == 0 || strnicmp(szCharset, "ATASCII", 7) == 0)
++         return(FALSE);
++   }
++
++   /* Names: real name falls back to the alias. */
++   if(szAlias[0] == '\0') strcpy(szAlias, szHandle);
++   if(szRealName[0] == '\0') strcpy(szRealName, szAlias);
++   strncpy(od_control.user_name, szRealName, sizeof(od_control.user_name) - 1);
++   od_control.user_name[sizeof(od_control.user_name) - 1] = '\0';
++   strncpy(od_control.user_handle, szAlias, sizeof(od_control.user_handle) - 1);
++   od_control.user_handle[sizeof(od_control.user_handle) - 1] = '\0';
++
++   if(uCols != 0) od_control.user_screenwidth = (BYTE)(uCols > 255 ? 255 : uCols);
++   if(uRows != 0) od_control.user_screen_length = (WORD)uRows;
++   od_control.user_ansi = (strnicmp(szTermType, "ANSI", 4) == 0 || bRIP
++      || stricmp(szTermType, "RIP") == 0);
++   od_control.user_rip = bRIP || stricmp(szTermType, "RIP") == 0;
++   od_control.user_avatar = stricmp(szTermType, "AVATAR") == 0;
++   if(od_control.user_avatar) od_control.user_ansi = TRUE;
++   if(lTimeLeft >= 0)
++      od_control.user_timelimit = (INT16)(lTimeLeft >= 32767L * 60L ? 32767
++         : (lTimeLeft + 59) / 60);
++   else
++      od_control.user_timelimit = 60;
++
++   od_control.od_cp437_to_utf8_out = stricmp(szCharset, "UTF-8") == 0;
++   od_set_user_8bit(stricmp(szCharset, "US-ASCII") != 0);
++
++   od_control.od_force_local = bLocal;
++   od_control.od_use_socket = nMode == kComMethodSocket || nMode == kComMethodTelnetSocket;
++   bTelnetSocket = nMode == kComMethodTelnetSocket;
++   od_control.od_open_handle = (DWORD_PTR)dwHandle;
++   bBBSDevOpenHandleSet = bHaveHandle && !bLocal;
++   nBBSDevComMethod = bLocal ? kComMethodUnspecified : nMode;
++   bBBSDevSession = !bLocal;
++   bBBSDevDeadlineSet = FALSE;
++#ifdef ODPLAT_NIX
++   od_control.baud = lRate > 0 && !bLocal ? lRate : 1L;
++#else
++   od_control.baud = bLocal ? 0L : (lRate > 0 ? lRate : 38400L);
++#endif
++#if defined(ODPLAT_DOS) || defined(ODPLAT_DOS32)
++   if(nMode == kComMethodUART || nMode == kComMethodFOSSIL)
++      od_control.od_disable |= DIS_BPS_SETTING;
++#elif defined(ODPLAT_NIX)
++   if(nMode == kComMethodStdIO)
++      od_control.od_disable |= DIS_BPS_SETTING;
++#endif
++   od_control.od_info_type = DOORDROPINI;
++   return(TRUE);
++}
++
++
++/* ----------------------------------------------------------------------------
++ * PCBOARD.SYS (PCBoard 14.x/15.x binary drop file, 128-byte block).
++ * Offsets per the PCBoard 15 SYS layout: 9 error corrected, 11 graphics,
++ * 13 DTE rate, 18 connect rate ("Local"), 23 user record, 25 first name,
++ * 52 logon minute, 61 time allowed, 84 full name, 109 minutes left,
++ * 111 node, 125 COM port ('0'-'8'), 128 ANSI flag.
++ */
++static WORD ODPCBWord(const BYTE *pb) { return (WORD)(pb[0] | (pb[1] << 8)); }
++
++static BOOL ODInitReadPCBoardSys(const char *pszPath)
++{
++   FILE *pfFile;
++   BYTE ab[160];
++   size_t nRead;
++   char szTemp[32];
++   INT nComPort;
++
++   memset(ab, 0, sizeof(ab));
++   if((pfFile = fopen(pszPath, "rb")) == NULL) return(FALSE);
++   nRead = fread(ab, 1, sizeof(ab), pfFile);
++   fclose(pfFile);
++   if(nRead < 128) return(FALSE);
++
++   /* Full name, 25 chars space padded. */
++   memcpy(szTemp, ab + 84, 25); szTemp[25] = '\0';
++   ODDoorDropTrim(szTemp);
++   ODStringToName(szTemp);
++   strncpy(od_control.user_name, szTemp, sizeof(od_control.user_name) - 1);
++   strncpy(od_control.user_handle, szTemp, sizeof(od_control.user_handle) - 1);
++   od_control.user_num = ODPCBWord(ab + 23);
++   od_control.user_timelimit = (INT16)ODPCBWord(ab + 109);
++   if(od_control.user_timelimit <= 0) od_control.user_timelimit = (INT16)ODPCBWord(ab + 61);
++   od_control.od_node = ab[111] >= '0' && ab[111] <= '9' ? (WORD)(ab[111] - '0') : ab[111];
++   if(od_control.od_node == 0) od_control.od_node = 1;
++   od_control.user_ansi = (ab[11] == 'Y' || ab[11] == 'y' || ab[11] == '1' || nRead > 128 && ab[128] == '1');
++   memcpy(szTemp, ab + 18, 5); szTemp[5] = '\0';
++   nComPort = ab[125] >= '0' && ab[125] <= '9' ? ab[125] - '0' : 0;
++   if(nComPort == 0 || strnicmp(szTemp, "Local", 5) == 0)
++   {
++      od_control.od_force_local = TRUE;
++#ifdef ODPLAT_NIX
++      od_control.baud = 1L;
++#else
++      od_control.baud = 0L;
++#endif
++   }
++   else
++   {
++      memcpy(szTemp, ab + 13, 5); szTemp[5] = '\0';
++      od_control.baud = atol(szTemp);
++      if(od_control.baud == 0) od_control.baud = 38400L;
++      od_control.port = (INT16)(nComPort - 1);
++   }
++   od_control.od_info_type = PCBOARDSYS;
++   return(TRUE);
++}
++
+ #undef BBSDEV_REJECT
+ 
+ /* ----------------------------------------------------------------------------
+@@ -1634,6 +1980,17 @@ malloc_error:
+       od_control.od_info_type = BBSDEVDRP;
+    }
+ 
++   /* DOORDROP.INI named by the launcher. */
++   else if((pointer = getenv("DOORDROP_INI")) != NULL
++      && od_control.info_path[0] == '\0')
++   {
++      if(!ODInitReadDoorDropIni(pointer))
++      {
++         ODInitError("Unable to read or validate DOORDROP.INI.");
++         exit(od_control.od_errorlevel[1]);
++      }
++   }
++
+    /* Otherwise, if the local mode override has been explicitly asked for, */
+    /* setup od_control for default local mode operation.                   */
+    else if(od_control.od_force_local)
+@@ -2485,6 +2842,16 @@ finished:
+           /* Now, close the TRIBBS.SYS file. */
+           fclose(pfDropFile);
+        }
++       else if(nFound == FOUND_DOORDROP_INI)
++       {
++          if(!ODInitReadDoorDropIni(szDropFilePath)) goto DropFileFail;
++       }
++
++       else if(nFound == FOUND_PCBOARD_SYS)
++       {
++          if(!ODInitReadPCBoardSys(szDropFilePath)) goto DropFileFail;
++       }
++
+        else if(nFound == FOUND_DOOR32_SYS)
+        {
+           /* We have found a DOOR32.SYS file. */

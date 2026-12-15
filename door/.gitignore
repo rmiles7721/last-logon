@@ -1,0 +1,6 @@
+bin/
+players/
+pilots.db
+lastlogon.cfg
+*.log
+*.pre-*

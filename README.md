@@ -1,5 +1,15 @@
 # Last Logon
 
+> **This fork adds a BBS door game edition.** The [`door/`](door/) folder holds a native
+> **DOOR32 door game** written in C with [OpenDoors](https://github.com/apamment/OpenDoors), so
+> Last Logon can be played as a door on a real dial-up/telnet BBS (Mystic, Synchronet,
+> PCBoard-style drop files and more) instead of only as a stand-alone SSH BBS.
+> It runs on Windows (32-bit, `lastlogon.exe`) and Linux, supports 40-, 80- and 132-column
+> callers (with 40-column art for phone terminals such as BBSTerm), the five mini door games,
+> puzzles, chapters and the AI sysop AXIOM (Google Gemini, or scripted replies without a key).
+> See [`door/README.TXT`](door/README.TXT) for setup and [`door/build.sh`](door/build.sh) to build.
+> The original TypeScript SSH BBS below is unchanged.
+
 A retro BBS (Bulletin Board System) over SSH with an AI-driven horror/mystery game embedded into it. The sysadmin is a serial killer — and the entire BBS is the game world.
 
 Built with TypeScript, Prisma/SQLite, and the Vercel AI SDK (Anthropic Claude).
